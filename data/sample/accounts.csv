@@ -1,0 +1,401 @@
+account_id,account_name,industry,city,region,business_unit,owner_rep_id,employee_count,created_date,account_status
+ACC-0001,Nimbus Constructions,Construction,Hyderabad,South,Partner Channel,REP-014,25,2025-04-11,Customer
+ACC-0002,Orion Industries,Manufacturing,Chennai,South,SMB,REP-018,25,2025-06-23,Customer
+ACC-0003,Monsoon Academies,Education,Chandigarh,North,Partner Channel,REP-013,25,2026-09-13,Prospect
+ACC-0004,Zenith Industries,Manufacturing,Ranchi,East,Partner Channel,REP-015,150,2025-06-23,Prospect
+ACC-0005,Evergreen Logistics,Logistics,Coimbatore,South,Enterprise,REP-010,60,2026-02-11,Prospect
+ACC-0006,Quantum Energy,Utilities,Nagpur,West,Mid-Market,REP-024,60,2025-08-13,Customer
+ACC-0007,Quantum Power,Utilities,Gurugram,North,Mid-Market,REP-021,5000,2025-10-19,Churned
+ACC-0008,Redwood Networks,Telecom,Nagpur,West,Mid-Market,REP-008,60,2025-08-04,Customer
+ACC-0009,Vertex Learning,Education,Guwahati,East,Enterprise,REP-011,400,2025-07-06,Prospect
+ACC-0010,Quantum Learning,Education,Bengaluru,South,Enterprise,REP-010,5000,2026-07-31,Prospect
+ACC-0011,Nimbus Retail,Retail,Patna,East,Mid-Market,REP-023,150,2025-05-01,Customer
+ACC-0012,Northstar Connect,Telecom,Guwahati,East,Partner Channel,REP-015,25,2026-01-19,Customer
+ACC-0013,Meridian Mart,Retail,Chandigarh,North,Mid-Market,REP-021,60,2025-01-26,Prospect
+ACC-0014,Horizon Mart,Retail,Noida,North,SMB,REP-001,25,2026-05-28,Customer
+ACC-0015,Pinnacle Energy,Utilities,Guwahati,East,SMB,REP-003,1200,2025-10-15,Customer
+ACC-0016,Trident Energy,Utilities,Pune,West,Partner Channel,REP-016,60,2025-04-29,Customer
+ACC-0017,Orion Energy,Utilities,Chandigarh,North,Enterprise,REP-009,400,2025-10-29,Prospect
+ACC-0018,Bluepeak EduServices,Education,Jaipur,North,Enterprise,REP-009,400,2025-02-19,Customer
+ACC-0019,Granite Academies,Education,Nagpur,West,SMB,REP-004,400,2026-04-27,Customer
+ACC-0020,Summit Mart,Retail,Indore,West,SMB,REP-020,150,2025-11-21,Customer
+ACC-0021,Zenith Logistics,Logistics,Lucknow,North,SMB,REP-001,5000,2025-04-05,Customer
+ACC-0022,Summit Engineering,Manufacturing,Hyderabad,South,SMB,REP-002,150,2026-07-03,Customer
+ACC-0023,Zenith Estates,Facilities Management,Mysuru,South,SMB,REP-018,25,2025-12-31,Prospect
+ACC-0024,Granite Care Services,Healthcare Services,Ahmedabad,West,SMB,REP-020,1200,2026-07-17,Churned
+ACC-0025,Trident Infra,Construction,Kochi,South,Mid-Market,REP-006,150,2025-11-15,Prospect
+ACC-0026,Cobalt Engineering,Manufacturing,Nagpur,West,Mid-Market,REP-024,150,2026-03-29,Customer
+ACC-0027,Vertex Constructions,Construction,Patna,East,SMB,REP-019,150,2025-01-23,Customer
+ACC-0028,Apex Estates,Facilities Management,Pune,West,Partner Channel,REP-016,1200,2025-10-30,Customer
+ACC-0029,Lotus Logistics,Logistics,Ahmedabad,West,Enterprise,REP-012,5000,2025-01-26,Prospect
+ACC-0030,Silverline Learning,Education,Indore,West,Mid-Market,REP-024,1200,2024-12-08,Prospect
+ACC-0031,Bluepeak Freight,Logistics,Indore,West,Partner Channel,REP-016,150,2026-03-16,Prospect
+ACC-0032,Monsoon Hotels,Hospitality,Hyderabad,South,SMB,REP-002,150,2025-12-08,Customer
+ACC-0033,Summit Logistics,Logistics,Bhubaneswar,East,Mid-Market,REP-023,5000,2025-01-12,Prospect
+ACC-0034,Sapphire Infra,Construction,Chennai,South,SMB,REP-002,60,2025-11-23,Customer
+ACC-0035,Monsoon Energy,Utilities,Mumbai,West,Mid-Market,REP-024,25,2026-04-27,Customer
+ACC-0036,Granite Resorts,Hospitality,Kochi,South,Mid-Market,REP-006,400,2025-08-04,Prospect
+ACC-0037,Saffron Constructions,Construction,Kochi,South,Enterprise,REP-010,25,2025-06-12,Prospect
+ACC-0038,Silverline MedEquip,Healthcare Services,Noida,North,Enterprise,REP-009,5000,2025-03-20,Customer
+ACC-0039,Silverline Connect,Telecom,Nagpur,West,Mid-Market,REP-008,5000,2026-02-16,Prospect
+ACC-0040,Falcon Telecom,Telecom,Chandigarh,North,Partner Channel,REP-013,25,2025-03-16,Churned
+ACC-0041,Redwood Property Care,Facilities Management,Mysuru,South,Enterprise,REP-010,400,2025-11-05,Prospect
+ACC-0042,Evergreen Fabricators,Manufacturing,Ranchi,East,SMB,REP-003,400,2025-08-17,Prospect
+ACC-0043,Apex Freight,Logistics,Chennai,South,Enterprise,REP-010,60,2026-05-04,Customer
+ACC-0044,Meridian Constructions,Construction,Noida,North,SMB,REP-001,150,2026-03-31,Churned
+ACC-0045,Redwood Power,Utilities,Ahmedabad,West,SMB,REP-004,60,2026-07-05,Prospect
+ACC-0046,Northstar Utilities,Utilities,Lucknow,North,SMB,REP-017,1200,2025-08-24,Prospect
+ACC-0047,Cobalt Connect,Telecom,Kochi,South,Mid-Market,REP-022,5000,2025-11-06,Prospect
+ACC-0048,Cobalt Mart,Retail,Coimbatore,South,SMB,REP-018,150,2025-03-05,Prospect
+ACC-0049,Bluepeak Movers,Logistics,Coimbatore,South,SMB,REP-002,150,2025-08-04,Customer
+ACC-0050,Trident Academies,Education,Mysuru,South,Partner Channel,REP-014,25,2024-12-12,Prospect
+ACC-0051,Indigo Stores,Retail,Indore,West,SMB,REP-004,1200,2025-08-13,Customer
+ACC-0052,Vertex Industries,Manufacturing,Delhi,North,Enterprise,REP-009,400,2025-05-06,Prospect
+ACC-0053,Granite Connect,Telecom,Indore,West,Mid-Market,REP-024,150,2026-03-19,Prospect
+ACC-0054,Horizon Retail,Retail,Nagpur,West,Mid-Market,REP-024,400,2026-09-03,Customer
+ACC-0055,Silverline Utilities,Utilities,Chennai,South,Mid-Market,REP-006,5000,2025-12-25,Customer
+ACC-0056,Apex Retail,Retail,Ahmedabad,West,SMB,REP-020,5000,2026-09-28,Customer
+ACC-0057,Meridian Movers,Logistics,Jaipur,North,Enterprise,REP-009,1200,2025-07-30,Prospect
+ACC-0058,Granite Fabricators,Manufacturing,Patna,East,SMB,REP-019,150,2025-04-20,Customer
+ACC-0059,Falcon Industries,Manufacturing,Bengaluru,South,Enterprise,REP-010,400,2026-05-22,Prospect
+ACC-0060,Apex Connect,Telecom,Chandigarh,North,Mid-Market,REP-021,60,2025-07-15,Customer
+ACC-0061,Monsoon Engineering,Manufacturing,Jaipur,North,Partner Channel,REP-013,5000,2025-08-31,Customer
+ACC-0062,Sapphire Mart,Retail,Lucknow,North,SMB,REP-017,400,2026-03-03,Prospect
+ACC-0063,Falcon Hotels,Hospitality,Patna,East,SMB,REP-019,400,2025-12-22,Prospect
+ACC-0064,Crescent Freight,Logistics,Mysuru,South,Enterprise,REP-010,5000,2026-06-23,Prospect
+ACC-0065,Trident Engineering,Manufacturing,Noida,North,SMB,REP-017,1200,2026-01-08,Customer
+ACC-0066,Cobalt Energy,Utilities,Pune,West,SMB,REP-020,1200,2026-01-20,Customer
+ACC-0067,Nimbus Freight,Logistics,Gurugram,North,Partner Channel,REP-013,5000,2025-03-13,Customer
+ACC-0068,Redwood Diagnostics,Healthcare Services,Noida,North,SMB,REP-017,150,2025-01-30,Customer
+ACC-0069,Pinnacle Telecom,Telecom,Bengaluru,South,Mid-Market,REP-006,150,2026-09-05,Customer
+ACC-0070,Sapphire Property Care,Facilities Management,Bengaluru,South,SMB,REP-002,60,2025-12-19,Prospect
+ACC-0071,Falcon Builders,Construction,Ahmedabad,West,Mid-Market,REP-024,150,2025-02-18,Prospect
+ACC-0072,Monsoon Academies West,Education,Surat,West,Mid-Market,REP-024,5000,2026-04-16,Customer
+ACC-0073,Evergreen Hotels,Hospitality,Chandigarh,North,Enterprise,REP-009,60,2025-02-16,Customer
+ACC-0074,Silverline Estates,Facilities Management,Coimbatore,South,Mid-Market,REP-022,60,2025-09-14,Prospect
+ACC-0075,Apex Infra,Construction,Ranchi,East,Partner Channel,REP-015,60,2026-04-06,Churned
+ACC-0076,Vertex Freight,Logistics,Indore,West,Mid-Market,REP-008,25,2026-04-17,Customer
+ACC-0077,Crescent Utilities,Utilities,Kochi,South,SMB,REP-002,1200,2025-08-14,Prospect
+ACC-0078,Quantum Resorts,Hospitality,Ranchi,East,Enterprise,REP-011,400,2025-07-17,Prospect
+ACC-0079,Trident Resorts,Hospitality,Bhubaneswar,East,Mid-Market,REP-007,1200,2025-12-07,Customer
+ACC-0080,Redwood Logistics,Logistics,Delhi,North,Mid-Market,REP-005,150,2025-08-01,Customer
+ACC-0081,Saffron Academies,Education,Indore,West,Mid-Market,REP-008,150,2026-07-27,Customer
+ACC-0082,Meridian EduServices,Education,Delhi,North,SMB,REP-001,60,2026-10-04,Customer
+ACC-0083,Redwood Retail,Retail,Mysuru,South,SMB,REP-002,150,2026-05-01,Customer
+ACC-0084,Summit Diagnostics,Healthcare Services,Delhi,North,Partner Channel,REP-013,5000,2026-08-15,Customer
+ACC-0085,Saffron Facility Services,Facilities Management,Indore,West,Partner Channel,REP-016,1200,2025-12-22,Customer
+ACC-0086,Summit Academies,Education,Noida,North,Mid-Market,REP-005,60,2026-01-14,Prospect
+ACC-0087,Summit Industries,Manufacturing,Ahmedabad,West,SMB,REP-004,5000,2026-07-11,Prospect
+ACC-0088,Bluepeak Logistics,Logistics,Noida,North,SMB,REP-001,25,2026-03-13,Prospect
+ACC-0089,Silverline Connect South,Telecom,Hyderabad,South,Enterprise,REP-010,5000,2025-10-27,Customer
+ACC-0090,Pinnacle Mart,Retail,Bhubaneswar,East,Mid-Market,REP-007,5000,2025-12-01,Customer
+ACC-0091,Pinnacle Infra,Construction,Jaipur,North,Mid-Market,REP-021,60,2026-05-13,Prospect
+ACC-0092,Zenith Networks,Telecom,Guwahati,East,Mid-Market,REP-023,5000,2025-06-21,Prospect
+ACC-0093,Northstar Logistics,Logistics,Gurugram,North,Mid-Market,REP-005,25,2026-10-18,Prospect
+ACC-0094,Apex Fabricators,Manufacturing,Kolkata,East,Mid-Market,REP-023,1200,2026-10-11,Prospect
+ACC-0095,Lotus Freight,Logistics,Ahmedabad,West,SMB,REP-004,60,2026-08-31,Customer
+ACC-0096,Redwood Stores,Retail,Mysuru,South,Partner Channel,REP-014,150,2026-10-29,Customer
+ACC-0097,Silverline Hospitality,Hospitality,Guwahati,East,Mid-Market,REP-007,25,2025-02-12,Prospect
+ACC-0098,Granite Learning,Education,Bhubaneswar,East,SMB,REP-019,60,2025-01-27,Customer
+ACC-0099,Cobalt Networks,Telecom,Mysuru,South,Partner Channel,REP-014,5000,2026-09-07,Customer
+ACC-0100,Indigo Diagnostics,Healthcare Services,Gurugram,North,Enterprise,REP-009,400,2025-04-21,Prospect
+ACC-0101,Summit Infra,Construction,Guwahati,East,SMB,REP-003,150,2025-08-14,Churned
+ACC-0102,Zenith Resorts,Hospitality,Mumbai,West,Mid-Market,REP-008,1200,2026-03-04,Customer
+ACC-0103,Lotus Industries,Manufacturing,Kochi,South,Enterprise,REP-010,1200,2025-03-20,Customer
+ACC-0104,Monsoon Estates,Facilities Management,Gurugram,North,SMB,REP-017,25,2025-02-16,Customer
+ACC-0105,Sapphire Power,Utilities,Nagpur,West,SMB,REP-004,25,2025-07-20,Prospect
+ACC-0106,Orion Fabricators,Manufacturing,Chandigarh,North,SMB,REP-017,25,2024-12-07,Customer
+ACC-0107,Meridian Industries,Manufacturing,Guwahati,East,Mid-Market,REP-007,5000,2025-09-23,Prospect
+ACC-0108,Vertex Property Care,Facilities Management,Ranchi,East,Partner Channel,REP-015,25,2025-02-23,Customer
+ACC-0109,Orion Energy South,Utilities,Chennai,South,Enterprise,REP-010,60,2025-06-14,Prospect
+ACC-0110,Redwood Telecom,Telecom,Chennai,South,SMB,REP-002,150,2025-07-25,Prospect
+ACC-0111,Orion Hotels,Hospitality,Mumbai,West,Mid-Market,REP-024,400,2026-07-15,Prospect
+ACC-0112,Granite Resorts South,Hospitality,Chennai,South,Mid-Market,REP-006,400,2025-08-31,Prospect
+ACC-0113,Silverline Energy,Utilities,Jaipur,North,Mid-Market,REP-005,1200,2025-10-25,Prospect
+ACC-0114,Redwood Diagnostics South,Healthcare Services,Coimbatore,South,SMB,REP-018,1200,2024-12-13,Prospect
+ACC-0115,Meridian Networks,Telecom,Indore,West,SMB,REP-004,25,2026-10-08,Prospect
+ACC-0116,Silverline Property Care,Facilities Management,Ahmedabad,West,SMB,REP-020,5000,2026-08-28,Customer
+ACC-0117,Trident Hospitality,Hospitality,Kolkata,East,SMB,REP-019,1200,2025-12-08,Prospect
+ACC-0118,Cobalt Facility Services,Facilities Management,Pune,West,SMB,REP-004,1200,2026-06-15,Customer
+ACC-0119,Cobalt Resorts,Hospitality,Bhubaneswar,East,Mid-Market,REP-023,60,2026-03-07,Customer
+ACC-0120,Monsoon Hospitality,Hospitality,Indore,West,Enterprise,REP-012,400,2026-02-09,Prospect
+ACC-0121,Nimbus Utilities,Utilities,Kochi,South,Enterprise,REP-010,1200,2025-10-24,Prospect
+ACC-0122,Redwood Academies,Education,Kolkata,East,SMB,REP-019,1200,2025-02-07,Customer
+ACC-0123,Granite Resorts North,Hospitality,Chandigarh,North,SMB,REP-017,25,2026-10-30,Customer
+ACC-0124,Monsoon Networks,Telecom,Delhi,North,Mid-Market,REP-005,60,2024-12-16,Prospect
+ACC-0125,Indigo Estates,Facilities Management,Indore,West,Mid-Market,REP-024,5000,2025-08-18,Customer
+ACC-0126,Summit Builders,Construction,Kochi,South,Enterprise,REP-010,400,2025-09-21,Customer
+ACC-0127,Apex Networks,Telecom,Kochi,South,Enterprise,REP-010,5000,2025-11-14,Customer
+ACC-0128,Orion Engineering,Manufacturing,Ahmedabad,West,Enterprise,REP-012,150,2026-01-30,Prospect
+ACC-0129,Pinnacle Logistics,Logistics,Bhubaneswar,East,SMB,REP-019,1200,2026-09-30,Prospect
+ACC-0130,Meridian Fabricators,Manufacturing,Gurugram,North,Enterprise,REP-009,60,2026-08-24,Prospect
+ACC-0131,Redwood MedEquip,Healthcare Services,Ahmedabad,West,Enterprise,REP-012,60,2025-12-02,Customer
+ACC-0132,Orion Academies,Education,Chandigarh,North,Mid-Market,REP-005,25,2025-12-09,Prospect
+ACC-0133,Vertex Retail,Retail,Kolkata,East,Enterprise,REP-011,150,2026-08-31,Customer
+ACC-0134,Trident Stores,Retail,Ahmedabad,West,Mid-Market,REP-024,5000,2026-08-16,Customer
+ACC-0135,Vertex Retail South,Retail,Chennai,South,Mid-Market,REP-006,1200,2026-04-04,Prospect
+ACC-0136,Falcon Diagnostics,Healthcare Services,Mysuru,South,Mid-Market,REP-022,400,2024-12-14,Prospect
+ACC-0137,Redwood Learning,Education,Noida,North,Enterprise,REP-009,25,2025-01-12,Prospect
+ACC-0138,Silverline Mart,Retail,Mumbai,West,Mid-Market,REP-008,1200,2025-03-19,Customer
+ACC-0139,Horizon Builders,Construction,Kochi,South,SMB,REP-018,25,2026-09-05,Prospect
+ACC-0140,Orion Telecom,Telecom,Ranchi,East,Mid-Market,REP-007,150,2025-09-19,Customer
+ACC-0141,Monsoon Diagnostics,Healthcare Services,Lucknow,North,Partner Channel,REP-013,150,2025-03-27,Prospect
+ACC-0142,Saffron Logistics,Logistics,Coimbatore,South,Enterprise,REP-010,25,2026-06-10,Prospect
+ACC-0143,Horizon Learning,Education,Bhubaneswar,East,Partner Channel,REP-015,5000,2025-06-11,Prospect
+ACC-0144,Crescent Facility Services,Facilities Management,Ranchi,East,SMB,REP-003,400,2026-06-29,Customer
+ACC-0145,Zenith Networks West,Telecom,Pune,West,Partner Channel,REP-016,60,2025-02-24,Customer
+ACC-0146,Granite Freight,Logistics,Mysuru,South,SMB,REP-018,1200,2026-03-09,Prospect
+ACC-0147,Lotus Power,Utilities,Gurugram,North,Partner Channel,REP-013,60,2026-04-08,Prospect
+ACC-0148,Meridian Industries West,Manufacturing,Indore,West,SMB,REP-004,25,2025-05-06,Churned
+ACC-0149,Summit Energy,Utilities,Ahmedabad,West,Mid-Market,REP-008,400,2026-01-30,Customer
+ACC-0150,Horizon Hospitality,Hospitality,Delhi,North,Partner Channel,REP-013,150,2026-08-06,Prospect
+ACC-0151,Nimbus Academies,Education,Lucknow,North,Mid-Market,REP-005,5000,2026-07-22,Prospect
+ACC-0152,Silverline Estates West,Facilities Management,Pune,West,SMB,REP-004,25,2026-05-08,Customer
+ACC-0153,Evergreen Industries,Manufacturing,Delhi,North,Mid-Market,REP-021,5000,2026-10-31,Prospect
+ACC-0154,Northstar Learning,Education,Ahmedabad,West,Mid-Market,REP-008,5000,2026-01-25,Prospect
+ACC-0155,Trident Power,Utilities,Lucknow,North,Partner Channel,REP-013,5000,2026-07-25,Customer
+ACC-0156,Monsoon Hospitality West,Hospitality,Ahmedabad,West,SMB,REP-020,5000,2026-07-17,Prospect
+ACC-0157,Lotus Academies,Education,Surat,West,SMB,REP-020,25,2025-01-18,Prospect
+ACC-0158,Saffron Engineering,Manufacturing,Chandigarh,North,Enterprise,REP-009,25,2025-05-25,Prospect
+ACC-0159,Indigo Diagnostics West,Healthcare Services,Pune,West,Partner Channel,REP-016,5000,2025-10-26,Prospect
+ACC-0160,Northstar Stores,Retail,Kolkata,East,Enterprise,REP-011,400,2024-12-06,Customer
+ACC-0161,Granite Retail,Retail,Bhubaneswar,East,Mid-Market,REP-007,150,2025-04-22,Churned
+ACC-0162,Vertex Connect,Telecom,Surat,West,SMB,REP-004,150,2026-01-30,Prospect
+ACC-0163,Trident Learning,Education,Ahmedabad,West,SMB,REP-004,1200,2025-06-16,Customer
+ACC-0164,Trident Property Care,Facilities Management,Surat,West,Enterprise,REP-012,25,2025-12-06,Prospect
+ACC-0165,Silverline Academies,Education,Guwahati,East,Partner Channel,REP-015,60,2026-08-30,Prospect
+ACC-0166,Granite Academies North,Education,Delhi,North,SMB,REP-017,5000,2025-12-22,Customer
+ACC-0167,Monsoon Resorts,Hospitality,Bhubaneswar,East,Mid-Market,REP-007,5000,2025-12-19,Prospect
+ACC-0168,Trident Diagnostics,Healthcare Services,Gurugram,North,Partner Channel,REP-013,150,2025-01-07,Prospect
+ACC-0169,Monsoon Estates South,Facilities Management,Hyderabad,South,SMB,REP-018,150,2025-02-13,Customer
+ACC-0170,Lotus Freight South,Logistics,Kochi,South,Partner Channel,REP-014,1200,2025-02-05,Prospect
+ACC-0171,Orion Networks,Telecom,Ahmedabad,West,Mid-Market,REP-008,150,2025-07-02,Customer
+ACC-0172,Quantum Telecom,Telecom,Bengaluru,South,Enterprise,REP-010,1200,2026-08-29,Customer
+ACC-0173,Vertex Builders,Construction,Nagpur,West,Mid-Market,REP-008,400,2026-04-02,Prospect
+ACC-0174,Pinnacle Resorts,Hospitality,Gurugram,North,SMB,REP-001,25,2025-05-06,Customer
+ACC-0175,Monsoon Hotels East,Hospitality,Ranchi,East,Mid-Market,REP-023,1200,2026-07-04,Prospect
+ACC-0176,Crescent Resorts,Hospitality,Mumbai,West,SMB,REP-004,60,2026-04-17,Customer
+ACC-0177,Falcon Constructions,Construction,Patna,East,Mid-Market,REP-007,60,2024-12-29,Customer
+ACC-0178,Lotus Utilities,Utilities,Mysuru,South,Partner Channel,REP-014,400,2025-08-31,Customer
+ACC-0179,Summit Mart South,Retail,Bengaluru,South,SMB,REP-018,60,2025-06-17,Customer
+ACC-0180,Evergreen Energy,Utilities,Nagpur,West,Mid-Market,REP-024,400,2026-10-16,Prospect
+ACC-0181,Lotus Connect,Telecom,Lucknow,North,Partner Channel,REP-013,400,2026-02-21,Prospect
+ACC-0182,Meridian Movers East,Logistics,Ranchi,East,Enterprise,REP-011,60,2026-03-21,Churned
+ACC-0183,Lotus Energy,Utilities,Noida,North,Mid-Market,REP-021,400,2025-04-11,Customer
+ACC-0184,Crescent Hospitality,Hospitality,Lucknow,North,Enterprise,REP-009,5000,2025-01-24,Prospect
+ACC-0185,Meridian Resorts,Hospitality,Mumbai,West,Mid-Market,REP-008,1200,2024-12-04,Prospect
+ACC-0186,Saffron Retail,Retail,Guwahati,East,SMB,REP-019,400,2025-12-17,Customer
+ACC-0187,Northstar Mart,Retail,Chandigarh,North,SMB,REP-017,60,2026-04-02,Prospect
+ACC-0188,Redwood Networks East,Telecom,Guwahati,East,Mid-Market,REP-007,60,2026-06-01,Customer
+ACC-0189,Summit Resorts,Hospitality,Surat,West,Partner Channel,REP-016,60,2026-02-18,Customer
+ACC-0190,Pinnacle Engineering,Manufacturing,Jaipur,North,SMB,REP-001,25,2025-03-24,Prospect
+ACC-0191,Lotus Movers,Logistics,Kochi,South,Mid-Market,REP-006,25,2026-08-13,Prospect
+ACC-0192,Cobalt Telecom,Telecom,Chennai,South,Enterprise,REP-010,5000,2026-07-17,Prospect
+ACC-0193,Horizon Networks,Telecom,Lucknow,North,SMB,REP-001,5000,2026-04-13,Customer
+ACC-0194,Zenith Constructions,Construction,Mumbai,West,Mid-Market,REP-024,400,2025-04-27,Prospect
+ACC-0195,Quantum Stores,Retail,Chennai,South,Mid-Market,REP-006,400,2025-12-20,Customer
+ACC-0196,Indigo Care Services,Healthcare Services,Kolkata,East,SMB,REP-003,25,2026-01-09,Customer
+ACC-0197,Crescent Energy,Utilities,Gurugram,North,Partner Channel,REP-013,1200,2025-04-23,Prospect
+ACC-0198,Cobalt Industries,Manufacturing,Indore,West,Partner Channel,REP-016,25,2025-11-05,Prospect
+ACC-0199,Lotus Fabricators,Manufacturing,Kolkata,East,SMB,REP-003,5000,2026-03-22,Prospect
+ACC-0200,Quantum Retail,Retail,Ahmedabad,West,Mid-Market,REP-008,60,2026-09-27,Prospect
+ACC-0201,Saffron Builders,Construction,Gurugram,North,Enterprise,REP-009,1200,2025-07-13,Customer
+ACC-0202,Indigo EduServices,Education,Ahmedabad,West,SMB,REP-020,150,2026-03-21,Customer
+ACC-0203,Lotus MedEquip,Healthcare Services,Chennai,South,Mid-Market,REP-006,150,2026-05-30,Customer
+ACC-0204,Vertex Mart,Retail,Mysuru,South,Mid-Market,REP-022,5000,2026-08-26,Customer
+ACC-0205,Summit Freight,Logistics,Pune,West,Mid-Market,REP-008,25,2025-11-09,Customer
+ACC-0206,Apex Retail South,Retail,Hyderabad,South,SMB,REP-002,5000,2025-05-08,Customer
+ACC-0207,Pinnacle Engineering East,Manufacturing,Patna,East,SMB,REP-003,1200,2026-03-07,Prospect
+ACC-0208,Vertex Industries North,Manufacturing,Lucknow,North,Mid-Market,REP-005,60,2025-04-04,Customer
+ACC-0209,Quantum Utilities,Utilities,Bengaluru,South,Partner Channel,REP-014,25,2026-01-09,Prospect
+ACC-0210,Monsoon Energy South,Utilities,Chennai,South,Enterprise,REP-010,60,2025-05-24,Prospect
+ACC-0211,Silverline Utilities North,Utilities,Jaipur,North,Mid-Market,REP-005,150,2026-03-30,Customer
+ACC-0212,Sapphire Networks,Telecom,Gurugram,North,Enterprise,REP-009,400,2025-05-24,Customer
+ACC-0213,Monsoon Logistics,Logistics,Ahmedabad,West,Mid-Market,REP-024,60,2026-07-11,Customer
+ACC-0214,Indigo Industries,Manufacturing,Noida,North,Mid-Market,REP-005,1200,2024-12-08,Customer
+ACC-0215,Cobalt Freight,Logistics,Gurugram,North,Mid-Market,REP-021,150,2025-01-28,Customer
+ACC-0216,Granite Movers,Logistics,Mysuru,South,Enterprise,REP-010,5000,2025-02-28,Prospect
+ACC-0217,Northstar Logistics East,Logistics,Guwahati,East,Enterprise,REP-011,400,2025-01-08,Prospect
+ACC-0218,Monsoon Retail,Retail,Guwahati,East,Mid-Market,REP-007,1200,2025-10-12,Prospect
+ACC-0219,Evergreen Resorts,Hospitality,Hyderabad,South,Enterprise,REP-010,25,2025-10-26,Prospect
+ACC-0220,Northstar Academies,Education,Hyderabad,South,SMB,REP-002,400,2026-05-03,Prospect
+ACC-0221,Crescent Connect,Telecom,Kolkata,East,Mid-Market,REP-007,1200,2026-03-03,Prospect
+ACC-0222,Evergreen Movers,Logistics,Chennai,South,Partner Channel,REP-014,25,2025-11-01,Prospect
+ACC-0223,Quantum Property Care,Facilities Management,Surat,West,SMB,REP-004,1200,2025-03-20,Customer
+ACC-0224,Apex Facility Services,Facilities Management,Chennai,South,SMB,REP-002,400,2025-02-13,Prospect
+ACC-0225,Saffron Infra,Construction,Ranchi,East,SMB,REP-019,5000,2026-08-27,Customer
+ACC-0226,Quantum Resorts West,Hospitality,Indore,West,Enterprise,REP-012,150,2026-09-21,Prospect
+ACC-0227,Quantum Mart,Retail,Noida,North,Enterprise,REP-009,60,2026-04-05,Prospect
+ACC-0228,Sapphire Fabricators,Manufacturing,Delhi,North,SMB,REP-017,150,2026-06-10,Prospect
+ACC-0229,Silverline Telecom,Telecom,Kolkata,East,SMB,REP-003,25,2025-08-02,Prospect
+ACC-0230,Pinnacle Freight,Logistics,Noida,North,Mid-Market,REP-021,60,2026-09-24,Customer
+ACC-0231,Pinnacle Facility Services,Facilities Management,Lucknow,North,Partner Channel,REP-013,400,2026-01-12,Prospect
+ACC-0232,Falcon Hotels North,Hospitality,Lucknow,North,Mid-Market,REP-005,1200,2026-08-24,Customer
+ACC-0233,Zenith Logistics East,Logistics,Guwahati,East,SMB,REP-019,400,2026-01-20,Customer
+ACC-0234,Granite Movers East,Logistics,Patna,East,SMB,REP-003,25,2025-04-07,Customer
+ACC-0235,Vertex Utilities,Utilities,Noida,North,SMB,REP-017,25,2026-06-08,Customer
+ACC-0236,Pinnacle Engineering South,Manufacturing,Mysuru,South,Enterprise,REP-010,25,2025-09-24,Prospect
+ACC-0237,Meridian Hotels,Hospitality,Coimbatore,South,Mid-Market,REP-022,5000,2026-03-18,Prospect
+ACC-0238,Bluepeak Power,Utilities,Indore,West,Enterprise,REP-012,5000,2026-02-08,Prospect
+ACC-0239,Saffron Property Care,Facilities Management,Ahmedabad,West,SMB,REP-020,25,2025-07-31,Prospect
+ACC-0240,Orion Stores,Retail,Mumbai,West,Mid-Market,REP-008,1200,2025-03-05,Prospect
+ACC-0241,Redwood Energy,Utilities,Jaipur,North,SMB,REP-001,150,2025-12-29,Prospect
+ACC-0242,Northstar Hospitality,Hospitality,Ranchi,East,Enterprise,REP-011,1200,2025-01-18,Customer
+ACC-0243,Saffron Facility Services South,Facilities Management,Chennai,South,SMB,REP-018,150,2024-12-23,Customer
+ACC-0244,Quantum Facility Services,Facilities Management,Kochi,South,Partner Channel,REP-014,150,2025-10-09,Customer
+ACC-0245,Cobalt Property Care,Facilities Management,Delhi,North,Enterprise,REP-009,150,2025-10-25,Customer
+ACC-0246,Orion Property Care,Facilities Management,Patna,East,SMB,REP-003,5000,2026-02-02,Customer
+ACC-0247,Saffron Mart,Retail,Jaipur,North,Mid-Market,REP-021,1200,2025-10-25,Prospect
+ACC-0248,Indigo Utilities,Utilities,Ranchi,East,Mid-Market,REP-007,60,2025-09-09,Customer
+ACC-0249,Cobalt Infra,Construction,Patna,East,SMB,REP-003,5000,2025-03-18,Customer
+ACC-0250,Meridian Movers South,Logistics,Kochi,South,Enterprise,REP-010,5000,2026-10-29,Customer
+ACC-0251,Meridian Fabricators East,Manufacturing,Ranchi,East,Partner Channel,REP-015,400,2026-09-04,Prospect
+ACC-0252,Monsoon Facility Services,Facilities Management,Lucknow,North,SMB,REP-001,60,2025-11-19,Prospect
+ACC-0253,Quantum Telecom North,Telecom,Chandigarh,North,Mid-Market,REP-005,1200,2025-01-15,Prospect
+ACC-0254,Granite Resorts West,Hospitality,Ahmedabad,West,Mid-Market,REP-008,5000,2025-10-02,Customer
+ACC-0255,Trident Retail,Retail,Hyderabad,South,SMB,REP-002,1200,2026-07-20,Customer
+ACC-0256,Silverline Retail,Retail,Indore,West,Enterprise,REP-012,25,2024-12-27,Prospect
+ACC-0257,Granite Hotels,Hospitality,Indore,West,SMB,REP-020,400,2024-12-28,Customer
+ACC-0258,Evergreen Power,Utilities,Bengaluru,South,Mid-Market,REP-022,150,2025-04-13,Customer
+ACC-0259,Crescent Networks,Telecom,Chandigarh,North,Partner Channel,REP-013,5000,2025-06-09,Prospect
+ACC-0260,Horizon EduServices,Education,Bhubaneswar,East,Partner Channel,REP-015,25,2026-01-13,Prospect
+ACC-0261,Falcon Movers,Logistics,Pune,West,SMB,REP-004,5000,2026-09-14,Customer
+ACC-0262,Summit MedEquip,Healthcare Services,Ranchi,East,Mid-Market,REP-007,25,2026-10-16,Prospect
+ACC-0263,Bluepeak Energy,Utilities,Guwahati,East,Mid-Market,REP-023,1200,2025-09-22,Prospect
+ACC-0264,Trident Infra West,Construction,Ahmedabad,West,SMB,REP-004,1200,2025-08-25,Customer
+ACC-0265,Redwood Engineering,Manufacturing,Indore,West,SMB,REP-004,400,2025-01-18,Customer
+ACC-0266,Vertex Networks,Telecom,Chennai,South,Mid-Market,REP-006,150,2026-03-06,Prospect
+ACC-0267,Bluepeak Fabricators,Manufacturing,Gurugram,North,Mid-Market,REP-005,150,2026-05-28,Customer
+ACC-0268,Cobalt Telecom West,Telecom,Mumbai,West,SMB,REP-020,400,2025-08-02,Customer
+ACC-0269,Falcon Hospitality,Hospitality,Ahmedabad,West,Mid-Market,REP-024,150,2026-07-31,Customer
+ACC-0270,Apex Facility Services East,Facilities Management,Guwahati,East,Enterprise,REP-011,150,2024-12-06,Prospect
+ACC-0271,Trident Learning West,Education,Pune,West,Enterprise,REP-012,1200,2025-10-16,Prospect
+ACC-0272,Falcon Energy,Utilities,Mumbai,West,Mid-Market,REP-008,60,2025-01-15,Customer
+ACC-0273,Falcon Hotels East,Hospitality,Bhubaneswar,East,SMB,REP-019,25,2026-10-29,Customer
+ACC-0274,Vertex EduServices,Education,Chandigarh,North,Mid-Market,REP-021,25,2025-01-29,Prospect
+ACC-0275,Lotus Energy North,Utilities,Jaipur,North,Mid-Market,REP-021,150,2024-12-09,Customer
+ACC-0276,Cobalt Logistics,Logistics,Chennai,South,SMB,REP-002,1200,2026-06-22,Prospect
+ACC-0277,Orion Stores North,Retail,Gurugram,North,Partner Channel,REP-013,25,2025-07-18,Customer
+ACC-0278,Lotus Freight North,Logistics,Jaipur,North,Mid-Market,REP-021,25,2024-12-18,Prospect
+ACC-0279,Evergreen Resorts East,Hospitality,Patna,East,Partner Channel,REP-015,25,2025-01-24,Prospect
+ACC-0280,Silverline Property Care West,Facilities Management,Surat,West,SMB,REP-020,5000,2025-02-10,Prospect
+ACC-0281,Horizon EduServices South,Education,Coimbatore,South,Mid-Market,REP-006,150,2025-12-17,Prospect
+ACC-0282,Evergreen Hotels East,Hospitality,Bhubaneswar,East,Enterprise,REP-011,60,2026-01-31,Customer
+ACC-0283,Monsoon Industries,Manufacturing,Guwahati,East,SMB,REP-003,1200,2025-06-12,Customer
+ACC-0284,Apex Logistics,Logistics,Kolkata,East,Enterprise,REP-011,5000,2026-06-10,Prospect
+ACC-0285,Indigo Learning,Education,Bhubaneswar,East,Mid-Market,REP-007,400,2025-07-25,Customer
+ACC-0286,Cobalt Hotels,Hospitality,Bhubaneswar,East,Mid-Market,REP-023,400,2026-09-28,Prospect
+ACC-0287,Meridian Logistics,Logistics,Delhi,North,Enterprise,REP-009,60,2026-07-20,Prospect
+ACC-0288,Falcon Facility Services,Facilities Management,Kochi,South,Partner Channel,REP-014,400,2025-08-20,Prospect
+ACC-0289,Bluepeak Stores,Retail,Indore,West,SMB,REP-020,400,2025-08-02,Customer
+ACC-0290,Meridian Infra,Construction,Noida,North,Mid-Market,REP-021,25,2026-08-30,Customer
+ACC-0291,Horizon Mart West,Retail,Surat,West,Enterprise,REP-012,5000,2025-03-17,Customer
+ACC-0292,Silverline Property Care South,Facilities Management,Chennai,South,Enterprise,REP-010,400,2026-03-22,Customer
+ACC-0293,Orion Constructions,Construction,Delhi,North,Mid-Market,REP-005,150,2025-04-15,Prospect
+ACC-0294,Monsoon MedEquip,Healthcare Services,Chennai,South,Mid-Market,REP-006,1200,2025-01-15,Prospect
+ACC-0295,Indigo Logistics,Logistics,Guwahati,East,SMB,REP-019,150,2025-10-26,Customer
+ACC-0296,Bluepeak Fabricators North,Manufacturing,Noida,North,Partner Channel,REP-013,60,2024-12-05,Prospect
+ACC-0297,Bluepeak Networks,Telecom,Ranchi,East,SMB,REP-003,150,2024-12-20,Customer
+ACC-0298,Sapphire MedEquip,Healthcare Services,Kochi,South,SMB,REP-002,400,2026-09-27,Prospect
+ACC-0299,Apex Academies,Education,Guwahati,East,Partner Channel,REP-015,5000,2026-04-18,Prospect
+ACC-0300,Zenith MedEquip,Healthcare Services,Nagpur,West,Enterprise,REP-012,1200,2025-08-05,Churned
+ACC-0301,Falcon Care Services,Healthcare Services,Hyderabad,South,SMB,REP-018,400,2026-06-19,Customer
+ACC-0302,Northstar Diagnostics,Healthcare Services,Noida,North,Mid-Market,REP-021,150,2025-07-26,Prospect
+ACC-0303,Meridian Constructions East,Construction,Patna,East,SMB,REP-019,150,2025-09-08,Prospect
+ACC-0304,Indigo Builders,Construction,Guwahati,East,Enterprise,REP-011,25,2025-06-04,Prospect
+ACC-0305,Silverline Telecom West,Telecom,Surat,West,Enterprise,REP-012,1200,2026-03-02,Customer
+ACC-0306,Orion Property Care West,Facilities Management,Surat,West,SMB,REP-004,25,2025-05-27,Prospect
+ACC-0307,Monsoon Hotels South,Hospitality,Kochi,South,Mid-Market,REP-006,25,2026-08-24,Customer
+ACC-0308,Vertex Hotels,Hospitality,Kolkata,East,Mid-Market,REP-023,150,2026-04-12,Prospect
+ACC-0309,Orion Utilities,Utilities,Nagpur,West,Mid-Market,REP-008,1200,2026-07-06,Customer
+ACC-0310,Orion Resorts,Hospitality,Noida,North,SMB,REP-017,1200,2025-12-02,Customer
+ACC-0311,Evergreen Logistics West,Logistics,Pune,West,SMB,REP-020,60,2026-02-07,Customer
+ACC-0312,Silverline MedEquip West,Healthcare Services,Nagpur,West,SMB,REP-004,25,2026-09-14,Prospect
+ACC-0313,Crescent Connect East,Telecom,Guwahati,East,Enterprise,REP-011,1200,2026-08-17,Customer
+ACC-0314,Quantum Mart West,Retail,Nagpur,West,SMB,REP-020,60,2026-05-17,Customer
+ACC-0315,Orion Facility Services,Facilities Management,Gurugram,North,Enterprise,REP-009,150,2026-03-06,Customer
+ACC-0316,Crescent MedEquip,Healthcare Services,Coimbatore,South,Enterprise,REP-010,60,2026-03-27,Prospect
+ACC-0317,Evergreen Retail,Retail,Delhi,North,Mid-Market,REP-005,150,2025-06-29,Customer
+ACC-0318,Evergreen Resorts West,Hospitality,Pune,West,Mid-Market,REP-008,400,2025-05-16,Prospect
+ACC-0319,Evergreen Academies,Education,Kochi,South,SMB,REP-002,400,2026-10-16,Customer
+ACC-0320,Cobalt Builders,Construction,Chandigarh,North,Mid-Market,REP-021,150,2025-02-17,Prospect
+ACC-0321,Bluepeak EduServices West,Education,Ahmedabad,West,SMB,REP-020,150,2025-05-18,Prospect
+ACC-0322,Apex Care Services,Healthcare Services,Hyderabad,South,SMB,REP-002,150,2025-11-20,Customer
+ACC-0323,Quantum Networks,Telecom,Nagpur,West,Enterprise,REP-012,400,2025-08-09,Customer
+ACC-0324,Nimbus EduServices,Education,Gurugram,North,Mid-Market,REP-021,60,2025-04-25,Prospect
+ACC-0325,Saffron Resorts,Hospitality,Coimbatore,South,SMB,REP-002,5000,2026-08-11,Prospect
+ACC-0326,Summit Logistics South,Logistics,Hyderabad,South,Mid-Market,REP-022,1200,2026-04-28,Customer
+ACC-0327,Northstar Constructions,Construction,Ahmedabad,West,SMB,REP-020,150,2024-12-05,Prospect
+ACC-0328,Summit Infra South,Construction,Chennai,South,Partner Channel,REP-014,60,2026-06-18,Customer
+ACC-0329,Northstar Fabricators,Manufacturing,Coimbatore,South,SMB,REP-018,150,2026-09-21,Prospect
+ACC-0330,Lotus Fabricators North,Manufacturing,Gurugram,North,Mid-Market,REP-021,1200,2026-07-02,Prospect
+ACC-0331,Cobalt Hotels South,Hospitality,Mysuru,South,Mid-Market,REP-006,5000,2025-05-12,Prospect
+ACC-0332,Trident Stores West,Retail,Nagpur,West,SMB,REP-004,150,2026-05-21,Customer
+ACC-0333,Pinnacle Stores,Retail,Surat,West,Mid-Market,REP-024,60,2026-10-29,Prospect
+ACC-0334,Horizon EduServices East,Education,Bhubaneswar,East,Enterprise,REP-011,1200,2025-05-07,Customer
+ACC-0335,Redwood Care Services,Healthcare Services,Patna,East,Partner Channel,REP-015,5000,2025-03-23,Customer
+ACC-0336,Apex Builders,Construction,Kochi,South,Mid-Market,REP-006,150,2024-12-06,Prospect
+ACC-0337,Sapphire Industries,Manufacturing,Mysuru,South,Mid-Market,REP-022,400,2025-06-09,Prospect
+ACC-0338,Nimbus Diagnostics,Healthcare Services,Ahmedabad,West,SMB,REP-020,150,2025-05-28,Customer
+ACC-0339,Sapphire Facility Services,Facilities Management,Pune,West,SMB,REP-004,60,2025-10-02,Customer
+ACC-0340,Quantum Connect,Telecom,Mysuru,South,Enterprise,REP-010,400,2025-08-09,Prospect
+ACC-0341,Vertex Constructions South,Construction,Bengaluru,South,SMB,REP-018,150,2025-08-02,Customer
+ACC-0342,Meridian Retail,Retail,Chennai,South,Enterprise,REP-010,5000,2025-06-09,Customer
+ACC-0343,Cobalt Diagnostics,Healthcare Services,Guwahati,East,SMB,REP-003,150,2026-08-02,Customer
+ACC-0344,Orion Freight,Logistics,Noida,North,Mid-Market,REP-005,60,2026-04-13,Prospect
+ACC-0345,Sapphire MedEquip North,Healthcare Services,Chandigarh,North,Mid-Market,REP-005,1200,2025-08-13,Prospect
+ACC-0346,Crescent Infra,Construction,Bhubaneswar,East,Mid-Market,REP-007,60,2026-07-30,Prospect
+ACC-0347,Bluepeak Academies,Education,Lucknow,North,SMB,REP-001,60,2026-01-23,Customer
+ACC-0348,Evergreen Infra,Construction,Delhi,North,Mid-Market,REP-021,25,2026-07-11,Customer
+ACC-0349,Horizon Constructions,Construction,Kolkata,East,SMB,REP-019,60,2026-01-31,Prospect
+ACC-0350,Granite Infra,Construction,Ranchi,East,Mid-Market,REP-023,25,2026-05-26,Customer
+ACC-0351,Granite Fabricators North,Manufacturing,Chandigarh,North,Partner Channel,REP-013,60,2026-08-24,Prospect
+ACC-0352,Monsoon Energy East,Utilities,Kolkata,East,Partner Channel,REP-015,25,2025-05-04,Customer
+ACC-0353,Nimbus EduServices West,Education,Indore,West,SMB,REP-004,150,2026-09-23,Prospect
+ACC-0354,Silverline Movers,Logistics,Coimbatore,South,Mid-Market,REP-022,25,2025-04-06,Customer
+ACC-0355,Northstar Diagnostics West,Healthcare Services,Ahmedabad,West,SMB,REP-004,25,2024-12-11,Prospect
+ACC-0356,Bluepeak Estates,Facilities Management,Kochi,South,Mid-Market,REP-006,400,2025-09-20,Prospect
+ACC-0357,Indigo Estates North,Facilities Management,Lucknow,North,Mid-Market,REP-021,5000,2025-04-22,Prospect
+ACC-0358,Monsoon Diagnostics South,Healthcare Services,Coimbatore,South,Mid-Market,REP-006,60,2025-10-31,Prospect
+ACC-0359,Pinnacle Movers,Logistics,Ahmedabad,West,SMB,REP-020,5000,2026-10-27,Prospect
+ACC-0360,Falcon Hotels South,Hospitality,Mysuru,South,SMB,REP-018,150,2026-02-28,Customer
+ACC-0361,Trident Builders,Construction,Delhi,North,Enterprise,REP-009,5000,2026-05-30,Prospect
+ACC-0362,Horizon Energy,Utilities,Ranchi,East,SMB,REP-003,25,2026-04-17,Prospect
+ACC-0363,Northstar Care Services,Healthcare Services,Chandigarh,North,Partner Channel,REP-013,5000,2025-11-30,Prospect
+ACC-0364,Summit Diagnostics South,Healthcare Services,Coimbatore,South,Mid-Market,REP-022,60,2026-03-11,Prospect
+ACC-0365,Summit Builders South,Construction,Mysuru,South,Mid-Market,REP-006,1200,2025-01-07,Prospect
+ACC-0366,Sapphire Connect,Telecom,Jaipur,North,SMB,REP-001,60,2025-10-03,Customer
+ACC-0367,Quantum Telecom East,Telecom,Guwahati,East,Partner Channel,REP-015,150,2025-04-08,Churned
+ACC-0368,Apex MedEquip,Healthcare Services,Noida,North,Mid-Market,REP-021,150,2025-01-09,Prospect
+ACC-0369,Pinnacle Fabricators,Manufacturing,Chandigarh,North,Mid-Market,REP-021,60,2025-10-30,Customer
+ACC-0370,Monsoon Stores,Retail,Lucknow,North,Mid-Market,REP-021,60,2026-06-03,Customer
+ACC-0371,Horizon Utilities,Utilities,Coimbatore,South,Partner Channel,REP-014,60,2025-04-24,Prospect
+ACC-0372,Apex Networks South,Telecom,Mysuru,South,Mid-Market,REP-006,150,2025-06-22,Customer
+ACC-0373,Evergreen Constructions,Construction,Ranchi,East,SMB,REP-003,400,2026-08-22,Prospect
+ACC-0374,Quantum Logistics,Logistics,Surat,West,Enterprise,REP-012,60,2026-06-13,Customer
+ACC-0375,Indigo Resorts,Hospitality,Delhi,North,SMB,REP-001,150,2024-12-22,Prospect
+ACC-0376,Vertex Logistics,Logistics,Mysuru,South,Partner Channel,REP-014,60,2025-02-07,Customer
+ACC-0377,Indigo Learning North,Education,Jaipur,North,SMB,REP-017,60,2026-04-12,Customer
+ACC-0378,Nimbus Logistics,Logistics,Bengaluru,South,Mid-Market,REP-006,150,2026-09-13,Customer
+ACC-0379,Nimbus Learning,Education,Bengaluru,South,SMB,REP-002,25,2025-10-28,Customer
+ACC-0380,Redwood Diagnostics West,Healthcare Services,Nagpur,West,SMB,REP-020,25,2025-08-17,Customer
+ACC-0381,Summit Hospitality,Hospitality,Hyderabad,South,Enterprise,REP-010,400,2025-01-13,Prospect
+ACC-0382,Quantum Connect South,Telecom,Hyderabad,South,SMB,REP-018,60,2025-12-09,Prospect
+ACC-0383,Horizon Movers,Logistics,Coimbatore,South,SMB,REP-002,60,2026-01-10,Churned
+ACC-0384,Crescent MedEquip West,Healthcare Services,Indore,West,SMB,REP-004,1200,2026-03-15,Customer
+ACC-0385,Trident Constructions,Construction,Ranchi,East,Mid-Market,REP-023,25,2025-02-22,Prospect
+ACC-0386,Summit Stores,Retail,Bhubaneswar,East,SMB,REP-019,150,2025-07-07,Prospect
+ACC-0387,Nimbus Learning West,Education,Indore,West,Partner Channel,REP-016,400,2026-05-11,Customer
+ACC-0388,Silverline Facility Services,Facilities Management,Patna,East,Mid-Market,REP-007,150,2025-08-31,Prospect
+ACC-0389,Meridian Infra West,Construction,Pune,West,SMB,REP-004,1200,2025-08-26,Customer
+ACC-0390,Zenith Utilities,Utilities,Noida,North,SMB,REP-017,25,2026-01-19,Customer
+ACC-0391,Cobalt Industries East,Manufacturing,Bhubaneswar,East,Enterprise,REP-011,150,2025-03-29,Prospect
+ACC-0392,Sapphire MedEquip South,Healthcare Services,Coimbatore,South,SMB,REP-018,150,2025-10-15,Prospect
+ACC-0393,Cobalt Care Services,Healthcare Services,Chandigarh,North,SMB,REP-001,150,2026-09-05,Prospect
+ACC-0394,Meridian MedEquip,Healthcare Services,Guwahati,East,Partner Channel,REP-015,5000,2025-10-27,Customer
+ACC-0395,Cobalt Constructions,Construction,Mumbai,West,Partner Channel,REP-016,25,2026-01-19,Prospect
+ACC-0396,Bluepeak Builders,Construction,Lucknow,North,Partner Channel,REP-013,150,2025-11-21,Prospect
+ACC-0397,Cobalt Connect South,Telecom,Kochi,South,Partner Channel,REP-014,150,2025-09-15,Prospect
+ACC-0398,Sapphire Telecom,Telecom,Delhi,North,Mid-Market,REP-005,400,2026-11-01,Customer
+ACC-0399,Evergreen Connect,Telecom,Surat,West,Partner Channel,REP-016,1200,2025-06-23,Customer
+ACC-0400,Redwood Stores North,Retail,Delhi,North,SMB,REP-001,25,2025-01-12,Customer

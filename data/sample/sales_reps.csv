@@ -1,0 +1,25 @@
+rep_id,rep_name,email,region,business_unit,manager_name,hire_date,quarterly_quota
+REP-001,Ishita Kulkarni,ishita.kulkarni@helixa.example,North,SMB,Suresh Reddy,2025-07-02,2500000
+REP-002,Lakshmi Mehta,lakshmi.mehta@helixa.example,South,SMB,Manish Kulkarni,2023-05-19,2500000
+REP-003,Nikhil Banerjee,nikhil.banerjee@helixa.example,East,SMB,Vikram Menon,2025-08-31,2500000
+REP-004,Varun Patel,varun.patel@helixa.example,West,SMB,Harish Iyer,2026-05-17,2500000
+REP-005,Harish Krishnan,harish.krishnan@helixa.example,North,Mid-Market,Suresh Reddy,2024-01-23,6000000
+REP-006,Varun Gupta,varun.gupta@helixa.example,South,Mid-Market,Manish Kulkarni,2023-07-25,6000000
+REP-007,Ishita Reddy,ishita.reddy@helixa.example,East,Mid-Market,Vikram Menon,2022-12-06,6000000
+REP-008,Divya Gupta,divya.gupta@helixa.example,West,Mid-Market,Harish Iyer,2023-01-31,6000000
+REP-009,Aarav Menon,aarav.menon@helixa.example,North,Enterprise,Suresh Reddy,2026-02-19,15000000
+REP-010,Neha Mehta,neha.mehta@helixa.example,South,Enterprise,Manish Kulkarni,2023-09-03,15000000
+REP-011,Varun Shetty,varun.shetty@helixa.example,East,Enterprise,Vikram Menon,2023-05-24,15000000
+REP-012,Karthik Pillai,karthik.pillai@helixa.example,West,Enterprise,Harish Iyer,2023-12-14,15000000
+REP-013,Priya Iyer,priya.iyer@helixa.example,North,Partner Channel,Suresh Reddy,2023-06-29,4000000
+REP-014,Karthik Reddy,karthik.reddy@helixa.example,South,Partner Channel,Manish Kulkarni,2023-06-04,4000000
+REP-015,Ananya Shetty,ananya.shetty@helixa.example,East,Partner Channel,Vikram Menon,2024-11-25,4000000
+REP-016,Suresh Nair,suresh.nair@helixa.example,West,Partner Channel,Harish Iyer,2026-06-09,4000000
+REP-017,Gaurav Bose,gaurav.bose@helixa.example,North,SMB,Suresh Reddy,2024-11-12,2500000
+REP-018,Pooja Joshi,pooja.joshi@helixa.example,South,SMB,Manish Kulkarni,2025-10-29,2500000
+REP-019,Meera Pillai,meera.pillai@helixa.example,East,SMB,Vikram Menon,2026-02-28,2500000
+REP-020,Rahul Krishnan,rahul.krishnan@helixa.example,West,SMB,Harish Iyer,2026-02-12,2500000
+REP-021,Suresh Bose,suresh.bose@helixa.example,North,Mid-Market,Suresh Reddy,2023-12-15,6000000
+REP-022,Suresh Pillai,suresh.pillai@helixa.example,South,Mid-Market,Manish Kulkarni,2024-09-06,6000000
+REP-023,Siddharth Chopra,siddharth.chopra@helixa.example,East,Mid-Market,Vikram Menon,2024-07-20,6000000
+REP-024,Kavya Krishnan,kavya.krishnan@helixa.example,West,Mid-Market,Harish Iyer,2023-10-10,6000000

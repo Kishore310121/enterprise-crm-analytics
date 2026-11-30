@@ -1,0 +1,1201 @@
+opportunity_id,opportunity_name,account_id,owner_rep_id,business_unit,region,opportunity_type,lead_source,stage,probability,amount,created_date,expected_close_date,closed_date,loss_reason
+OPP-00001,Nimbus Learning West - Upsell,ACC-0387,REP-016,Partner Channel,West,Upsell,Inbound,Closed Lost,0,319000.0,2026-08-06,2026-09-09,2026-09-09,Price
+OPP-00002,Nimbus Logistics - New Business,ACC-0378,REP-006,Mid-Market,South,New Business,Inbound,Closed Won,100,203000.0,2026-05-29,2026-06-16,2026-06-16,
+OPP-00003,Saffron Builders - Renewal,ACC-0201,REP-009,Enterprise,North,Renewal,Inbound,Demo Scheduled,40,784000.0,2026-11-02,2027-01-12,,
+OPP-00004,Cobalt Telecom West - Renewal,ACC-0268,REP-020,SMB,West,Renewal,Partner,Closed Won,100,93000.0,2026-05-12,2026-07-07,2026-07-07,
+OPP-00005,Horizon EduServices East - Upsell,ACC-0334,REP-011,Enterprise,East,Upsell,Outbound,Qualification,20,2624000.0,2026-10-26,2027-02-06,,
+OPP-00006,Nimbus EduServices - New Business,ACC-0324,REP-021,Mid-Market,North,New Business,Inbound,Closed Lost,0,263000.0,2026-06-28,2026-09-02,2026-09-02,Chose competitor
+OPP-00007,Meridian MedEquip - New Business,ACC-0394,REP-015,Partner Channel,East,New Business,Inbound,Closed Won,100,454000.0,2026-08-08,2026-09-06,2026-09-06,
+OPP-00008,Evergreen Movers - Upsell,ACC-0222,REP-014,Partner Channel,South,Upsell,Outbound,Closed Lost,0,497000.0,2026-02-13,2026-04-17,2026-04-17,Chose competitor
+OPP-00009,Lotus Logistics - Renewal,ACC-0029,REP-012,Enterprise,West,Renewal,Outbound,Proposal,60,2228000.0,2026-09-29,2026-12-23,,
+OPP-00010,Pinnacle Movers - New Business,ACC-0359,REP-020,SMB,West,New Business,Outbound,Closed Lost,0,84000.0,2026-07-21,2026-08-06,2026-08-06,Chose competitor
+OPP-00011,Orion Utilities - New Business,ACC-0309,REP-008,Mid-Market,West,New Business,Outbound,Closed Lost,0,467000.0,2026-04-30,2026-07-24,2026-07-24,Chose competitor
+OPP-00012,Indigo Diagnostics - New Business,ACC-0100,REP-009,Enterprise,North,New Business,Referral,Prospecting,10,4392000.0,2026-12-01,2027-03-13,,
+OPP-00013,Cobalt Property Care - New Business,ACC-0245,REP-009,Enterprise,North,New Business,Partner,Closed Lost,0,3207000.0,2026-09-09,2026-10-18,2026-10-18,No decision
+OPP-00014,Saffron Academies - Upsell,ACC-0081,REP-016,Mid-Market,West,Upsell,Event,Closed Lost,0,611000.0,2026-11-01,2026-11-27,2026-11-27,Price
+OPP-00015,Apex Fabricators - Upsell,ACC-0094,REP-023,Mid-Market,East,Upsell,Outbound,Closed Lost,0,1155000.0,2026-04-23,2026-05-05,2026-05-05,Missing feature
+OPP-00016,Saffron Builders - New Business,ACC-0201,REP-009,Enterprise,North,New Business,Outbound,Closed Lost,0,869000.0,2026-04-14,2026-08-18,2026-08-18,Price
+OPP-00017,Apex Networks South - New Business,ACC-0372,REP-006,Mid-Market,South,New Business,Event,Closed Lost,0,233000.0,2026-03-19,2026-05-20,2026-05-20,Missing feature
+OPP-00018,Falcon Telecom - Upsell,ACC-0040,REP-005,Partner Channel,North,Upsell,Event,Closed Won,100,276000.0,2026-10-26,2026-11-18,2026-11-18,
+OPP-00019,Silverline Connect - New Business,ACC-0039,REP-020,Mid-Market,West,New Business,Inbound,Closed Lost,0,397000.0,2026-08-31,2026-09-19,2026-09-19,Timing
+OPP-00020,Northstar Diagnostics - Upsell,ACC-0302,REP-021,Mid-Market,North,Upsell,Outbound,Closed Lost,0,675000.0,2026-08-05,2026-09-07,2026-09-07,Chose competitor
+OPP-00021,Falcon Movers - New Business,ACC-0261,REP-004,SMB,West,New Business,Referral,Closed Won,100,129000.0,2026-11-02,2026-11-22,2026-11-22,
+OPP-00022,Northstar Logistics East - New Business,ACC-0217,REP-011,Enterprise,East,New Business,Inbound,Negotiation,80,2196000.0,2026-08-11,2026-12-03,,
+OPP-00023,Meridian Networks - New Business,ACC-0115,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,169000.0,2026-10-17,2026-10-28,2026-10-28,Timing
+OPP-00024,Saffron Resorts - New Business,ACC-0325,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,128000.0,2026-07-01,2026-07-20,2026-07-20,Timing
+OPP-00025,Redwood Property Care - Upsell,ACC-0041,REP-010,Enterprise,South,Upsell,Inbound,Qualification,20,4251000.0,2026-10-29,2027-01-25,,
+OPP-00026,Saffron Builders - New Business,ACC-0201,REP-013,Enterprise,North,New Business,Outbound,Closed Lost,0,3174000.0,2026-08-05,2026-10-03,2026-10-03,Price
+OPP-00027,Quantum Power - Renewal,ACC-0007,REP-021,Mid-Market,North,Renewal,Outbound,Closed Won,100,299000.0,2026-06-26,2026-08-24,2026-08-24,
+OPP-00028,Redwood Retail - New Business,ACC-0083,REP-002,SMB,South,New Business,Event,Closed Lost,0,104000.0,2026-03-23,2026-04-19,2026-04-19,Missing feature
+OPP-00029,Meridian Infra West - New Business,ACC-0389,REP-004,SMB,West,New Business,Partner,Closed Lost,0,67000.0,2026-07-15,2026-07-30,2026-07-30,Chose competitor
+OPP-00030,Monsoon Logistics - New Business,ACC-0213,REP-008,Mid-Market,West,New Business,Referral,Closed Won,100,639000.0,2026-09-19,2026-10-26,2026-10-26,
+OPP-00031,Apex Infra - Upsell,ACC-0075,REP-015,Partner Channel,East,Upsell,Outbound,Closed Lost,0,575000.0,2026-04-30,2026-06-29,2026-06-29,Price
+OPP-00032,Meridian Retail - New Business,ACC-0342,REP-010,Enterprise,South,New Business,Outbound,Closed Won,100,1348000.0,2026-05-21,2026-08-12,2026-08-12,
+OPP-00033,Quantum Connect South - Upsell,ACC-0382,REP-018,SMB,South,Upsell,Referral,Closed Lost,0,114000.0,2026-04-24,2026-05-30,2026-05-30,Chose competitor
+OPP-00034,Lotus Energy North - New Business,ACC-0275,REP-021,Mid-Market,North,New Business,Referral,Closed Won,100,506000.0,2026-05-05,2026-06-27,2026-06-27,
+OPP-00035,Sapphire Telecom - New Business,ACC-0398,REP-013,Mid-Market,North,New Business,Inbound,Closed Won,100,202000.0,2026-03-30,2026-04-22,2026-04-22,
+OPP-00036,Orion Fabricators - New Business,ACC-0106,REP-017,SMB,North,New Business,Inbound,Closed Won,100,46000.0,2026-08-02,2026-08-30,2026-08-30,
+OPP-00037,Pinnacle Infra - Upsell,ACC-0091,REP-021,Mid-Market,North,Upsell,Partner,Prospecting,10,424000.0,2026-11-26,2027-01-01,,
+OPP-00038,Saffron Academies - Renewal,ACC-0081,REP-008,Mid-Market,West,Renewal,Inbound,Closed Lost,0,969000.0,2026-08-31,2026-11-03,2026-11-03,No decision
+OPP-00039,Summit Mart South - Upsell,ACC-0179,REP-018,SMB,South,Upsell,Referral,Closed Lost,0,129000.0,2026-08-14,2026-09-22,2026-09-22,Timing
+OPP-00040,Orion Telecom - New Business,ACC-0140,REP-007,Mid-Market,East,New Business,Outbound,Closed Lost,0,990000.0,2026-07-17,2026-09-11,2026-09-11,Price
+OPP-00041,Summit Mart - New Business,ACC-0020,REP-020,SMB,West,New Business,Outbound,Closed Won,100,204000.0,2026-06-22,2026-07-31,2026-07-31,
+OPP-00042,Monsoon Energy East - New Business,ACC-0352,REP-015,Partner Channel,East,New Business,Partner,Closed Won,100,300000.0,2026-06-07,2026-09-22,2026-09-22,
+OPP-00043,Cobalt Telecom West - New Business,ACC-0268,REP-020,SMB,West,New Business,Partner,Prospecting,10,172000.0,2026-12-01,2026-12-24,,
+OPP-00044,Silverline Facility Services - Upsell,ACC-0388,REP-007,Mid-Market,East,Upsell,Inbound,Proposal,60,745000.0,2026-08-11,2027-01-09,,
+OPP-00045,Evergreen Hotels - New Business,ACC-0073,REP-009,Enterprise,North,New Business,Event,Closed Lost,0,3738000.0,2026-05-03,2026-07-19,2026-07-19,Missing feature
+OPP-00046,Monsoon Estates - New Business,ACC-0104,REP-017,SMB,North,New Business,Inbound,Closed Lost,0,100000.0,2026-10-15,2026-11-21,2026-11-21,Price
+OPP-00047,Orion Property Care West - New Business,ACC-0306,REP-012,SMB,West,New Business,Event,Closed Lost,0,298000.0,2026-03-16,2026-04-21,2026-04-21,Chose competitor
+OPP-00048,Summit Builders - Renewal,ACC-0126,REP-010,Enterprise,South,Renewal,Inbound,Qualification,20,1280000.0,2026-11-11,2027-01-19,,
+OPP-00049,Cobalt Property Care - New Business,ACC-0245,REP-009,Enterprise,North,New Business,Event,Demo Scheduled,40,2844000.0,2026-07-31,2027-02-23,,
+OPP-00050,Vertex Constructions - New Business,ACC-0027,REP-011,SMB,East,New Business,Inbound,Closed Lost,0,203000.0,2026-07-16,2026-09-23,2026-09-23,Price
+OPP-00051,Monsoon Retail - New Business,ACC-0218,REP-007,Mid-Market,East,New Business,Outbound,Closed Lost,0,605000.0,2026-05-13,2026-06-23,2026-06-23,Chose competitor
+OPP-00052,Redwood Stores North - Renewal,ACC-0400,REP-001,SMB,North,Renewal,Partner,Closed Won,100,128000.0,2026-04-04,2026-05-19,2026-05-19,
+OPP-00053,Orion Utilities - New Business,ACC-0309,REP-008,Mid-Market,West,New Business,Outbound,Closed Won,100,1221000.0,2026-09-01,2026-11-09,2026-11-09,
+OPP-00054,Evergreen Hotels East - Upsell,ACC-0282,REP-011,Enterprise,East,Upsell,Partner,Qualification,20,2631000.0,2026-11-21,2026-12-31,,
+OPP-00055,Falcon Care Services - Upsell,ACC-0301,REP-002,SMB,South,Upsell,Outbound,Prospecting,10,499000.0,2026-11-30,2027-01-05,,
+OPP-00056,Pinnacle Energy - Renewal,ACC-0015,REP-003,SMB,East,Renewal,Partner,Proposal,60,84000.0,2026-11-17,2026-12-05,,
+OPP-00057,Orion Hotels - New Business,ACC-0111,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,1008000.0,2026-10-27,2026-11-20,2026-11-20,Timing
+OPP-00058,Bluepeak EduServices - New Business,ACC-0018,REP-009,Enterprise,North,New Business,Outbound,Qualification,20,2386000.0,2026-11-12,2027-01-01,,
+OPP-00059,Saffron Constructions - Renewal,ACC-0037,REP-010,Enterprise,South,Renewal,Inbound,Closed Lost,0,3385000.0,2026-07-13,2026-11-20,2026-11-20,Chose competitor
+OPP-00060,Orion Industries - New Business,ACC-0002,REP-018,SMB,South,New Business,Event,Closed Won,100,133000.0,2026-09-24,2026-10-30,2026-10-30,
+OPP-00061,Evergreen Hotels - Renewal,ACC-0073,REP-009,Enterprise,North,Renewal,Inbound,Qualification,20,2681000.0,2026-10-20,2027-02-17,,
+OPP-00062,Horizon Retail - New Business,ACC-0054,REP-024,Mid-Market,West,New Business,Outbound,Closed Lost,0,1102000.0,2026-06-10,2026-07-25,2026-07-25,No decision
+OPP-00063,Saffron Facility Services - New Business,ACC-0085,REP-016,Partner Channel,West,New Business,Referral,Closed Won,100,511000.0,2026-06-04,2026-06-23,2026-06-23,
+OPP-00064,Evergreen Infra - New Business,ACC-0348,REP-021,Mid-Market,North,New Business,Inbound,Closed Won,100,397000.0,2026-04-20,2026-09-10,2026-09-10,
+OPP-00065,Monsoon Retail - New Business,ACC-0218,REP-007,Mid-Market,East,New Business,Outbound,Closed Lost,0,457000.0,2026-10-09,2026-12-01,2026-12-01,Missing feature
+OPP-00066,Granite Retail - Upsell,ACC-0161,REP-007,Mid-Market,East,Upsell,Referral,Closed Won,100,619000.0,2026-01-05,2026-03-29,2026-03-29,
+OPP-00067,Monsoon Engineering - New Business,ACC-0061,REP-013,Partner Channel,North,New Business,Outbound,Closed Won,100,504000.0,2026-05-19,2026-06-23,2026-06-23,
+OPP-00068,Crescent Infra - Upsell,ACC-0346,REP-007,Mid-Market,East,Upsell,Partner,Prospecting,10,659000.0,2026-11-30,2027-02-25,,
+OPP-00069,Lotus Power - Renewal,ACC-0147,REP-013,Partner Channel,North,Renewal,Inbound,Closed Lost,0,419000.0,2026-01-30,2026-03-03,2026-03-03,Price
+OPP-00070,Lotus Logistics - New Business,ACC-0029,REP-012,Enterprise,West,New Business,Event,Closed Lost,0,2254000.0,2026-09-22,2026-10-23,2026-10-23,Chose competitor
+OPP-00071,Vertex Freight - Upsell,ACC-0076,REP-008,Mid-Market,West,Upsell,Partner,Closed Lost,0,845000.0,2026-09-28,2026-11-27,2026-11-27,Chose competitor
+OPP-00072,Cobalt Networks - Upsell,ACC-0099,REP-014,Partner Channel,South,Upsell,Event,Closed Lost,0,949000.0,2026-06-16,2026-08-23,2026-08-23,Price
+OPP-00073,Cobalt Freight - New Business,ACC-0215,REP-021,Mid-Market,North,New Business,Event,Closed Won,100,485000.0,2026-04-18,2026-07-01,2026-07-01,
+OPP-00074,Falcon Telecom - New Business,ACC-0040,REP-013,Partner Channel,North,New Business,Referral,Closed Lost,0,105000.0,2026-05-16,2026-06-19,2026-06-19,Price
+OPP-00075,Sapphire Power - Upsell,ACC-0105,REP-004,SMB,West,Upsell,Event,Closed Lost,0,113000.0,2026-10-11,2026-10-25,2026-10-25,Timing
+OPP-00076,Crescent Utilities - New Business,ACC-0077,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,221000.0,2026-09-25,2026-10-06,2026-10-06,Timing
+OPP-00077,Apex Builders - Upsell,ACC-0336,REP-006,Mid-Market,South,Upsell,Referral,Closed Lost,0,829000.0,2026-06-05,2026-07-08,2026-07-08,No decision
+OPP-00078,Meridian Networks - New Business,ACC-0115,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,61000.0,2026-11-01,2026-11-19,2026-11-19,Timing
+OPP-00079,Evergreen Movers - Upsell,ACC-0222,REP-014,Partner Channel,South,Upsell,Outbound,Closed Lost,0,181000.0,2026-10-07,2026-10-25,2026-10-25,Timing
+OPP-00080,Cobalt Resorts - New Business,ACC-0119,REP-023,Mid-Market,East,New Business,Inbound,Closed Won,100,514000.0,2026-09-05,2026-09-24,2026-09-24,
+OPP-00081,Falcon Diagnostics - New Business,ACC-0136,REP-022,Mid-Market,South,New Business,Inbound,Closed Lost,0,594000.0,2026-07-21,2026-08-24,2026-08-24,Price
+OPP-00082,Northstar Constructions - New Business,ACC-0327,REP-020,SMB,West,New Business,Inbound,Closed Lost,0,87000.0,2026-10-02,2026-10-20,2026-10-20,Missing feature
+OPP-00083,Silverline Movers - New Business,ACC-0354,REP-022,Mid-Market,South,New Business,Inbound,Closed Lost,0,942000.0,2026-09-14,2026-11-15,2026-11-15,Timing
+OPP-00084,Summit Hospitality - Renewal,ACC-0381,REP-010,Enterprise,South,Renewal,Outbound,Closed Lost,0,3367000.0,2026-07-19,2026-09-23,2026-09-23,Missing feature
+OPP-00085,Saffron Retail - Upsell,ACC-0186,REP-019,SMB,East,Upsell,Inbound,Closed Won,100,75000.0,2026-06-16,2026-06-27,2026-06-27,
+OPP-00086,Sapphire Connect - Upsell,ACC-0366,REP-001,SMB,North,Upsell,Event,Closed Won,100,216000.0,2026-08-27,2026-10-16,2026-10-16,
+OPP-00087,Northstar Academies - Upsell,ACC-0220,REP-002,SMB,South,Upsell,Referral,Prospecting,10,49000.0,2026-11-27,2026-11-04,,
+OPP-00088,Pinnacle Energy - New Business,ACC-0015,REP-003,SMB,East,New Business,Outbound,Proposal,60,142000.0,2026-11-12,2026-12-09,,
+OPP-00089,Crescent MedEquip West - Renewal,ACC-0384,REP-004,SMB,West,Renewal,Inbound,Closed Won,100,150000.0,2026-07-03,2026-08-03,2026-08-03,
+OPP-00090,Vertex Logistics - New Business,ACC-0376,REP-014,Partner Channel,South,New Business,Referral,Closed Won,100,120000.0,2026-08-15,2026-09-21,2026-09-21,
+OPP-00091,Cobalt Facility Services - Upsell,ACC-0118,REP-004,SMB,West,Upsell,Referral,Closed Lost,0,293000.0,2026-10-18,2026-11-21,2026-11-21,Timing
+OPP-00092,Northstar Hospitality - Renewal,ACC-0242,REP-011,Enterprise,East,Renewal,Inbound,Closed Lost,0,2816000.0,2026-03-14,2026-09-02,2026-09-02,Timing
+OPP-00093,Falcon Care Services - Renewal,ACC-0301,REP-018,SMB,South,Renewal,Inbound,Closed Lost,0,133000.0,2026-10-30,2026-11-11,2026-11-11,Chose competitor
+OPP-00094,Nimbus Retail - New Business,ACC-0011,REP-023,Mid-Market,East,New Business,Outbound,Closed Won,100,577000.0,2026-04-05,2026-06-05,2026-06-05,
+OPP-00095,Saffron Academies - New Business,ACC-0081,REP-008,Mid-Market,West,New Business,Inbound,Negotiation,80,545000.0,2026-10-22,2026-12-09,,
+OPP-00096,Lotus Connect - New Business,ACC-0181,REP-013,Partner Channel,North,New Business,Referral,Closed Lost,0,521000.0,2026-07-30,2026-09-21,2026-09-21,Timing
+OPP-00097,Northstar Diagnostics - Upsell,ACC-0302,REP-021,Mid-Market,North,Upsell,Outbound,Negotiation,80,231000.0,2026-09-02,2026-12-22,,
+OPP-00098,Pinnacle Fabricators - New Business,ACC-0369,REP-021,Mid-Market,North,New Business,Partner,Qualification,20,189000.0,2026-11-19,2026-12-26,,
+OPP-00099,Summit Infra South - New Business,ACC-0328,REP-010,Partner Channel,South,New Business,Outbound,Prospecting,10,746000.0,2026-11-24,2027-02-17,,
+OPP-00100,Granite Fabricators North - New Business,ACC-0351,REP-013,Partner Channel,North,New Business,Partner,Closed Lost,0,569000.0,2026-08-04,2026-11-23,2026-11-23,Timing
+OPP-00101,Quantum Utilities - New Business,ACC-0209,REP-014,Partner Channel,South,New Business,Referral,Closed Lost,0,851000.0,2026-08-21,2026-10-30,2026-10-30,Missing feature
+OPP-00102,Pinnacle Freight - Upsell,ACC-0230,REP-005,Mid-Market,North,Upsell,Partner,Qualification,20,711000.0,2026-10-29,2027-01-21,,
+OPP-00103,Trident Hospitality - Renewal,ACC-0117,REP-019,SMB,East,Renewal,Outbound,Closed Lost,0,95000.0,2026-11-17,2026-11-30,2026-11-30,No decision
+OPP-00104,Apex Freight - New Business,ACC-0043,REP-010,Enterprise,South,New Business,Outbound,Closed Lost,0,2798000.0,2026-07-09,2026-09-23,2026-09-23,Chose competitor
+OPP-00105,Pinnacle Movers - New Business,ACC-0359,REP-020,SMB,West,New Business,Outbound,Closed Lost,0,236000.0,2026-07-30,2026-08-12,2026-08-12,Chose competitor
+OPP-00106,Zenith Logistics East - New Business,ACC-0233,REP-019,SMB,East,New Business,Partner,Closed Lost,0,373000.0,2026-10-17,2026-11-05,2026-11-05,Chose competitor
+OPP-00107,Sapphire Mart - Upsell,ACC-0062,REP-017,SMB,North,Upsell,Inbound,Closed Lost,0,336000.0,2026-05-09,2026-06-29,2026-06-29,Price
+OPP-00108,Redwood Diagnostics West - New Business,ACC-0380,REP-020,SMB,West,New Business,Outbound,Negotiation,80,291000.0,2026-10-24,2026-12-09,,
+OPP-00109,Vertex Constructions South - New Business,ACC-0341,REP-018,SMB,South,New Business,Partner,Closed Won,100,89000.0,2026-06-03,2026-06-21,2026-06-21,
+OPP-00110,Cobalt Logistics - New Business,ACC-0276,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,84000.0,2026-09-03,2026-11-24,2026-11-24,Missing feature
+OPP-00111,Pinnacle Infra - Upsell,ACC-0091,REP-021,Mid-Market,North,Upsell,Outbound,Prospecting,10,543000.0,2026-11-27,2026-12-26,,
+OPP-00112,Quantum Telecom - Renewal,ACC-0172,REP-010,Enterprise,South,Renewal,Inbound,Qualification,20,2007000.0,2026-11-04,2027-01-27,,
+OPP-00113,Redwood Diagnostics - New Business,ACC-0068,REP-017,SMB,North,New Business,Outbound,Closed Lost,0,196000.0,2026-05-08,2026-05-30,2026-05-30,Price
+OPP-00114,Pinnacle Facility Services - New Business,ACC-0231,REP-013,Partner Channel,North,New Business,Partner,Proposal,60,354000.0,2026-10-19,2026-12-27,,
+OPP-00115,Orion Resorts - Upsell,ACC-0310,REP-017,SMB,North,Upsell,Inbound,Closed Lost,0,52000.0,2026-04-19,2026-06-07,2026-06-07,Price
+OPP-00116,Trident Learning - Upsell,ACC-0163,REP-020,SMB,West,Upsell,Event,Closed Won,100,163000.0,2026-09-05,2026-10-09,2026-10-09,
+OPP-00117,Vertex Utilities - Upsell,ACC-0235,REP-017,SMB,North,Upsell,Event,Closed Won,100,136000.0,2026-10-05,2026-11-04,2026-11-04,
+OPP-00118,Apex Networks - New Business,ACC-0127,REP-010,Enterprise,South,New Business,Referral,Qualification,20,2399000.0,2026-11-05,2027-02-22,,
+OPP-00119,Redwood Property Care - New Business,ACC-0041,REP-010,Enterprise,South,New Business,Inbound,Closed Lost,0,2754000.0,2026-02-13,2026-04-03,2026-04-03,Chose competitor
+OPP-00120,Redwood Stores - New Business,ACC-0096,REP-014,Partner Channel,South,New Business,Referral,Closed Lost,0,1101000.0,2026-09-05,2026-10-12,2026-10-12,Timing
+OPP-00121,Nimbus EduServices - Upsell,ACC-0324,REP-021,Mid-Market,North,Upsell,Event,Closed Lost,0,357000.0,2026-10-24,2026-11-30,2026-11-30,Missing feature
+OPP-00122,Quantum Facility Services - Upsell,ACC-0244,REP-014,Partner Channel,South,Upsell,Inbound,Closed Won,100,701000.0,2026-05-03,2026-05-20,2026-05-20,
+OPP-00123,Trident Infra - New Business,ACC-0025,REP-006,Mid-Market,South,New Business,Outbound,Closed Lost,0,246000.0,2026-02-25,2026-04-03,2026-04-03,Price
+OPP-00124,Monsoon Stores - Renewal,ACC-0370,REP-021,Mid-Market,North,Renewal,Referral,Closed Lost,0,410000.0,2026-09-04,2026-11-09,2026-11-09,Chose competitor
+OPP-00125,Bluepeak Logistics - New Business,ACC-0088,REP-001,SMB,North,New Business,Partner,Demo Scheduled,40,236000.0,2026-11-04,2027-01-04,,
+OPP-00126,Saffron Logistics - Upsell,ACC-0142,REP-010,Enterprise,South,Upsell,Outbound,Prospecting,10,3394000.0,2026-11-01,2027-07-20,,
+OPP-00127,Evergreen Power - New Business,ACC-0258,REP-022,Mid-Market,South,New Business,Partner,Closed Lost,0,1078000.0,2026-04-25,2026-06-20,2026-06-20,Timing
+OPP-00128,Evergreen Industries - Renewal,ACC-0153,REP-021,Mid-Market,North,Renewal,Referral,Qualification,20,565000.0,2026-11-02,2027-01-28,,
+OPP-00129,Redwood Logistics - New Business,ACC-0080,REP-005,Mid-Market,North,New Business,Outbound,Closed Won,100,822000.0,2026-10-15,2026-11-24,2026-11-24,
+OPP-00130,Zenith MedEquip - Upsell,ACC-0300,REP-012,Enterprise,West,Upsell,Outbound,Closed Won,100,2654000.0,2026-09-14,2026-11-07,2026-11-07,
+OPP-00131,Pinnacle Resorts - New Business,ACC-0174,REP-001,SMB,North,New Business,Inbound,Closed Won,100,119000.0,2026-06-15,2026-07-08,2026-07-08,
+OPP-00132,Indigo Diagnostics - New Business,ACC-0100,REP-009,Enterprise,North,New Business,Inbound,Negotiation,80,3975000.0,2026-08-20,2026-12-10,,
+OPP-00133,Northstar Stores - Upsell,ACC-0160,REP-011,Enterprise,East,Upsell,Event,Proposal,60,7205000.0,2026-08-04,2026-11-27,,
+OPP-00134,Lotus Academies - Renewal,ACC-0157,REP-020,SMB,West,Renewal,Inbound,Closed Lost,0,141000.0,2026-10-17,2026-11-20,2026-11-20,Missing feature
+OPP-00135,Horizon Networks - New Business,ACC-0193,REP-001,SMB,North,New Business,Referral,Qualification,20,224000.0,2026-11-22,2026-12-28,,
+OPP-00136,Silverline Estates West - New Business,ACC-0152,REP-004,SMB,West,New Business,Partner,Closed Won,100,138000.0,2026-10-16,2026-11-28,2026-11-28,
+OPP-00137,Granite Resorts South - New Business,ACC-0112,REP-018,Mid-Market,South,New Business,Outbound,Closed Lost,0,498000.0,2026-01-16,2026-03-04,2026-03-04,No decision
+OPP-00138,Pinnacle Engineering South - New Business,ACC-0236,REP-010,Enterprise,South,New Business,Partner,Closed Lost,0,3310000.0,2026-09-29,2026-11-13,2026-11-13,Timing
+OPP-00139,Summit Resorts - Renewal,ACC-0189,REP-016,Partner Channel,West,Renewal,Inbound,Closed Lost,0,427000.0,2026-03-17,2026-04-03,2026-04-03,Missing feature
+OPP-00140,Redwood Diagnostics - Renewal,ACC-0068,REP-017,SMB,North,Renewal,Partner,Closed Won,100,227000.0,2026-03-18,2026-04-28,2026-04-28,
+OPP-00141,Silverline MedEquip - New Business,ACC-0038,REP-009,Enterprise,North,New Business,Inbound,Qualification,20,1595000.0,2026-11-10,2027-01-17,,
+OPP-00142,Evergreen Logistics West - New Business,ACC-0311,REP-004,SMB,West,New Business,Outbound,Closed Won,100,257000.0,2026-10-13,2026-10-29,2026-10-29,
+OPP-00143,Evergreen Academies - Upsell,ACC-0319,REP-002,SMB,South,Upsell,Inbound,Closed Lost,0,112000.0,2026-07-31,2026-09-13,2026-09-13,Missing feature
+OPP-00144,Lotus MedEquip - Renewal,ACC-0203,REP-006,Mid-Market,South,Renewal,Referral,Closed Won,100,1695000.0,2026-06-29,2026-08-04,2026-08-04,
+OPP-00145,Sapphire MedEquip - New Business,ACC-0298,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,248000.0,2026-05-30,2026-06-16,2026-06-16,Price
+OPP-00146,Northstar Hospitality - New Business,ACC-0242,REP-011,Enterprise,East,New Business,Referral,Closed Won,100,2911000.0,2026-07-03,2026-10-25,2026-10-25,
+OPP-00147,Evergreen Retail - Upsell,ACC-0317,REP-017,Mid-Market,North,Upsell,Inbound,Qualification,20,133000.0,2026-11-19,2026-12-21,,
+OPP-00148,Falcon Telecom - New Business,ACC-0040,REP-013,Partner Channel,North,New Business,Partner,Closed Lost,0,405000.0,2026-05-24,2026-08-02,2026-08-02,No decision
+OPP-00149,Silverline Property Care West - New Business,ACC-0280,REP-020,SMB,West,New Business,Inbound,Demo Scheduled,40,79000.0,2026-11-09,2026-12-26,,
+OPP-00150,Monsoon Diagnostics - New Business,ACC-0141,REP-013,Partner Channel,North,New Business,Partner,Negotiation,80,426000.0,2026-10-18,2026-12-07,,
+OPP-00151,Bluepeak Networks - New Business,ACC-0297,REP-003,SMB,East,New Business,Event,Closed Lost,0,152000.0,2026-10-17,2026-11-06,2026-11-06,Timing
+OPP-00152,Indigo Utilities - Renewal,ACC-0248,REP-007,Mid-Market,East,Renewal,Partner,Closed Lost,0,590000.0,2026-04-02,2026-05-15,2026-05-15,Chose competitor
+OPP-00153,Zenith MedEquip - Renewal,ACC-0300,REP-008,Enterprise,West,Renewal,Inbound,Closed Lost,0,8856000.0,2026-07-12,2026-09-10,2026-09-10,No decision
+OPP-00154,Nimbus Retail - New Business,ACC-0011,REP-023,Mid-Market,East,New Business,Inbound,Closed Lost,0,674000.0,2026-06-16,2026-09-09,2026-09-09,Timing
+OPP-00155,Bluepeak EduServices West - New Business,ACC-0321,REP-020,SMB,West,New Business,Inbound,Prospecting,10,115000.0,2026-11-26,2027-02-16,,
+OPP-00156,Falcon Constructions - Upsell,ACC-0177,REP-007,Mid-Market,East,Upsell,Partner,Closed Lost,0,876000.0,2026-02-26,2026-05-15,2026-05-15,Timing
+OPP-00157,Vertex Retail South - New Business,ACC-0135,REP-006,Mid-Market,South,New Business,Referral,Closed Lost,0,901000.0,2026-05-10,2026-06-18,2026-06-18,Missing feature
+OPP-00158,Silverline Telecom West - Renewal,ACC-0305,REP-012,Enterprise,West,Renewal,Partner,Closed Lost,0,4472000.0,2026-04-22,2026-06-21,2026-06-21,Price
+OPP-00159,Vertex Constructions South - New Business,ACC-0341,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,137000.0,2026-01-18,2026-02-06,2026-02-06,No decision
+OPP-00160,Silverline Connect South - New Business,ACC-0089,REP-006,Enterprise,South,New Business,Referral,Closed Won,100,3424000.0,2026-07-18,2026-10-02,2026-10-02,
+OPP-00161,Quantum Learning - New Business,ACC-0010,REP-010,Enterprise,South,New Business,Referral,Proposal,60,2403000.0,2026-10-23,2026-12-16,,
+OPP-00162,Vertex Logistics - New Business,ACC-0376,REP-014,Partner Channel,South,New Business,Outbound,Closed Lost,0,522000.0,2026-09-05,2026-10-08,2026-10-08,Price
+OPP-00163,Crescent Utilities - Renewal,ACC-0077,REP-002,SMB,South,Renewal,Outbound,Closed Lost,0,117000.0,2026-09-15,2026-10-12,2026-10-12,No decision
+OPP-00164,Falcon Telecom - New Business,ACC-0040,REP-013,Partner Channel,North,New Business,Partner,Closed Lost,0,1558000.0,2026-10-16,2026-11-28,2026-11-28,Price
+OPP-00165,Redwood Academies - Upsell,ACC-0122,REP-019,SMB,East,Upsell,Referral,Closed Lost,0,168000.0,2026-07-30,2026-09-09,2026-09-09,Chose competitor
+OPP-00166,Silverline Estates - New Business,ACC-0074,REP-022,Mid-Market,South,New Business,Outbound,Qualification,20,1068000.0,2026-11-26,2026-11-06,,
+OPP-00167,Zenith Estates - Upsell,ACC-0023,REP-010,SMB,South,Upsell,Referral,Closed Lost,0,163000.0,2026-10-19,2026-11-06,2026-11-06,Chose competitor
+OPP-00168,Northstar Logistics - Upsell,ACC-0093,REP-005,Mid-Market,North,Upsell,Referral,Closed Lost,0,1246000.0,2026-05-04,2026-05-31,2026-05-31,Price
+OPP-00169,Cobalt Telecom - New Business,ACC-0192,REP-010,Enterprise,South,New Business,Event,Prospecting,10,2405000.0,2026-11-16,2027-03-24,,
+OPP-00170,Falcon Energy - Upsell,ACC-0272,REP-008,Mid-Market,West,Upsell,Partner,Closed Won,100,1171000.0,2026-06-10,2026-07-30,2026-07-30,
+OPP-00171,Pinnacle Facility Services - Upsell,ACC-0231,REP-013,Partner Channel,North,Upsell,Outbound,Closed Lost,0,201000.0,2026-03-10,2026-04-06,2026-04-06,Chose competitor
+OPP-00172,Falcon Hotels North - Renewal,ACC-0232,REP-005,Mid-Market,North,Renewal,Referral,Proposal,60,753000.0,2026-10-30,2026-12-13,,
+OPP-00173,Silverline MedEquip - New Business,ACC-0038,REP-009,Enterprise,North,New Business,Outbound,Closed Lost,0,1871000.0,2026-01-18,2026-03-19,2026-03-19,Missing feature
+OPP-00174,Evergreen Retail - New Business,ACC-0317,REP-005,Mid-Market,North,New Business,Outbound,Closed Won,100,529000.0,2026-05-19,2026-11-11,2026-11-11,
+OPP-00175,Granite Movers - Upsell,ACC-0216,REP-010,Enterprise,South,Upsell,Inbound,Prospecting,10,2901000.0,2026-11-17,2027-02-14,,
+OPP-00176,Saffron Resorts - New Business,ACC-0325,REP-002,SMB,South,New Business,Inbound,Qualification,20,130000.0,2026-11-07,2027-02-08,,
+OPP-00177,Evergreen Energy - New Business,ACC-0180,REP-024,Mid-Market,West,New Business,Event,Closed Lost,0,724000.0,2026-09-22,2026-10-25,2026-10-25,Missing feature
+OPP-00178,Granite Connect - New Business,ACC-0053,REP-024,Mid-Market,West,New Business,Event,Closed Lost,0,613000.0,2026-09-21,2026-11-29,2026-11-29,Price
+OPP-00179,Granite Academies North - New Business,ACC-0166,REP-017,SMB,North,New Business,Outbound,Closed Won,100,66000.0,2026-04-11,2026-04-28,2026-04-28,
+OPP-00180,Orion Energy South - New Business,ACC-0109,REP-010,Enterprise,South,New Business,Inbound,Demo Scheduled,40,2054000.0,2026-10-30,2026-12-26,,
+OPP-00181,Sapphire MedEquip South - Upsell,ACC-0392,REP-018,SMB,South,Upsell,Referral,Closed Lost,0,73000.0,2026-04-01,2026-05-16,2026-05-16,No decision
+OPP-00182,Summit Infra South - Upsell,ACC-0328,REP-014,Partner Channel,South,Upsell,Inbound,Closed Won,100,506000.0,2026-07-03,2026-09-06,2026-09-06,
+OPP-00183,Evergreen Fabricators - New Business,ACC-0042,REP-003,SMB,East,New Business,Outbound,Closed Lost,0,221000.0,2026-10-31,2026-11-27,2026-11-27,Price
+OPP-00184,Cobalt Infra - Upsell,ACC-0249,REP-003,SMB,East,Upsell,Outbound,Proposal,60,329000.0,2026-10-30,2026-12-12,,
+OPP-00185,Bluepeak Stores - Renewal,ACC-0289,REP-020,SMB,West,Renewal,Referral,Prospecting,10,145000.0,2026-11-28,2026-11-04,,
+OPP-00186,Trident Infra - Renewal,ACC-0025,REP-006,Mid-Market,South,Renewal,Outbound,Closed Lost,0,968000.0,2026-08-27,2026-09-23,2026-09-23,No decision
+OPP-00187,Trident Hospitality - New Business,ACC-0117,REP-019,SMB,East,New Business,Inbound,Closed Lost,0,94000.0,2026-09-27,2026-11-12,2026-11-12,Timing
+OPP-00188,Apex Logistics - Upsell,ACC-0284,REP-011,Enterprise,East,Upsell,Outbound,Qualification,20,2769000.0,2026-10-21,2027-02-16,,
+OPP-00189,Vertex Constructions - New Business,ACC-0027,REP-019,SMB,East,New Business,Outbound,Closed Lost,0,371000.0,2026-01-16,2026-02-05,2026-02-05,Missing feature
+OPP-00190,Quantum Networks - New Business,ACC-0323,REP-012,Enterprise,West,New Business,Outbound,Closed Lost,0,3107000.0,2026-08-24,2026-10-27,2026-10-27,Chose competitor
+OPP-00191,Trident Stores West - New Business,ACC-0332,REP-004,SMB,West,New Business,Inbound,Prospecting,10,122000.0,2026-11-27,2026-12-22,,
+OPP-00192,Evergreen Academies - Upsell,ACC-0319,REP-002,SMB,South,Upsell,Referral,Closed Won,100,391000.0,2026-05-29,2026-06-21,2026-06-21,
+OPP-00193,Monsoon Academies West - Upsell,ACC-0072,REP-024,Mid-Market,West,Upsell,Referral,Closed Won,100,480000.0,2026-09-16,2026-11-27,2026-11-27,
+OPP-00194,Horizon Builders - New Business,ACC-0139,REP-018,SMB,South,New Business,Outbound,Prospecting,10,191000.0,2026-12-01,2026-11-11,,
+OPP-00195,Quantum Telecom East - Renewal,ACC-0367,REP-015,Partner Channel,East,Renewal,Outbound,Closed Won,100,2187000.0,2026-09-28,2026-11-29,2026-11-29,
+OPP-00196,Saffron Infra - New Business,ACC-0225,REP-019,SMB,East,New Business,Referral,Prospecting,10,136000.0,2026-11-27,2027-01-03,,
+OPP-00197,Lotus Energy North - New Business,ACC-0275,REP-021,Mid-Market,North,New Business,Referral,Demo Scheduled,40,918000.0,2026-10-26,2027-01-09,,
+OPP-00198,Vertex Constructions South - Upsell,ACC-0341,REP-018,SMB,South,Upsell,Outbound,Closed Won,100,155000.0,2026-05-17,2026-06-22,2026-06-22,
+OPP-00199,Apex Estates - New Business,ACC-0028,REP-016,Partner Channel,West,New Business,Inbound,Closed Won,100,413000.0,2026-08-12,2026-09-14,2026-09-14,
+OPP-00200,Saffron Mart - Renewal,ACC-0247,REP-021,Mid-Market,North,Renewal,Outbound,Prospecting,10,1518000.0,2026-11-24,2027-01-26,,
+OPP-00201,Northstar Logistics - Renewal,ACC-0093,REP-005,Mid-Market,North,Renewal,Event,Closed Lost,0,362000.0,2026-02-02,2026-03-31,2026-03-31,Timing
+OPP-00202,Quantum Resorts West - New Business,ACC-0226,REP-012,Enterprise,West,New Business,Inbound,Closed Lost,0,1427000.0,2026-04-01,2026-06-03,2026-06-03,Chose competitor
+OPP-00203,Orion Fabricators - New Business,ACC-0106,REP-017,SMB,North,New Business,Referral,Closed Lost,0,152000.0,2026-04-18,2026-05-03,2026-05-03,Chose competitor
+OPP-00204,Orion Academies - New Business,ACC-0132,REP-005,Mid-Market,North,New Business,Event,Proposal,60,597000.0,2026-11-04,2026-12-08,,
+OPP-00205,Cobalt Resorts - Upsell,ACC-0119,REP-023,Mid-Market,East,Upsell,Inbound,Closed Lost,0,1686000.0,2026-01-09,2026-03-02,2026-03-02,Timing
+OPP-00206,Falcon Care Services - Renewal,ACC-0301,REP-018,SMB,South,Renewal,Outbound,Closed Lost,0,83000.0,2026-07-26,2026-08-17,2026-08-17,Timing
+OPP-00207,Crescent Connect - Renewal,ACC-0221,REP-007,Mid-Market,East,Renewal,Event,Closed Lost,0,216000.0,2026-09-13,2026-10-23,2026-10-23,Chose competitor
+OPP-00208,Falcon Constructions - Upsell,ACC-0177,REP-007,Mid-Market,East,Upsell,Referral,Prospecting,10,886000.0,2026-11-30,2026-12-25,,
+OPP-00209,Evergreen Retail - Upsell,ACC-0317,REP-005,Mid-Market,North,Upsell,Inbound,Prospecting,10,179000.0,2026-11-26,2027-01-09,,
+OPP-00210,Summit Diagnostics - New Business,ACC-0084,REP-013,Partner Channel,North,New Business,Outbound,Demo Scheduled,40,672000.0,2026-11-11,2026-11-13,,
+OPP-00211,Evergreen Power - Upsell,ACC-0258,REP-022,Mid-Market,South,Upsell,Inbound,Demo Scheduled,40,738000.0,2026-09-13,2027-02-19,,
+OPP-00212,Northstar Hospitality - Upsell,ACC-0242,REP-019,Enterprise,East,Upsell,Inbound,Qualification,20,2652000.0,2026-11-05,2027-01-12,,
+OPP-00213,Nimbus EduServices - New Business,ACC-0324,REP-021,Mid-Market,North,New Business,Outbound,Demo Scheduled,40,616000.0,2026-09-27,2026-11-08,,
+OPP-00214,Evergreen Constructions - New Business,ACC-0373,REP-003,SMB,East,New Business,Inbound,Closed Lost,0,147000.0,2026-04-17,2026-05-08,2026-05-08,Price
+OPP-00215,Monsoon Hospitality - Renewal,ACC-0120,REP-012,Enterprise,West,Renewal,Outbound,Negotiation,80,1488000.0,2026-09-08,2026-12-05,,
+OPP-00216,Evergreen Academies - Renewal,ACC-0319,REP-002,SMB,South,Renewal,Inbound,Closed Lost,0,197000.0,2026-06-13,2026-06-28,2026-06-28,No decision
+OPP-00217,Crescent Infra - Upsell,ACC-0346,REP-007,Mid-Market,East,Upsell,Outbound,Closed Lost,0,1096000.0,2026-08-04,2026-09-12,2026-09-12,No decision
+OPP-00218,Meridian Movers South - New Business,ACC-0250,REP-010,Enterprise,South,New Business,Event,Demo Scheduled,40,1900000.0,2026-10-16,2027-01-04,,
+OPP-00219,Orion Facility Services - New Business,ACC-0315,REP-009,Enterprise,North,New Business,Outbound,Closed Lost,0,2626000.0,2026-05-17,2026-08-15,2026-08-15,Missing feature
+OPP-00220,Silverline Energy - New Business,ACC-0113,REP-005,Mid-Market,North,New Business,Partner,Qualification,20,1042000.0,2026-11-22,2027-01-05,,
+OPP-00221,Pinnacle Logistics - New Business,ACC-0129,REP-019,SMB,East,New Business,Outbound,Demo Scheduled,40,78000.0,2026-11-14,2026-12-21,,
+OPP-00222,Monsoon Hospitality West - New Business,ACC-0156,REP-020,SMB,West,New Business,Event,Closed Lost,0,70000.0,2026-10-24,2026-11-28,2026-11-28,Chose competitor
+OPP-00223,Sapphire MedEquip - New Business,ACC-0298,REP-022,SMB,South,New Business,Inbound,Closed Lost,0,145000.0,2026-09-18,2026-10-22,2026-10-22,Timing
+OPP-00224,Orion Industries - Upsell,ACC-0002,REP-018,SMB,South,Upsell,Outbound,Closed Lost,0,355000.0,2026-08-11,2026-08-29,2026-08-29,Price
+OPP-00225,Indigo Estates North - New Business,ACC-0357,REP-021,Mid-Market,North,New Business,Event,Prospecting,10,728000.0,2026-11-18,2027-02-07,,
+OPP-00226,Cobalt Networks - Renewal,ACC-0099,REP-014,Partner Channel,South,Renewal,Referral,Closed Lost,0,485000.0,2026-08-10,2026-09-22,2026-09-22,Chose competitor
+OPP-00227,Granite Fabricators - New Business,ACC-0058,REP-019,SMB,East,New Business,Partner,Closed Won,100,100000.0,2026-06-28,2026-08-03,2026-08-03,
+OPP-00228,Vertex Freight - Upsell,ACC-0076,REP-008,Mid-Market,West,Upsell,Inbound,Closed Won,100,752000.0,2026-08-28,2026-10-07,2026-10-07,
+OPP-00229,Falcon Hospitality - New Business,ACC-0269,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,1509000.0,2026-06-17,2026-09-08,2026-09-08,Timing
+OPP-00230,Northstar Logistics East - New Business,ACC-0217,REP-011,Enterprise,East,New Business,Inbound,Closed Lost,0,2402000.0,2026-05-31,2026-09-02,2026-09-02,Chose competitor
+OPP-00231,Lotus Movers - New Business,ACC-0191,REP-006,Mid-Market,South,New Business,Outbound,Closed Lost,0,1857000.0,2026-06-29,2026-08-28,2026-08-28,Missing feature
+OPP-00232,Silverline Movers - New Business,ACC-0354,REP-022,Mid-Market,South,New Business,Outbound,Closed Won,100,584000.0,2026-01-30,2026-03-06,2026-03-06,
+OPP-00233,Crescent Facility Services - New Business,ACC-0144,REP-003,SMB,East,New Business,Inbound,Closed Won,100,110000.0,2026-09-19,2026-10-12,2026-10-12,
+OPP-00234,Bluepeak Power - Upsell,ACC-0238,REP-012,Enterprise,West,Upsell,Inbound,Qualification,20,3895000.0,2026-11-05,2027-01-26,,
+OPP-00235,Redwood Stores - New Business,ACC-0096,REP-014,Partner Channel,South,New Business,Partner,Closed Won,100,310000.0,2026-07-22,2026-08-21,2026-08-21,
+OPP-00236,Falcon Care Services - New Business,ACC-0301,REP-018,SMB,South,New Business,Referral,Closed Lost,0,182000.0,2026-09-11,2026-10-01,2026-10-01,Missing feature
+OPP-00237,Monsoon MedEquip - Upsell,ACC-0294,REP-006,Mid-Market,South,Upsell,Event,Qualification,20,849000.0,2026-11-06,2027-01-23,,
+OPP-00238,Indigo Builders - Upsell,ACC-0304,REP-011,Enterprise,East,Upsell,Partner,Demo Scheduled,40,2163000.0,2026-11-13,2026-12-27,,
+OPP-00239,Quantum Facility Services - New Business,ACC-0244,REP-014,Partner Channel,South,New Business,Outbound,Closed Won,100,344000.0,2026-08-12,2026-09-10,2026-09-10,
+OPP-00240,Indigo Diagnostics - New Business,ACC-0100,REP-005,Enterprise,North,New Business,Inbound,Closed Lost,0,3997000.0,2026-06-22,2026-09-19,2026-09-19,Chose competitor
+OPP-00241,Apex Care Services - New Business,ACC-0322,REP-002,SMB,South,New Business,Inbound,Closed Won,100,151000.0,2026-07-30,2026-08-27,2026-08-27,
+OPP-00242,Summit Freight - New Business,ACC-0205,REP-008,Mid-Market,West,New Business,Inbound,Closed Won,100,328000.0,2026-08-30,2026-10-14,2026-10-14,
+OPP-00243,Quantum Energy - New Business,ACC-0006,REP-024,Mid-Market,West,New Business,Partner,Prospecting,10,337000.0,2026-12-01,2027-03-20,,
+OPP-00244,Apex Networks South - Renewal,ACC-0372,REP-006,Mid-Market,South,Renewal,Referral,Closed Lost,0,469000.0,2026-09-04,2026-10-21,2026-10-21,No decision
+OPP-00245,Evergreen Retail - Renewal,ACC-0317,REP-005,Mid-Market,North,Renewal,Inbound,Qualification,20,572000.0,2026-11-15,2027-01-16,,
+OPP-00246,Granite Resorts South - New Business,ACC-0112,REP-006,Mid-Market,South,New Business,Outbound,Closed Lost,0,306000.0,2026-06-26,2026-07-23,2026-07-23,Missing feature
+OPP-00247,Quantum Energy - Upsell,ACC-0006,REP-024,Mid-Market,West,Upsell,Referral,Closed Lost,0,833000.0,2026-02-16,2026-03-29,2026-03-29,Chose competitor
+OPP-00248,Evergreen Power - New Business,ACC-0258,REP-022,Mid-Market,South,New Business,Inbound,Closed Won,100,374000.0,2026-02-26,2026-03-29,2026-03-29,
+OPP-00249,Monsoon Resorts - New Business,ACC-0167,REP-007,Mid-Market,East,New Business,Inbound,Negotiation,80,1003000.0,2026-10-03,2026-12-03,,
+OPP-00250,Silverline Connect South - Upsell,ACC-0089,REP-010,Enterprise,South,Upsell,Partner,Closed Lost,0,1668000.0,2026-07-26,2026-10-23,2026-10-23,Price
+OPP-00251,Monsoon Resorts - New Business,ACC-0167,REP-007,Mid-Market,East,New Business,Outbound,Closed Lost,0,414000.0,2026-02-09,2026-05-10,2026-05-10,Timing
+OPP-00252,Trident Retail - New Business,ACC-0255,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,60000.0,2026-06-30,2026-07-23,2026-07-23,Timing
+OPP-00253,Cobalt Constructions - Upsell,ACC-0395,REP-016,Partner Channel,West,Upsell,Referral,Closed Lost,0,353000.0,2026-08-14,2026-10-09,2026-10-09,Price
+OPP-00254,Bluepeak Estates - New Business,ACC-0356,REP-006,Mid-Market,South,New Business,Inbound,Closed Lost,0,470000.0,2026-10-07,2026-10-27,2026-10-27,No decision
+OPP-00255,Sapphire Facility Services - Upsell,ACC-0339,REP-004,SMB,West,Upsell,Inbound,Closed Lost,0,250000.0,2026-08-18,2026-09-21,2026-09-21,Chose competitor
+OPP-00256,Saffron Resorts - New Business,ACC-0325,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,91000.0,2026-04-17,2026-05-05,2026-05-05,Price
+OPP-00257,Cobalt Telecom West - Renewal,ACC-0268,REP-020,SMB,West,Renewal,Outbound,Closed Won,100,409000.0,2026-05-02,2026-06-22,2026-06-22,
+OPP-00258,Northstar Mart - Upsell,ACC-0187,REP-001,SMB,North,Upsell,Outbound,Closed Lost,0,122000.0,2026-08-13,2026-10-08,2026-10-08,Price
+OPP-00259,Pinnacle Infra - New Business,ACC-0091,REP-001,Mid-Market,North,New Business,Referral,Negotiation,80,584000.0,2026-10-09,2026-12-13,,
+OPP-00260,Indigo Learning - New Business,ACC-0285,REP-015,Mid-Market,East,New Business,Inbound,Closed Won,100,655000.0,2026-08-09,2026-09-08,2026-09-08,
+OPP-00261,Monsoon MedEquip - Renewal,ACC-0294,REP-006,Mid-Market,South,Renewal,Outbound,Closed Lost,0,401000.0,2026-08-28,2026-11-11,2026-11-11,Missing feature
+OPP-00262,Crescent Freight - New Business,ACC-0064,REP-010,Enterprise,South,New Business,Outbound,Demo Scheduled,40,2226000.0,2026-10-26,2027-01-11,,
+OPP-00263,Summit Freight - New Business,ACC-0205,REP-008,Mid-Market,West,New Business,Event,Closed Won,100,352000.0,2026-08-29,2026-09-25,2026-09-25,
+OPP-00264,Summit Builders - New Business,ACC-0126,REP-010,Enterprise,South,New Business,Outbound,Closed Lost,0,2098000.0,2026-09-09,2026-11-23,2026-11-23,No decision
+OPP-00265,Evergreen Hotels East - New Business,ACC-0282,REP-011,Enterprise,East,New Business,Inbound,Closed Won,100,2374000.0,2026-07-20,2026-08-16,2026-08-16,
+OPP-00266,Pinnacle Energy - Renewal,ACC-0015,REP-003,SMB,East,Renewal,Inbound,Closed Won,100,124000.0,2026-09-07,2026-09-22,2026-09-22,
+OPP-00267,Bluepeak Academies - Upsell,ACC-0347,REP-001,SMB,North,Upsell,Inbound,Closed Lost,0,222000.0,2026-10-08,2026-10-24,2026-10-24,Missing feature
+OPP-00268,Saffron Academies - New Business,ACC-0081,REP-024,Mid-Market,West,New Business,Referral,Closed Won,100,818000.0,2026-06-29,2026-08-19,2026-08-19,
+OPP-00269,Evergreen Constructions - New Business,ACC-0373,REP-003,SMB,East,New Business,Event,Prospecting,10,81000.0,2026-11-29,2026-12-22,,
+OPP-00270,Silverline Mart - New Business,ACC-0138,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,1184000.0,2026-08-23,2026-10-14,2026-10-14,Missing feature
+OPP-00271,Falcon Movers - New Business,ACC-0261,REP-004,SMB,West,New Business,Inbound,Closed Won,100,69000.0,2026-09-26,2026-10-12,2026-10-12,
+OPP-00272,Horizon Retail - New Business,ACC-0054,REP-012,Mid-Market,West,New Business,Inbound,Negotiation,80,864000.0,2026-10-06,2026-11-06,,
+OPP-00273,Meridian Movers East - Renewal,ACC-0182,REP-011,Enterprise,East,Renewal,Inbound,Closed Lost,0,1098000.0,2026-07-23,2026-09-11,2026-09-11,No decision
+OPP-00274,Silverline Estates - New Business,ACC-0074,REP-022,Mid-Market,South,New Business,Inbound,Closed Lost,0,419000.0,2026-04-08,2026-05-17,2026-05-17,No decision
+OPP-00275,Bluepeak EduServices - New Business,ACC-0018,REP-009,Enterprise,North,New Business,Referral,Qualification,20,4075000.0,2026-11-01,2027-01-20,,
+OPP-00276,Cobalt Care Services - Upsell,ACC-0393,REP-001,SMB,North,Upsell,Referral,Closed Lost,0,275000.0,2026-10-05,2026-11-06,2026-11-06,Price
+OPP-00277,Horizon EduServices - New Business,ACC-0260,REP-015,Partner Channel,East,New Business,Outbound,Closed Lost,0,338000.0,2026-07-13,2026-08-24,2026-08-24,Missing feature
+OPP-00278,Northstar Fabricators - New Business,ACC-0329,REP-018,SMB,South,New Business,Event,Negotiation,80,145000.0,2026-11-21,2026-12-02,,
+OPP-00279,Sapphire Facility Services - Renewal,ACC-0339,REP-004,SMB,West,Renewal,Referral,Closed Lost,0,50000.0,2026-09-13,2026-10-11,2026-10-11,No decision
+OPP-00280,Evergreen Energy - New Business,ACC-0180,REP-024,Mid-Market,West,New Business,Partner,Prospecting,10,467000.0,2026-11-20,2027-01-15,,
+OPP-00281,Bluepeak Networks - New Business,ACC-0297,REP-003,SMB,East,New Business,Referral,Closed Lost,0,169000.0,2026-09-12,2026-09-25,2026-09-25,Timing
+OPP-00282,Nimbus EduServices West - New Business,ACC-0353,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,230000.0,2026-09-19,2026-10-28,2026-10-28,Price
+OPP-00283,Monsoon Hotels East - Upsell,ACC-0175,REP-023,Mid-Market,East,Upsell,Outbound,Closed Lost,0,764000.0,2026-09-23,2026-10-20,2026-10-20,No decision
+OPP-00284,Nimbus EduServices West - New Business,ACC-0353,REP-004,SMB,West,New Business,Partner,Demo Scheduled,40,103000.0,2026-11-14,2026-12-20,,
+OPP-00285,Monsoon Stores - Upsell,ACC-0370,REP-021,Mid-Market,North,Upsell,Referral,Closed Lost,0,697000.0,2026-07-03,2026-09-08,2026-09-08,No decision
+OPP-00286,Cobalt Resorts - New Business,ACC-0119,REP-023,Mid-Market,East,New Business,Referral,Prospecting,10,732000.0,2026-11-20,2027-02-04,,
+OPP-00287,Pinnacle Engineering South - New Business,ACC-0236,REP-010,Enterprise,South,New Business,Partner,Closed Lost,0,2095000.0,2026-07-11,2026-11-11,2026-11-11,Missing feature
+OPP-00288,Evergreen Infra - Upsell,ACC-0348,REP-013,Mid-Market,North,Upsell,Partner,Closed Lost,0,421000.0,2026-09-02,2026-10-01,2026-10-01,No decision
+OPP-00289,Evergreen Connect - Renewal,ACC-0399,REP-016,Partner Channel,West,Renewal,Referral,Prospecting,10,269000.0,2026-11-30,2027-01-21,,
+OPP-00290,Zenith Logistics - Renewal,ACC-0021,REP-001,SMB,North,Renewal,Referral,Closed Lost,0,147000.0,2026-08-04,2026-08-30,2026-08-30,No decision
+OPP-00291,Granite Resorts West - New Business,ACC-0254,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,979000.0,2026-04-18,2026-06-03,2026-06-03,Chose competitor
+OPP-00292,Orion Facility Services - New Business,ACC-0315,REP-009,Enterprise,North,New Business,Outbound,Negotiation,80,4025000.0,2026-09-30,2026-11-18,,
+OPP-00293,Silverline Academies - New Business,ACC-0165,REP-015,Partner Channel,East,New Business,Partner,Closed Lost,0,442000.0,2026-09-24,2026-10-24,2026-10-24,Missing feature
+OPP-00294,Cobalt Energy - New Business,ACC-0066,REP-020,SMB,West,New Business,Event,Closed Lost,0,137000.0,2026-02-28,2026-03-26,2026-03-26,Timing
+OPP-00295,Nimbus Utilities - Renewal,ACC-0121,REP-010,Enterprise,South,Renewal,Referral,Demo Scheduled,40,4598000.0,2026-11-03,2027-01-05,,
+OPP-00296,Evergreen Connect - Renewal,ACC-0399,REP-016,Partner Channel,West,Renewal,Partner,Closed Won,100,156000.0,2026-05-09,2026-06-05,2026-06-05,
+OPP-00297,Sapphire Connect - New Business,ACC-0366,REP-001,SMB,North,New Business,Partner,Closed Won,100,57000.0,2026-06-29,2026-08-03,2026-08-03,
+OPP-00298,Horizon Retail - New Business,ACC-0054,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,391000.0,2026-05-18,2026-07-05,2026-07-05,Missing feature
+OPP-00299,Apex Freight - New Business,ACC-0043,REP-010,Enterprise,South,New Business,Outbound,Closed Won,100,3399000.0,2026-09-09,2026-11-29,2026-11-29,
+OPP-00300,Silverline Telecom West - New Business,ACC-0305,REP-012,Enterprise,West,New Business,Referral,Negotiation,80,1695000.0,2026-08-03,2026-11-10,,
+OPP-00301,Crescent Utilities - New Business,ACC-0077,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,261000.0,2026-08-08,2026-09-03,2026-09-03,Missing feature
+OPP-00302,Cobalt Hotels - New Business,ACC-0286,REP-023,Mid-Market,East,New Business,Referral,Closed Lost,0,336000.0,2026-09-20,2026-11-02,2026-11-02,Timing
+OPP-00303,Monsoon Industries - Upsell,ACC-0283,REP-003,SMB,East,Upsell,Partner,Demo Scheduled,40,175000.0,2026-09-21,2027-01-31,,
+OPP-00304,Vertex Constructions - New Business,ACC-0027,REP-019,SMB,East,New Business,Inbound,Closed Lost,0,58000.0,2026-09-16,2026-10-12,2026-10-12,Chose competitor
+OPP-00305,Redwood Learning - New Business,ACC-0137,REP-009,Enterprise,North,New Business,Inbound,Closed Lost,0,5219000.0,2026-04-20,2026-07-23,2026-07-23,No decision
+OPP-00306,Horizon Movers - Upsell,ACC-0383,REP-002,SMB,South,Upsell,Referral,Prospecting,10,177000.0,2026-11-30,2026-12-25,,
+OPP-00307,Orion Engineering - Renewal,ACC-0128,REP-012,Enterprise,West,Renewal,Inbound,Prospecting,10,1658000.0,2026-11-18,2026-11-18,,
+OPP-00308,Vertex Mart - New Business,ACC-0204,REP-010,Mid-Market,South,New Business,Referral,Closed Won,100,627000.0,2026-07-23,2026-10-08,2026-10-08,
+OPP-00309,Orion Energy - Upsell,ACC-0017,REP-009,Enterprise,North,Upsell,Inbound,Qualification,20,8030000.0,2026-11-10,2026-11-04,,
+OPP-00310,Trident Resorts - New Business,ACC-0079,REP-007,Mid-Market,East,New Business,Outbound,Closed Lost,0,244000.0,2026-10-10,2026-11-30,2026-11-30,Price
+OPP-00311,Northstar Fabricators - New Business,ACC-0329,REP-018,SMB,South,New Business,Event,Closed Lost,0,244000.0,2026-03-25,2026-04-22,2026-04-22,No decision
+OPP-00312,Nimbus Retail - Renewal,ACC-0011,REP-023,Mid-Market,East,Renewal,Partner,Closed Lost,0,1282000.0,2026-08-19,2026-09-30,2026-09-30,No decision
+OPP-00313,Meridian Constructions East - New Business,ACC-0303,REP-019,SMB,East,New Business,Outbound,Negotiation,80,78000.0,2026-08-12,2026-11-19,,
+OPP-00314,Redwood Networks - New Business,ACC-0008,REP-008,Mid-Market,West,New Business,Outbound,Closed Lost,0,884000.0,2026-07-29,2026-10-12,2026-10-12,Timing
+OPP-00315,Falcon Energy - New Business,ACC-0272,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,854000.0,2026-02-08,2026-03-23,2026-03-23,Price
+OPP-00316,Sapphire Infra - New Business,ACC-0034,REP-002,SMB,South,New Business,Partner,Closed Won,100,148000.0,2026-08-23,2026-09-22,2026-09-22,
+OPP-00317,Apex Fabricators - Upsell,ACC-0094,REP-023,Mid-Market,East,Upsell,Event,Closed Lost,0,782000.0,2026-09-16,2026-10-23,2026-10-23,Timing
+OPP-00318,Quantum Stores - Renewal,ACC-0195,REP-006,Mid-Market,South,Renewal,Referral,Closed Won,100,704000.0,2026-09-01,2026-10-09,2026-10-09,
+OPP-00319,Trident Power - New Business,ACC-0155,REP-013,Partner Channel,North,New Business,Outbound,Closed Won,100,483000.0,2026-04-24,2026-05-21,2026-05-21,
+OPP-00320,Lotus Movers - Renewal,ACC-0191,REP-006,Mid-Market,South,Renewal,Inbound,Closed Lost,0,745000.0,2026-06-17,2026-09-28,2026-09-28,Timing
+OPP-00321,Pinnacle Logistics - New Business,ACC-0129,REP-019,SMB,East,New Business,Inbound,Closed Lost,0,233000.0,2026-09-17,2026-09-25,2026-09-25,Price
+OPP-00322,Zenith Logistics East - New Business,ACC-0233,REP-019,SMB,East,New Business,Outbound,Prospecting,10,118000.0,2026-11-26,2026-12-29,,
+OPP-00323,Falcon Constructions - New Business,ACC-0177,REP-007,Mid-Market,East,New Business,Inbound,Closed Lost,0,1510000.0,2026-09-30,2026-11-02,2026-11-02,Timing
+OPP-00324,Northstar Care Services - New Business,ACC-0363,REP-013,Partner Channel,North,New Business,Inbound,Closed Lost,0,461000.0,2026-05-15,2026-06-24,2026-06-24,Chose competitor
+OPP-00325,Monsoon Engineering - New Business,ACC-0061,REP-013,Partner Channel,North,New Business,Outbound,Demo Scheduled,40,458000.0,2026-11-10,2026-12-27,,
+OPP-00326,Evergreen Power - New Business,ACC-0258,REP-022,Mid-Market,South,New Business,Inbound,Closed Won,100,634000.0,2026-09-07,2026-10-09,2026-10-09,
+OPP-00327,Evergreen Hotels - New Business,ACC-0073,REP-009,Enterprise,North,New Business,Outbound,Closed Lost,0,3418000.0,2026-07-06,2026-10-12,2026-10-12,Missing feature
+OPP-00328,Trident Stores West - New Business,ACC-0332,REP-004,SMB,West,New Business,Partner,Closed Lost,0,163000.0,2026-09-17,2026-10-06,2026-10-06,No decision
+OPP-00329,Meridian Constructions - New Business,ACC-0044,REP-001,SMB,North,New Business,Partner,Closed Lost,0,110000.0,2026-06-17,2026-07-09,2026-07-09,Timing
+OPP-00330,Summit MedEquip - New Business,ACC-0262,REP-007,Mid-Market,East,New Business,Inbound,Closed Lost,0,630000.0,2026-06-27,2026-07-23,2026-07-23,Timing
+OPP-00331,Monsoon Estates South - New Business,ACC-0169,REP-018,SMB,South,New Business,Inbound,Negotiation,80,182000.0,2026-10-08,2026-12-14,,
+OPP-00332,Redwood Stores North - New Business,ACC-0400,REP-001,SMB,North,New Business,Outbound,Closed Lost,0,139000.0,2026-11-02,2026-11-27,2026-11-27,Missing feature
+OPP-00333,Meridian Industries West - Upsell,ACC-0148,REP-004,SMB,West,Upsell,Partner,Closed Won,100,65000.0,2026-09-16,2026-09-26,2026-09-26,
+OPP-00334,Cobalt Freight - New Business,ACC-0215,REP-013,Mid-Market,North,New Business,Outbound,Closed Lost,0,893000.0,2026-09-21,2026-10-23,2026-10-23,Chose competitor
+OPP-00335,Saffron Facility Services - New Business,ACC-0085,REP-016,Partner Channel,West,New Business,Partner,Closed Lost,0,221000.0,2026-03-14,2026-05-24,2026-05-24,Missing feature
+OPP-00336,Summit Mart South - New Business,ACC-0179,REP-018,SMB,South,New Business,Outbound,Closed Won,100,146000.0,2026-09-11,2026-09-26,2026-09-26,
+OPP-00337,Redwood Networks - Renewal,ACC-0008,REP-008,Mid-Market,West,Renewal,Inbound,Closed Won,100,686000.0,2026-07-09,2026-08-13,2026-08-13,
+OPP-00338,Zenith Networks - New Business,ACC-0092,REP-023,Mid-Market,East,New Business,Outbound,Closed Lost,0,372000.0,2026-08-31,2026-10-11,2026-10-11,Chose competitor
+OPP-00339,Horizon Utilities - New Business,ACC-0371,REP-014,Partner Channel,South,New Business,Outbound,Closed Lost,0,273000.0,2026-11-01,2026-11-22,2026-11-22,Missing feature
+OPP-00340,Silverline Retail - Upsell,ACC-0256,REP-012,Enterprise,West,Upsell,Partner,Proposal,60,1006000.0,2026-10-06,2026-12-23,,
+OPP-00341,Apex Networks - New Business,ACC-0127,REP-010,Enterprise,South,New Business,Outbound,Closed Lost,0,3921000.0,2026-05-05,2026-07-10,2026-07-10,Timing
+OPP-00342,Cobalt Care Services - Upsell,ACC-0393,REP-001,SMB,North,Upsell,Inbound,Qualification,20,83000.0,2026-11-23,2026-12-22,,
+OPP-00343,Silverline Mart - Upsell,ACC-0138,REP-008,Mid-Market,West,Upsell,Event,Closed Won,100,750000.0,2026-10-04,2026-10-28,2026-10-28,
+OPP-00344,Summit Infra - Upsell,ACC-0101,REP-003,SMB,East,Upsell,Inbound,Negotiation,80,185000.0,2026-11-03,2026-12-03,,
+OPP-00345,Pinnacle Fabricators - Upsell,ACC-0369,REP-021,Mid-Market,North,Upsell,Inbound,Proposal,60,2279000.0,2026-11-07,2026-12-16,,
+OPP-00346,Pinnacle Facility Services - Upsell,ACC-0231,REP-013,Partner Channel,North,Upsell,Partner,Closed Lost,0,530000.0,2026-09-11,2026-10-10,2026-10-10,Timing
+OPP-00347,Falcon Hospitality - Renewal,ACC-0269,REP-024,Mid-Market,West,Renewal,Inbound,Demo Scheduled,40,681000.0,2026-11-07,2026-12-31,,
+OPP-00348,Meridian Infra West - New Business,ACC-0389,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,91000.0,2026-04-19,2026-06-19,2026-06-19,Timing
+OPP-00349,Meridian Movers East - New Business,ACC-0182,REP-015,Enterprise,East,New Business,Inbound,Closed Lost,0,4542000.0,2026-09-19,2026-10-29,2026-10-29,Price
+OPP-00350,Crescent Infra - New Business,ACC-0346,REP-007,Mid-Market,East,New Business,Inbound,Closed Lost,0,837000.0,2026-10-01,2026-10-30,2026-10-30,No decision
+OPP-00351,Summit Mart South - Renewal,ACC-0179,REP-018,SMB,South,Renewal,Inbound,Closed Lost,0,137000.0,2026-05-29,2026-07-08,2026-07-08,Chose competitor
+OPP-00352,Quantum Connect - New Business,ACC-0340,REP-010,Enterprise,South,New Business,Inbound,Closed Lost,0,4428000.0,2026-01-20,2026-04-12,2026-04-12,Missing feature
+OPP-00353,Summit Engineering - New Business,ACC-0022,REP-002,SMB,South,New Business,Inbound,Proposal,60,402000.0,2026-11-12,2026-12-13,,
+OPP-00354,Pinnacle Resorts - Upsell,ACC-0174,REP-001,SMB,North,Upsell,Partner,Closed Won,100,54000.0,2026-05-30,2026-06-30,2026-06-30,
+OPP-00355,Trident Energy - New Business,ACC-0016,REP-016,Partner Channel,West,New Business,Outbound,Closed Won,100,431000.0,2026-09-17,2026-11-25,2026-11-25,
+OPP-00356,Silverline Property Care - New Business,ACC-0116,REP-020,SMB,West,New Business,Partner,Closed Lost,0,183000.0,2026-06-06,2026-08-03,2026-08-03,Chose competitor
+OPP-00357,Granite Infra - New Business,ACC-0350,REP-023,Mid-Market,East,New Business,Referral,Closed Won,100,715000.0,2026-05-17,2026-06-18,2026-06-18,
+OPP-00358,Trident Energy - Upsell,ACC-0016,REP-016,Partner Channel,West,Upsell,Event,Closed Lost,0,378000.0,2026-03-25,2026-05-12,2026-05-12,Price
+OPP-00359,Quantum Learning - New Business,ACC-0010,REP-010,Enterprise,South,New Business,Referral,Qualification,20,1526000.0,2026-10-25,2027-01-27,,
+OPP-00360,Meridian Networks - New Business,ACC-0115,REP-004,SMB,West,New Business,Partner,Closed Lost,0,305000.0,2026-07-01,2026-07-30,2026-07-30,Missing feature
+OPP-00361,Lotus Utilities - New Business,ACC-0178,REP-014,Partner Channel,South,New Business,Outbound,Closed Won,100,638000.0,2026-07-26,2026-08-31,2026-08-31,
+OPP-00362,Silverline Learning - New Business,ACC-0030,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,492000.0,2026-07-14,2026-09-18,2026-09-18,Chose competitor
+OPP-00363,Monsoon Estates South - New Business,ACC-0169,REP-018,SMB,South,New Business,Referral,Closed Won,100,141000.0,2026-08-03,2026-09-07,2026-09-07,
+OPP-00364,Meridian Hotels - New Business,ACC-0237,REP-022,Mid-Market,South,New Business,Outbound,Proposal,60,1794000.0,2026-11-02,2026-12-19,,
+OPP-00365,Trident Academies - New Business,ACC-0050,REP-014,Partner Channel,South,New Business,Inbound,Prospecting,10,554000.0,2026-11-16,2027-04-01,,
+OPP-00366,Silverline Mart - New Business,ACC-0138,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,446000.0,2026-07-21,2026-09-12,2026-09-12,No decision
+OPP-00367,Saffron Mart - New Business,ACC-0247,REP-021,Mid-Market,North,New Business,Event,Closed Lost,0,310000.0,2026-07-28,2026-09-17,2026-09-17,Price
+OPP-00368,Pinnacle Engineering - New Business,ACC-0190,REP-009,SMB,North,New Business,Event,Closed Lost,0,148000.0,2026-06-07,2026-07-18,2026-07-18,Price
+OPP-00369,Crescent Resorts - Upsell,ACC-0176,REP-004,SMB,West,Upsell,Referral,Closed Lost,0,259000.0,2026-07-15,2026-08-02,2026-08-02,Timing
+OPP-00370,Orion Industries - New Business,ACC-0002,REP-018,SMB,South,New Business,Inbound,Closed Lost,0,89000.0,2026-01-18,2026-02-08,2026-02-08,No decision
+OPP-00371,Monsoon Networks - New Business,ACC-0124,REP-021,Mid-Market,North,New Business,Referral,Qualification,20,1662000.0,2026-11-06,2027-01-09,,
+OPP-00372,Quantum Telecom East - Renewal,ACC-0367,REP-015,Partner Channel,East,Renewal,Outbound,Closed Won,100,465000.0,2026-09-08,2026-10-20,2026-10-20,
+OPP-00373,Redwood Stores North - New Business,ACC-0400,REP-001,SMB,North,New Business,Inbound,Closed Lost,0,106000.0,2026-09-26,2026-10-25,2026-10-25,Price
+OPP-00374,Pinnacle Engineering - New Business,ACC-0190,REP-001,SMB,North,New Business,Outbound,Closed Lost,0,276000.0,2026-10-23,2026-11-13,2026-11-13,Missing feature
+OPP-00375,Crescent Infra - New Business,ACC-0346,REP-015,Mid-Market,East,New Business,Outbound,Closed Lost,0,1086000.0,2026-10-16,2026-11-28,2026-11-28,Chose competitor
+OPP-00376,Cobalt Hotels - New Business,ACC-0286,REP-023,Mid-Market,East,New Business,Inbound,Closed Lost,0,757000.0,2026-09-08,2026-11-05,2026-11-05,Missing feature
+OPP-00377,Orion Facility Services - New Business,ACC-0315,REP-005,Enterprise,North,New Business,Partner,Closed Won,100,6149000.0,2026-06-08,2026-08-08,2026-08-08,
+OPP-00378,Bluepeak Power - New Business,ACC-0238,REP-012,Enterprise,West,New Business,Inbound,Closed Lost,0,2431000.0,2026-04-13,2026-06-05,2026-06-05,Chose competitor
+OPP-00379,Saffron Engineering - Upsell,ACC-0158,REP-009,Enterprise,North,Upsell,Inbound,Closed Lost,0,2294000.0,2026-07-27,2026-10-04,2026-10-04,Price
+OPP-00380,Quantum Networks - Upsell,ACC-0323,REP-012,Enterprise,West,Upsell,Inbound,Closed Lost,0,3910000.0,2026-04-16,2026-08-13,2026-08-13,Missing feature
+OPP-00381,Lotus MedEquip - New Business,ACC-0203,REP-006,Mid-Market,South,New Business,Inbound,Qualification,20,305000.0,2026-11-14,2027-01-16,,
+OPP-00382,Orion Energy South - New Business,ACC-0109,REP-010,Enterprise,South,New Business,Outbound,Closed Lost,0,6673000.0,2026-07-19,2026-08-30,2026-08-30,Timing
+OPP-00383,Silverline Connect South - New Business,ACC-0089,REP-010,Enterprise,South,New Business,Referral,Qualification,20,2950000.0,2026-08-31,2027-06-16,,
+OPP-00384,Horizon EduServices South - Renewal,ACC-0281,REP-006,Mid-Market,South,Renewal,Inbound,Closed Lost,0,670000.0,2026-05-06,2026-08-06,2026-08-06,Missing feature
+OPP-00385,Pinnacle Engineering - New Business,ACC-0190,REP-001,SMB,North,New Business,Partner,Closed Lost,0,73000.0,2026-11-09,2026-11-28,2026-11-28,No decision
+OPP-00386,Indigo Learning - New Business,ACC-0285,REP-007,Mid-Market,East,New Business,Partner,Closed Won,100,255000.0,2026-06-18,2026-08-03,2026-08-03,
+OPP-00387,Quantum Retail - New Business,ACC-0200,REP-008,Mid-Market,West,New Business,Event,Closed Lost,0,898000.0,2026-05-16,2026-05-27,2026-05-27,Price
+OPP-00388,Summit Logistics South - New Business,ACC-0326,REP-022,Mid-Market,South,New Business,Inbound,Closed Won,100,475000.0,2026-10-08,2026-11-13,2026-11-13,
+OPP-00389,Silverline Telecom - Upsell,ACC-0229,REP-003,SMB,East,Upsell,Inbound,Closed Lost,0,445000.0,2026-10-11,2026-10-26,2026-10-26,Missing feature
+OPP-00390,Crescent Infra - New Business,ACC-0346,REP-007,Mid-Market,East,New Business,Referral,Closed Lost,0,661000.0,2026-05-28,2026-07-11,2026-07-11,Timing
+OPP-00391,Silverline Utilities North - New Business,ACC-0211,REP-005,Mid-Market,North,New Business,Partner,Closed Lost,0,1347000.0,2026-02-20,2026-03-25,2026-03-25,No decision
+OPP-00392,Quantum Mart West - New Business,ACC-0314,REP-020,SMB,West,New Business,Event,Closed Won,100,73000.0,2026-09-12,2026-09-23,2026-09-23,
+OPP-00393,Vertex Logistics - New Business,ACC-0376,REP-006,Partner Channel,South,New Business,Inbound,Closed Lost,0,774000.0,2026-08-15,2026-09-09,2026-09-09,No decision
+OPP-00394,Granite Learning - New Business,ACC-0098,REP-019,SMB,East,New Business,Referral,Closed Lost,0,246000.0,2026-01-31,2026-03-13,2026-03-13,Missing feature
+OPP-00395,Lotus Logistics - New Business,ACC-0029,REP-012,Enterprise,West,New Business,Inbound,Closed Lost,0,2197000.0,2026-09-28,2026-11-03,2026-11-03,Chose competitor
+OPP-00396,Sapphire Connect - New Business,ACC-0366,REP-017,SMB,North,New Business,Referral,Closed Won,100,198000.0,2026-09-16,2026-10-23,2026-10-23,
+OPP-00397,Pinnacle Mart - New Business,ACC-0090,REP-007,Mid-Market,East,New Business,Outbound,Closed Won,100,663000.0,2026-02-03,2026-03-01,2026-03-01,
+OPP-00398,Evergreen Fabricators - New Business,ACC-0042,REP-003,SMB,East,New Business,Referral,Closed Lost,0,200000.0,2026-07-28,2026-09-02,2026-09-02,Timing
+OPP-00399,Nimbus Freight - Upsell,ACC-0067,REP-013,Partner Channel,North,Upsell,Outbound,Closed Won,100,453000.0,2026-09-01,2026-10-05,2026-10-05,
+OPP-00400,Cobalt Property Care - New Business,ACC-0245,REP-009,Enterprise,North,New Business,Outbound,Closed Lost,0,1562000.0,2026-09-27,2026-11-20,2026-11-20,No decision
+OPP-00401,Crescent MedEquip West - Upsell,ACC-0384,REP-012,SMB,West,Upsell,Referral,Closed Lost,0,152000.0,2026-09-04,2026-10-02,2026-10-02,No decision
+OPP-00402,Pinnacle Logistics - New Business,ACC-0129,REP-019,SMB,East,New Business,Outbound,Closed Lost,0,98000.0,2026-02-25,2026-03-23,2026-03-23,Chose competitor
+OPP-00403,Redwood Logistics - New Business,ACC-0080,REP-017,Mid-Market,North,New Business,Outbound,Demo Scheduled,40,1025000.0,2026-11-05,2026-12-26,,
+OPP-00404,Crescent Utilities - New Business,ACC-0077,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,341000.0,2026-07-06,2026-08-07,2026-08-07,Timing
+OPP-00405,Bluepeak Movers - Upsell,ACC-0049,REP-002,SMB,South,Upsell,Inbound,Closed Won,100,173000.0,2026-05-30,2026-06-19,2026-06-19,
+OPP-00406,Meridian Infra - Upsell,ACC-0290,REP-021,Mid-Market,North,Upsell,Outbound,Closed Won,100,549000.0,2026-05-24,2026-06-25,2026-06-25,
+OPP-00407,Trident Engineering - New Business,ACC-0065,REP-017,SMB,North,New Business,Event,Closed Won,100,95000.0,2026-07-03,2026-08-18,2026-08-18,
+OPP-00408,Northstar Stores - New Business,ACC-0160,REP-011,Enterprise,East,New Business,Outbound,Closed Won,100,1521000.0,2026-06-22,2026-10-05,2026-10-05,
+OPP-00409,Indigo Care Services - New Business,ACC-0196,REP-003,SMB,East,New Business,Outbound,Closed Lost,0,81000.0,2026-08-31,2026-09-23,2026-09-23,No decision
+OPP-00410,Redwood Care Services - Renewal,ACC-0335,REP-015,Partner Channel,East,Renewal,Outbound,Negotiation,80,545000.0,2026-10-25,2026-12-06,,
+OPP-00411,Silverline Mart - New Business,ACC-0138,REP-008,Mid-Market,West,New Business,Inbound,Prospecting,10,272000.0,2026-11-23,2027-03-08,,
+OPP-00412,Lotus Energy North - New Business,ACC-0275,REP-021,Mid-Market,North,New Business,Event,Closed Lost,0,440000.0,2026-07-28,2026-09-09,2026-09-09,Missing feature
+OPP-00413,Summit Logistics South - New Business,ACC-0326,REP-022,Mid-Market,South,New Business,Outbound,Closed Lost,0,521000.0,2026-07-31,2026-08-30,2026-08-30,Timing
+OPP-00414,Granite Movers East - New Business,ACC-0234,REP-003,SMB,East,New Business,Inbound,Closed Won,100,96000.0,2026-05-16,2026-06-18,2026-06-18,
+OPP-00415,Orion Energy - New Business,ACC-0017,REP-009,Enterprise,North,New Business,Inbound,Negotiation,80,3033000.0,2026-09-24,2026-12-12,,
+OPP-00416,Cobalt Hotels - Upsell,ACC-0286,REP-023,Mid-Market,East,Upsell,Partner,Closed Lost,0,481000.0,2026-07-21,2026-10-02,2026-10-02,Timing
+OPP-00417,Granite Movers East - New Business,ACC-0234,REP-003,SMB,East,New Business,Inbound,Closed Won,100,284000.0,2026-11-15,2026-11-26,2026-11-26,
+OPP-00418,Monsoon Diagnostics South - Renewal,ACC-0358,REP-006,Mid-Market,South,Renewal,Event,Proposal,60,393000.0,2026-10-22,2026-12-23,,
+OPP-00419,Evergreen Infra - New Business,ACC-0348,REP-021,Mid-Market,North,New Business,Outbound,Closed Lost,0,1276000.0,2026-08-17,2026-09-03,2026-09-03,No decision
+OPP-00420,Apex Builders - New Business,ACC-0336,REP-006,Mid-Market,South,New Business,Inbound,Closed Lost,0,1096000.0,2026-04-23,2026-06-10,2026-06-10,Timing
+OPP-00421,Meridian Infra West - New Business,ACC-0389,REP-004,SMB,West,New Business,Partner,Closed Won,100,84000.0,2026-08-22,2026-09-19,2026-09-19,
+OPP-00422,Sapphire Networks - Upsell,ACC-0212,REP-009,Enterprise,North,Upsell,Inbound,Negotiation,80,4081000.0,2026-11-03,2026-12-03,,
+OPP-00423,Cobalt Mart - New Business,ACC-0048,REP-022,SMB,South,New Business,Inbound,Proposal,60,153000.0,2026-10-28,2026-12-15,,
+OPP-00424,Horizon EduServices East - Renewal,ACC-0334,REP-011,Enterprise,East,Renewal,Inbound,Closed Won,100,2214000.0,2026-09-08,2026-11-30,2026-11-30,
+OPP-00425,Pinnacle Telecom - New Business,ACC-0069,REP-006,Mid-Market,South,New Business,Outbound,Demo Scheduled,40,709000.0,2026-09-30,2027-01-20,,
+OPP-00426,Quantum Facility Services - New Business,ACC-0244,REP-014,Partner Channel,South,New Business,Inbound,Closed Lost,0,238000.0,2026-05-24,2026-09-14,2026-09-14,Price
+OPP-00427,Cobalt Builders - Upsell,ACC-0320,REP-021,Mid-Market,North,Upsell,Event,Closed Lost,0,979000.0,2026-01-02,2026-02-02,2026-02-02,No decision
+OPP-00428,Orion Academies - New Business,ACC-0132,REP-005,Mid-Market,North,New Business,Outbound,Negotiation,80,1484000.0,2026-09-29,2026-12-02,,
+OPP-00429,Trident Learning - Upsell,ACC-0163,REP-004,SMB,West,Upsell,Outbound,Closed Won,100,69000.0,2026-06-26,2026-07-26,2026-07-26,
+OPP-00430,Northstar Academies - Upsell,ACC-0220,REP-002,SMB,South,Upsell,Partner,Closed Lost,0,157000.0,2026-09-17,2026-10-18,2026-10-18,Price
+OPP-00431,Evergreen Connect - New Business,ACC-0399,REP-016,Partner Channel,West,New Business,Inbound,Closed Lost,0,516000.0,2026-06-09,2026-07-27,2026-07-27,Timing
+OPP-00432,Horizon EduServices East - New Business,ACC-0334,REP-011,Enterprise,East,New Business,Event,Closed Lost,0,2660000.0,2026-04-26,2026-06-02,2026-06-02,Chose competitor
+OPP-00433,Saffron Property Care - Upsell,ACC-0239,REP-020,SMB,West,Upsell,Inbound,Closed Lost,0,316000.0,2026-06-15,2026-07-13,2026-07-13,Timing
+OPP-00434,Crescent MedEquip West - New Business,ACC-0384,REP-004,SMB,West,New Business,Partner,Demo Scheduled,40,66000.0,2026-11-18,2026-12-15,,
+OPP-00435,Cobalt Diagnostics - Upsell,ACC-0343,REP-003,SMB,East,Upsell,Partner,Closed Lost,0,512000.0,2026-07-28,2026-09-10,2026-09-10,Chose competitor
+OPP-00436,Silverline Energy - Upsell,ACC-0113,REP-005,Mid-Market,North,Upsell,Referral,Closed Lost,0,1291000.0,2026-05-25,2026-09-18,2026-09-18,Missing feature
+OPP-00437,Cobalt Energy - New Business,ACC-0066,REP-020,SMB,West,New Business,Outbound,Closed Lost,0,211000.0,2026-07-24,2026-08-24,2026-08-24,Price
+OPP-00438,Lotus Freight North - New Business,ACC-0278,REP-021,Mid-Market,North,New Business,Inbound,Closed Lost,0,821000.0,2026-03-23,2026-05-14,2026-05-14,Chose competitor
+OPP-00439,Vertex Constructions South - Renewal,ACC-0341,REP-018,SMB,South,Renewal,Outbound,Closed Lost,0,115000.0,2026-04-09,2026-05-10,2026-05-10,Missing feature
+OPP-00440,Granite Movers East - Upsell,ACC-0234,REP-003,SMB,East,Upsell,Referral,Closed Lost,0,72000.0,2026-06-26,2026-07-19,2026-07-19,Timing
+OPP-00441,Vertex Property Care - New Business,ACC-0108,REP-015,Partner Channel,East,New Business,Inbound,Closed Won,100,772000.0,2026-10-14,2026-11-11,2026-11-11,
+OPP-00442,Trident Stores West - Renewal,ACC-0332,REP-004,SMB,West,Renewal,Partner,Closed Lost,0,262000.0,2026-09-07,2026-10-10,2026-10-10,Timing
+OPP-00443,Falcon Movers - Upsell,ACC-0261,REP-008,SMB,West,Upsell,Referral,Closed Won,100,462000.0,2026-09-19,2026-10-10,2026-10-10,
+OPP-00444,Apex Networks South - New Business,ACC-0372,REP-006,Mid-Market,South,New Business,Partner,Prospecting,10,957000.0,2026-12-01,2027-01-11,,
+OPP-00445,Quantum Learning - Upsell,ACC-0010,REP-010,Enterprise,South,Upsell,Inbound,Prospecting,10,2989000.0,2026-11-10,2027-03-18,,
+OPP-00446,Apex Networks - Upsell,ACC-0127,REP-010,Enterprise,South,Upsell,Inbound,Demo Scheduled,40,1253000.0,2026-09-26,2027-01-17,,
+OPP-00447,Zenith Estates - New Business,ACC-0023,REP-018,SMB,South,New Business,Outbound,Closed Lost,0,201000.0,2026-05-25,2026-06-29,2026-06-29,Timing
+OPP-00448,Monsoon Academies - Upsell,ACC-0003,REP-013,Partner Channel,North,Upsell,Inbound,Closed Lost,0,736000.0,2026-09-30,2026-11-28,2026-11-28,No decision
+OPP-00449,Monsoon Estates - New Business,ACC-0104,REP-017,SMB,North,New Business,Inbound,Closed Won,100,445000.0,2026-07-07,2026-07-29,2026-07-29,
+OPP-00450,Saffron Academies - New Business,ACC-0081,REP-008,Mid-Market,West,New Business,Referral,Closed Lost,0,357000.0,2026-08-03,2026-09-25,2026-09-25,Chose competitor
+OPP-00451,Meridian Mart - Upsell,ACC-0013,REP-009,Mid-Market,North,Upsell,Inbound,Closed Lost,0,1341000.0,2026-08-30,2026-10-16,2026-10-16,Price
+OPP-00452,Horizon Retail - New Business,ACC-0054,REP-016,Mid-Market,West,New Business,Outbound,Prospecting,10,1155000.0,2026-11-27,2027-02-05,,
+OPP-00453,Apex Networks - Renewal,ACC-0127,REP-010,Enterprise,South,Renewal,Inbound,Closed Won,100,1416000.0,2026-04-02,2026-05-23,2026-05-23,
+OPP-00454,Orion Networks - New Business,ACC-0171,REP-008,Mid-Market,West,New Business,Partner,Closed Lost,0,207000.0,2026-06-12,2026-09-01,2026-09-01,Timing
+OPP-00455,Cobalt Freight - New Business,ACC-0215,REP-021,Mid-Market,North,New Business,Event,Closed Lost,0,1825000.0,2026-01-05,2026-04-08,2026-04-08,Price
+OPP-00456,Monsoon Academies West - New Business,ACC-0072,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,1100000.0,2026-06-23,2026-09-27,2026-09-27,Chose competitor
+OPP-00457,Zenith Estates - Upsell,ACC-0023,REP-018,SMB,South,Upsell,Inbound,Closed Lost,0,49000.0,2026-03-05,2026-04-03,2026-04-03,Timing
+OPP-00458,Summit Diagnostics - New Business,ACC-0084,REP-013,Partner Channel,North,New Business,Event,Closed Won,100,471000.0,2026-07-30,2026-08-30,2026-08-30,
+OPP-00459,Granite Resorts - Renewal,ACC-0036,REP-006,Mid-Market,South,Renewal,Inbound,Demo Scheduled,40,474000.0,2026-11-07,2026-12-20,,
+OPP-00460,Nimbus Constructions - New Business,ACC-0001,REP-014,Partner Channel,South,New Business,Partner,Closed Won,100,1198000.0,2026-05-16,2026-06-30,2026-06-30,
+OPP-00461,Quantum Telecom East - New Business,ACC-0367,REP-015,Partner Channel,East,New Business,Inbound,Closed Lost,0,284000.0,2026-02-09,2026-03-19,2026-03-19,Missing feature
+OPP-00462,Redwood Learning - New Business,ACC-0137,REP-009,Enterprise,North,New Business,Inbound,Closed Lost,0,4315000.0,2026-05-28,2026-08-07,2026-08-07,Missing feature
+OPP-00463,Monsoon Energy - New Business,ACC-0035,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,519000.0,2026-05-18,2026-06-12,2026-06-12,No decision
+OPP-00464,Granite Resorts West - Renewal,ACC-0254,REP-008,Mid-Market,West,Renewal,Outbound,Closed Won,100,703000.0,2026-06-23,2026-07-23,2026-07-23,
+OPP-00465,Lotus Utilities - New Business,ACC-0178,REP-022,Partner Channel,South,New Business,Partner,Closed Lost,0,337000.0,2026-06-19,2026-08-26,2026-08-26,Missing feature
+OPP-00466,Meridian Movers East - New Business,ACC-0182,REP-011,Enterprise,East,New Business,Outbound,Qualification,20,1376000.0,2026-10-31,2027-01-20,,
+OPP-00467,Monsoon Hospitality - Upsell,ACC-0120,REP-012,Enterprise,West,Upsell,Outbound,Closed Lost,0,1013000.0,2026-07-03,2026-11-27,2026-11-27,Missing feature
+OPP-00468,Cobalt Engineering - New Business,ACC-0026,REP-024,Mid-Market,West,New Business,Outbound,Closed Lost,0,587000.0,2026-06-14,2026-07-25,2026-07-25,Chose competitor
+OPP-00469,Apex Connect - New Business,ACC-0060,REP-005,Mid-Market,North,New Business,Referral,Closed Won,100,330000.0,2026-03-28,2026-05-18,2026-05-18,
+OPP-00470,Granite Freight - New Business,ACC-0146,REP-018,SMB,South,New Business,Partner,Prospecting,10,196000.0,2026-11-30,2027-01-01,,
+OPP-00471,Orion Industries - Upsell,ACC-0002,REP-002,SMB,South,Upsell,Outbound,Closed Won,100,147000.0,2026-08-05,2026-08-18,2026-08-18,
+OPP-00472,Quantum Connect South - New Business,ACC-0382,REP-018,SMB,South,New Business,Referral,Closed Lost,0,205000.0,2026-10-20,2026-11-09,2026-11-09,Timing
+OPP-00473,Cobalt Property Care - Renewal,ACC-0245,REP-009,Enterprise,North,Renewal,Outbound,Closed Lost,0,2315000.0,2026-02-06,2026-03-27,2026-03-27,Timing
+OPP-00474,Saffron Builders - New Business,ACC-0201,REP-009,Enterprise,North,New Business,Outbound,Closed Won,100,1922000.0,2026-04-20,2026-06-28,2026-06-28,
+OPP-00475,Pinnacle Engineering - Upsell,ACC-0190,REP-001,SMB,North,Upsell,Inbound,Demo Scheduled,40,244000.0,2026-11-14,2026-12-21,,
+OPP-00476,Crescent Resorts - New Business,ACC-0176,REP-004,SMB,West,New Business,Outbound,Closed Won,100,429000.0,2026-07-27,2026-09-05,2026-09-05,
+OPP-00477,Meridian Fabricators East - Upsell,ACC-0251,REP-015,Partner Channel,East,Upsell,Partner,Negotiation,80,296000.0,2026-10-27,2026-11-12,,
+OPP-00478,Redwood Academies - New Business,ACC-0122,REP-019,SMB,East,New Business,Referral,Closed Won,100,44000.0,2026-04-28,2026-05-20,2026-05-20,
+OPP-00479,Meridian Constructions - Upsell,ACC-0044,REP-001,SMB,North,Upsell,Outbound,Closed Lost,0,190000.0,2026-07-30,2026-08-29,2026-08-29,Timing
+OPP-00480,Northstar Fabricators - Renewal,ACC-0329,REP-018,SMB,South,Renewal,Outbound,Closed Lost,0,120000.0,2026-06-20,2026-07-13,2026-07-13,Chose competitor
+OPP-00481,Vertex Freight - New Business,ACC-0076,REP-008,Mid-Market,West,New Business,Referral,Closed Lost,0,957000.0,2026-05-20,2026-06-20,2026-06-20,Chose competitor
+OPP-00482,Monsoon Energy South - New Business,ACC-0210,REP-010,Enterprise,South,New Business,Partner,Closed Lost,0,3497000.0,2026-07-28,2026-09-23,2026-09-23,Price
+OPP-00483,Lotus Freight North - New Business,ACC-0278,REP-021,Mid-Market,North,New Business,Event,Qualification,20,308000.0,2026-11-13,2027-01-10,,
+OPP-00484,Pinnacle Stores - New Business,ACC-0333,REP-024,Mid-Market,West,New Business,Inbound,Qualification,20,1540000.0,2026-11-05,2027-02-08,,
+OPP-00485,Meridian Retail - Renewal,ACC-0342,REP-010,Enterprise,South,Renewal,Outbound,Closed Won,100,2273000.0,2026-03-19,2026-05-18,2026-05-18,
+OPP-00486,Monsoon Estates South - Renewal,ACC-0169,REP-018,SMB,South,Renewal,Partner,Closed Won,100,590000.0,2026-08-23,2026-10-20,2026-10-20,
+OPP-00487,Horizon Builders - New Business,ACC-0139,REP-018,SMB,South,New Business,Event,Closed Lost,0,167000.0,2026-04-07,2026-05-03,2026-05-03,Missing feature
+OPP-00488,Evergreen Logistics West - Upsell,ACC-0311,REP-020,SMB,West,Upsell,Inbound,Qualification,20,116000.0,2026-11-21,2026-12-24,,
+OPP-00489,Granite Care Services - New Business,ACC-0024,REP-020,SMB,West,New Business,Partner,Closed Lost,0,110000.0,2026-03-13,2026-04-12,2026-04-12,Timing
+OPP-00490,Nimbus EduServices West - New Business,ACC-0353,REP-004,SMB,West,New Business,Partner,Closed Lost,0,193000.0,2026-08-14,2026-09-16,2026-09-16,Timing
+OPP-00491,Pinnacle Movers - Renewal,ACC-0359,REP-020,SMB,West,Renewal,Outbound,Prospecting,10,212000.0,2026-11-26,2027-01-16,,
+OPP-00492,Northstar Connect - New Business,ACC-0012,REP-015,Partner Channel,East,New Business,Event,Proposal,60,664000.0,2026-10-28,2026-12-16,,
+OPP-00493,Granite Hotels - New Business,ACC-0257,REP-008,SMB,West,New Business,Referral,Closed Won,100,153000.0,2026-11-04,2026-11-30,2026-11-30,
+OPP-00494,Pinnacle Energy - Renewal,ACC-0015,REP-003,SMB,East,Renewal,Referral,Closed Lost,0,295000.0,2026-07-03,2026-07-25,2026-07-25,Missing feature
+OPP-00495,Redwood Networks East - Upsell,ACC-0188,REP-007,Mid-Market,East,Upsell,Partner,Closed Lost,0,1384000.0,2026-05-14,2026-06-01,2026-06-01,Missing feature
+OPP-00496,Granite Learning - New Business,ACC-0098,REP-019,SMB,East,New Business,Referral,Closed Won,100,207000.0,2026-08-23,2026-09-24,2026-09-24,
+OPP-00497,Northstar Learning - Upsell,ACC-0154,REP-024,Mid-Market,West,Upsell,Partner,Closed Lost,0,377000.0,2026-07-16,2026-08-07,2026-08-07,Timing
+OPP-00498,Saffron Resorts - New Business,ACC-0325,REP-002,SMB,South,New Business,Partner,Closed Lost,0,136000.0,2026-05-16,2026-06-06,2026-06-06,Timing
+OPP-00499,Vertex Industries North - Upsell,ACC-0208,REP-013,Mid-Market,North,Upsell,Outbound,Demo Scheduled,40,1041000.0,2026-11-02,2026-12-23,,
+OPP-00500,Trident Infra West - Upsell,ACC-0264,REP-004,SMB,West,Upsell,Outbound,Closed Won,100,185000.0,2026-04-04,2026-04-25,2026-04-25,
+OPP-00501,Evergreen Power - New Business,ACC-0258,REP-022,Mid-Market,South,New Business,Outbound,Closed Lost,0,957000.0,2026-09-27,2026-11-15,2026-11-15,Timing
+OPP-00502,Indigo EduServices - New Business,ACC-0202,REP-020,SMB,West,New Business,Referral,Closed Won,100,319000.0,2026-08-18,2026-10-12,2026-10-12,
+OPP-00503,Evergreen Resorts East - New Business,ACC-0279,REP-015,Partner Channel,East,New Business,Referral,Prospecting,10,575000.0,2026-11-23,2027-02-07,,
+OPP-00504,Northstar Logistics - New Business,ACC-0093,REP-001,Mid-Market,North,New Business,Outbound,Proposal,60,834000.0,2026-10-16,2026-12-30,,
+OPP-00505,Evergreen Power - New Business,ACC-0258,REP-022,Mid-Market,South,New Business,Partner,Qualification,20,967000.0,2026-11-20,2026-12-21,,
+OPP-00506,Quantum Mart - New Business,ACC-0227,REP-001,Enterprise,North,New Business,Outbound,Closed Lost,0,4421000.0,2026-08-04,2026-10-07,2026-10-07,Price
+OPP-00507,Indigo Resorts - Upsell,ACC-0375,REP-001,SMB,North,Upsell,Outbound,Closed Lost,0,59000.0,2026-02-13,2026-03-15,2026-03-15,Chose competitor
+OPP-00508,Redwood Networks East - New Business,ACC-0188,REP-007,Mid-Market,East,New Business,Inbound,Closed Won,100,499000.0,2026-07-10,2026-08-24,2026-08-24,
+OPP-00509,Meridian Logistics - New Business,ACC-0287,REP-009,Enterprise,North,New Business,Outbound,Closed Lost,0,4660000.0,2026-05-17,2026-09-06,2026-09-06,No decision
+OPP-00510,Orion Facility Services - Upsell,ACC-0315,REP-009,Enterprise,North,Upsell,Inbound,Closed Lost,0,3095000.0,2026-02-21,2026-05-07,2026-05-07,No decision
+OPP-00511,Quantum Connect - New Business,ACC-0340,REP-010,Enterprise,South,New Business,Partner,Closed Lost,0,2984000.0,2026-08-09,2026-10-21,2026-10-21,No decision
+OPP-00512,Trident Constructions - New Business,ACC-0385,REP-023,Mid-Market,East,New Business,Partner,Closed Lost,0,459000.0,2026-03-16,2026-05-02,2026-05-02,Price
+OPP-00513,Silverline Utilities - New Business,ACC-0055,REP-006,Mid-Market,South,New Business,Inbound,Closed Won,100,2424000.0,2026-07-28,2026-10-10,2026-10-10,
+OPP-00514,Meridian Movers South - New Business,ACC-0250,REP-010,Enterprise,South,New Business,Outbound,Closed Won,100,1073000.0,2026-08-15,2026-10-24,2026-10-24,
+OPP-00515,Apex Retail - Upsell,ACC-0056,REP-020,SMB,West,Upsell,Partner,Closed Won,100,319000.0,2026-07-23,2026-08-12,2026-08-12,
+OPP-00516,Apex Academies - New Business,ACC-0299,REP-015,Partner Channel,East,New Business,Outbound,Closed Lost,0,448000.0,2026-08-03,2026-11-22,2026-11-22,Chose competitor
+OPP-00517,Nimbus Learning West - New Business,ACC-0387,REP-016,Partner Channel,West,New Business,Inbound,Closed Won,100,325000.0,2026-08-21,2026-09-24,2026-09-24,
+OPP-00518,Redwood Care Services - New Business,ACC-0335,REP-015,Partner Channel,East,New Business,Outbound,Closed Won,100,548000.0,2026-07-18,2026-09-05,2026-09-05,
+OPP-00519,Sapphire Networks - New Business,ACC-0212,REP-009,Enterprise,North,New Business,Inbound,Closed Won,100,2026000.0,2026-08-09,2026-11-10,2026-11-10,
+OPP-00520,Vertex Builders - Upsell,ACC-0173,REP-008,Mid-Market,West,Upsell,Inbound,Closed Lost,0,2410000.0,2026-03-20,2026-05-28,2026-05-28,Timing
+OPP-00521,Cobalt Builders - Renewal,ACC-0320,REP-021,Mid-Market,North,Renewal,Inbound,Closed Lost,0,202000.0,2026-02-24,2026-04-06,2026-04-06,Chose competitor
+OPP-00522,Silverline Mart - Upsell,ACC-0138,REP-008,Mid-Market,West,Upsell,Outbound,Closed Lost,0,781000.0,2026-07-15,2026-08-28,2026-08-28,Timing
+OPP-00523,Lotus Power - New Business,ACC-0147,REP-013,Partner Channel,North,New Business,Referral,Closed Lost,0,722000.0,2026-06-14,2026-08-15,2026-08-15,No decision
+OPP-00524,Summit Diagnostics South - Renewal,ACC-0364,REP-022,Mid-Market,South,Renewal,Partner,Closed Lost,0,1237000.0,2026-06-23,2026-09-06,2026-09-06,Price
+OPP-00525,Cobalt Mart - Upsell,ACC-0048,REP-018,SMB,South,Upsell,Partner,Closed Lost,0,61000.0,2026-06-19,2026-07-10,2026-07-10,Price
+OPP-00526,Cobalt Diagnostics - New Business,ACC-0343,REP-003,SMB,East,New Business,Inbound,Closed Won,100,152000.0,2026-10-06,2026-11-05,2026-11-05,
+OPP-00527,Summit Mart South - New Business,ACC-0179,REP-018,SMB,South,New Business,Partner,Closed Lost,0,123000.0,2026-07-21,2026-09-05,2026-09-05,Missing feature
+OPP-00528,Apex Freight - New Business,ACC-0043,REP-010,Enterprise,South,New Business,Outbound,Closed Won,100,2197000.0,2026-03-11,2026-07-08,2026-07-08,
+OPP-00529,Horizon Constructions - New Business,ACC-0349,REP-019,SMB,East,New Business,Outbound,Prospecting,10,377000.0,2026-11-26,2026-11-09,,
+OPP-00530,Silverline MedEquip West - New Business,ACC-0312,REP-020,SMB,West,New Business,Outbound,Closed Lost,0,386000.0,2026-06-16,2026-07-15,2026-07-15,No decision
+OPP-00531,Monsoon Engineering - New Business,ACC-0061,REP-013,Partner Channel,North,New Business,Outbound,Closed Lost,0,549000.0,2026-04-12,2026-05-25,2026-05-25,No decision
+OPP-00532,Meridian Constructions - New Business,ACC-0044,REP-001,SMB,North,New Business,Partner,Closed Lost,0,131000.0,2026-09-06,2026-09-30,2026-09-30,Missing feature
+OPP-00533,Evergreen Resorts West - New Business,ACC-0318,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,831000.0,2026-06-19,2026-08-25,2026-08-25,Chose competitor
+OPP-00534,Trident Academies - New Business,ACC-0050,REP-014,Partner Channel,South,New Business,Inbound,Closed Lost,0,216000.0,2026-09-14,2026-10-07,2026-10-07,No decision
+OPP-00535,Redwood Engineering - New Business,ACC-0265,REP-004,SMB,West,New Business,Referral,Closed Won,100,294000.0,2026-09-17,2026-09-25,2026-09-25,
+OPP-00536,Sapphire Infra - New Business,ACC-0034,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,220000.0,2026-10-13,2026-10-23,2026-10-23,Price
+OPP-00537,Silverline Retail - Upsell,ACC-0256,REP-012,Enterprise,West,Upsell,Outbound,Proposal,60,1127000.0,2026-09-13,2027-01-04,,
+OPP-00538,Lotus Freight - New Business,ACC-0095,REP-004,SMB,West,New Business,Inbound,Closed Lost,0,97000.0,2026-07-18,2026-09-04,2026-09-04,Missing feature
+OPP-00539,Apex Facility Services - New Business,ACC-0224,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,307000.0,2026-09-23,2026-10-20,2026-10-20,No decision
+OPP-00540,Granite Connect - New Business,ACC-0053,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,536000.0,2026-05-01,2026-07-28,2026-07-28,Timing
+OPP-00541,Trident Stores - Renewal,ACC-0134,REP-024,Mid-Market,West,Renewal,Inbound,Closed Won,100,187000.0,2026-09-08,2026-10-14,2026-10-14,
+OPP-00542,Granite Hotels - Upsell,ACC-0257,REP-020,SMB,West,Upsell,Referral,Closed Lost,0,364000.0,2026-05-10,2026-06-09,2026-06-09,Chose competitor
+OPP-00543,Orion Resorts - Upsell,ACC-0310,REP-017,SMB,North,Upsell,Outbound,Closed Won,100,202000.0,2026-11-02,2026-11-09,2026-11-09,
+OPP-00544,Nimbus Diagnostics - Renewal,ACC-0338,REP-020,SMB,West,Renewal,Referral,Closed Lost,0,154000.0,2026-04-17,2026-05-26,2026-05-26,No decision
+OPP-00545,Pinnacle Fabricators - New Business,ACC-0369,REP-021,Mid-Market,North,New Business,Outbound,Prospecting,10,235000.0,2026-11-27,2027-01-09,,
+OPP-00546,Redwood Learning - Renewal,ACC-0137,REP-009,Enterprise,North,Renewal,Referral,Closed Lost,0,4000000.0,2026-09-29,2026-11-27,2026-11-27,No decision
+OPP-00547,Meridian Infra West - Upsell,ACC-0389,REP-004,SMB,West,Upsell,Inbound,Closed Lost,0,127000.0,2026-03-04,2026-03-25,2026-03-25,Chose competitor
+OPP-00548,Vertex Learning - New Business,ACC-0009,REP-011,Enterprise,East,New Business,Inbound,Closed Lost,0,3832000.0,2026-07-21,2026-09-02,2026-09-02,Timing
+OPP-00549,Vertex Hotels - Renewal,ACC-0308,REP-023,Mid-Market,East,Renewal,Outbound,Demo Scheduled,40,311000.0,2026-11-09,2026-12-16,,
+OPP-00550,Bluepeak EduServices - New Business,ACC-0018,REP-009,Enterprise,North,New Business,Inbound,Closed Won,100,1402000.0,2026-05-19,2026-07-20,2026-07-20,
+OPP-00551,Falcon Industries - New Business,ACC-0059,REP-010,Enterprise,South,New Business,Inbound,Closed Lost,0,3290000.0,2026-08-30,2026-11-21,2026-11-21,Missing feature
+OPP-00552,Horizon Builders - New Business,ACC-0139,REP-018,SMB,South,New Business,Inbound,Closed Lost,0,72000.0,2026-08-23,2026-09-09,2026-09-09,Timing
+OPP-00553,Summit MedEquip - Renewal,ACC-0262,REP-007,Mid-Market,East,Renewal,Outbound,Qualification,20,270000.0,2026-10-23,2027-02-13,,
+OPP-00554,Northstar Utilities - Upsell,ACC-0046,REP-017,SMB,North,Upsell,Partner,Closed Lost,0,230000.0,2026-07-28,2026-08-12,2026-08-12,Missing feature
+OPP-00555,Granite Hotels - New Business,ACC-0257,REP-020,SMB,West,New Business,Event,Closed Lost,0,194000.0,2026-03-27,2026-04-18,2026-04-18,Chose competitor
+OPP-00556,Saffron Mart - New Business,ACC-0247,REP-021,Mid-Market,North,New Business,Event,Qualification,20,441000.0,2026-11-23,2026-12-25,,
+OPP-00557,Cobalt Constructions - New Business,ACC-0395,REP-016,Partner Channel,West,New Business,Inbound,Closed Lost,0,344000.0,2026-10-22,2026-11-19,2026-11-19,Timing
+OPP-00558,Bluepeak Stores - New Business,ACC-0289,REP-020,SMB,West,New Business,Outbound,Closed Won,100,115000.0,2026-05-15,2026-05-31,2026-05-31,
+OPP-00559,Meridian Movers East - New Business,ACC-0182,REP-011,Enterprise,East,New Business,Referral,Closed Lost,0,1125000.0,2026-04-09,2026-06-18,2026-06-18,No decision
+OPP-00560,Granite Care Services - Upsell,ACC-0024,REP-020,SMB,West,Upsell,Outbound,Closed Lost,0,245000.0,2026-09-26,2026-10-26,2026-10-26,Chose competitor
+OPP-00561,Silverline Facility Services - Renewal,ACC-0388,REP-007,Mid-Market,East,Renewal,Event,Qualification,20,1507000.0,2026-11-08,2027-02-02,,
+OPP-00562,Northstar Utilities - New Business,ACC-0046,REP-017,SMB,North,New Business,Outbound,Prospecting,10,48000.0,2026-11-30,2026-12-20,,
+OPP-00563,Evergreen Academies - Upsell,ACC-0319,REP-002,SMB,South,Upsell,Outbound,Closed Lost,0,134000.0,2026-10-27,2026-11-12,2026-11-12,Missing feature
+OPP-00564,Falcon Hotels - New Business,ACC-0063,REP-019,SMB,East,New Business,Outbound,Closed Lost,0,106000.0,2026-09-30,2026-10-31,2026-10-31,Missing feature
+OPP-00565,Indigo Care Services - New Business,ACC-0196,REP-003,SMB,East,New Business,Outbound,Closed Won,100,472000.0,2026-05-24,2026-06-20,2026-06-20,
+OPP-00566,Quantum Connect - New Business,ACC-0340,REP-010,Enterprise,South,New Business,Referral,Closed Lost,0,2547000.0,2026-10-04,2026-11-29,2026-11-29,Missing feature
+OPP-00567,Meridian Industries - Renewal,ACC-0107,REP-007,Mid-Market,East,Renewal,Partner,Closed Lost,0,270000.0,2026-05-29,2026-08-07,2026-08-07,No decision
+OPP-00568,Silverline Academies - Renewal,ACC-0165,REP-015,Partner Channel,East,Renewal,Partner,Closed Lost,0,354000.0,2026-09-26,2026-10-18,2026-10-18,Chose competitor
+OPP-00569,Crescent Connect East - New Business,ACC-0313,REP-011,Enterprise,East,New Business,Outbound,Closed Lost,0,2695000.0,2026-06-05,2026-08-01,2026-08-01,Chose competitor
+OPP-00570,Apex MedEquip - New Business,ACC-0368,REP-021,Mid-Market,North,New Business,Outbound,Qualification,20,392000.0,2026-11-11,2027-02-03,,
+OPP-00571,Quantum Utilities - New Business,ACC-0209,REP-006,Partner Channel,South,New Business,Inbound,Demo Scheduled,40,449000.0,2026-11-04,2027-01-05,,
+OPP-00572,Zenith Logistics - Upsell,ACC-0021,REP-001,SMB,North,Upsell,Partner,Closed Won,100,339000.0,2026-10-17,2026-11-06,2026-11-06,
+OPP-00573,Vertex Freight - New Business,ACC-0076,REP-008,Mid-Market,West,New Business,Referral,Closed Lost,0,417000.0,2026-07-30,2026-10-05,2026-10-05,Missing feature
+OPP-00574,Redwood Logistics - New Business,ACC-0080,REP-005,Mid-Market,North,New Business,Partner,Prospecting,10,546000.0,2026-11-29,2027-01-08,,
+OPP-00575,Horizon Retail - Upsell,ACC-0054,REP-024,Mid-Market,West,Upsell,Event,Closed Won,100,1178000.0,2026-01-06,2026-02-11,2026-02-11,
+OPP-00576,Lotus Energy - Renewal,ACC-0183,REP-021,Mid-Market,North,Renewal,Outbound,Closed Won,100,891000.0,2026-02-02,2026-03-13,2026-03-13,
+OPP-00577,Horizon EduServices - New Business,ACC-0260,REP-015,Partner Channel,East,New Business,Outbound,Closed Lost,0,217000.0,2026-05-07,2026-06-16,2026-06-16,No decision
+OPP-00578,Quantum Mart West - New Business,ACC-0314,REP-020,SMB,West,New Business,Inbound,Closed Lost,0,190000.0,2026-05-17,2026-06-02,2026-06-02,No decision
+OPP-00579,Falcon Constructions - New Business,ACC-0177,REP-007,Mid-Market,East,New Business,Outbound,Prospecting,10,561000.0,2026-11-22,2027-05-22,,
+OPP-00580,Granite Learning - New Business,ACC-0098,REP-019,SMB,East,New Business,Inbound,Proposal,60,211000.0,2026-09-30,2026-12-28,,
+OPP-00581,Pinnacle Facility Services - New Business,ACC-0231,REP-013,Partner Channel,North,New Business,Outbound,Proposal,60,250000.0,2026-10-31,2026-12-11,,
+OPP-00582,Orion Fabricators - Upsell,ACC-0106,REP-017,SMB,North,Upsell,Inbound,Closed Lost,0,160000.0,2026-07-15,2026-07-30,2026-07-30,Timing
+OPP-00583,Vertex Retail - Renewal,ACC-0133,REP-011,Enterprise,East,Renewal,Outbound,Closed Lost,0,7924000.0,2026-07-29,2026-11-30,2026-11-30,Timing
+OPP-00584,Orion Property Care West - New Business,ACC-0306,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,203000.0,2026-06-27,2026-07-26,2026-07-26,Missing feature
+OPP-00585,Falcon Telecom - New Business,ACC-0040,REP-009,Partner Channel,North,New Business,Referral,Closed Won,100,348000.0,2026-09-02,2026-09-23,2026-09-23,
+OPP-00586,Orion Energy South - Upsell,ACC-0109,REP-010,Enterprise,South,Upsell,Inbound,Qualification,20,2852000.0,2026-10-24,2027-02-27,,
+OPP-00587,Cobalt Connect South - New Business,ACC-0397,REP-014,Partner Channel,South,New Business,Outbound,Closed Lost,0,493000.0,2026-06-16,2026-07-03,2026-07-03,Missing feature
+OPP-00588,Orion Resorts - New Business,ACC-0310,REP-017,SMB,North,New Business,Partner,Demo Scheduled,40,87000.0,2026-11-20,2026-12-09,,
+OPP-00589,Crescent Connect East - Upsell,ACC-0313,REP-011,Enterprise,East,Upsell,Inbound,Closed Lost,0,7807000.0,2026-07-27,2026-09-20,2026-09-20,Price
+OPP-00590,Vertex Constructions - Renewal,ACC-0027,REP-019,SMB,East,Renewal,Outbound,Closed Won,100,271000.0,2026-02-08,2026-02-27,2026-02-27,
+OPP-00591,Silverline Facility Services - Upsell,ACC-0388,REP-007,Mid-Market,East,Upsell,Inbound,Closed Lost,0,1538000.0,2026-06-20,2026-07-28,2026-07-28,No decision
+OPP-00592,Pinnacle Telecom - Renewal,ACC-0069,REP-006,Mid-Market,South,Renewal,Inbound,Demo Scheduled,40,417000.0,2026-11-12,2026-12-29,,
+OPP-00593,Meridian Logistics - Upsell,ACC-0287,REP-009,Enterprise,North,Upsell,Inbound,Closed Lost,0,3730000.0,2026-10-02,2026-11-24,2026-11-24,No decision
+OPP-00594,Horizon Learning - Renewal,ACC-0143,REP-015,Partner Channel,East,Renewal,Inbound,Closed Lost,0,385000.0,2026-05-08,2026-06-25,2026-06-25,Chose competitor
+OPP-00595,Redwood Engineering - New Business,ACC-0265,REP-004,SMB,West,New Business,Referral,Closed Lost,0,85000.0,2026-09-28,2026-10-13,2026-10-13,Chose competitor
+OPP-00596,Orion Property Care West - Upsell,ACC-0306,REP-004,SMB,West,Upsell,Referral,Closed Lost,0,118000.0,2026-08-12,2026-09-21,2026-09-21,No decision
+OPP-00597,Zenith Networks - Upsell,ACC-0092,REP-023,Mid-Market,East,Upsell,Referral,Closed Lost,0,505000.0,2026-05-21,2026-06-18,2026-06-18,Timing
+OPP-00598,Redwood Stores - Renewal,ACC-0096,REP-014,Partner Channel,South,Renewal,Outbound,Closed Won,100,569000.0,2026-08-15,2026-09-23,2026-09-23,
+OPP-00599,Monsoon Academies West - New Business,ACC-0072,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,1188000.0,2026-10-20,2026-11-16,2026-11-16,No decision
+OPP-00600,Quantum Power - New Business,ACC-0007,REP-021,Mid-Market,North,New Business,Partner,Closed Won,100,985000.0,2026-09-15,2026-11-03,2026-11-03,
+OPP-00601,Evergreen Resorts - New Business,ACC-0219,REP-010,Enterprise,South,New Business,Event,Demo Scheduled,40,2546000.0,2026-10-17,2027-01-01,,
+OPP-00602,Meridian Constructions - Upsell,ACC-0044,REP-001,SMB,North,Upsell,Inbound,Closed Won,100,178000.0,2026-07-05,2026-08-14,2026-08-14,
+OPP-00603,Quantum Energy - Upsell,ACC-0006,REP-024,Mid-Market,West,Upsell,Referral,Closed Won,100,1219000.0,2026-05-09,2026-07-15,2026-07-15,
+OPP-00604,Quantum Telecom - Upsell,ACC-0172,REP-014,Enterprise,South,Upsell,Partner,Demo Scheduled,40,10410000.0,2026-10-26,2027-01-19,,
+OPP-00605,Falcon Hotels North - Upsell,ACC-0232,REP-005,Mid-Market,North,Upsell,Inbound,Closed Won,100,371000.0,2026-08-23,2026-09-12,2026-09-12,
+OPP-00606,Monsoon Hospitality - Upsell,ACC-0120,REP-004,Enterprise,West,Upsell,Outbound,Closed Lost,0,6452000.0,2026-07-19,2026-09-25,2026-09-25,Missing feature
+OPP-00607,Nimbus Academies - New Business,ACC-0151,REP-005,Mid-Market,North,New Business,Partner,Qualification,20,476000.0,2026-11-11,2027-01-20,,
+OPP-00608,Cobalt Hotels South - New Business,ACC-0331,REP-006,Mid-Market,South,New Business,Partner,Closed Lost,0,2045000.0,2026-05-17,2026-07-11,2026-07-11,Missing feature
+OPP-00609,Cobalt Networks - New Business,ACC-0099,REP-014,Partner Channel,South,New Business,Partner,Closed Won,100,424000.0,2026-05-24,2026-06-24,2026-06-24,
+OPP-00610,Pinnacle Logistics - Upsell,ACC-0129,REP-019,SMB,East,Upsell,Inbound,Closed Lost,0,52000.0,2026-08-29,2026-09-24,2026-09-24,Price
+OPP-00611,Indigo Learning North - Renewal,ACC-0377,REP-009,SMB,North,Renewal,Partner,Closed Lost,0,210000.0,2026-03-31,2026-05-15,2026-05-15,No decision
+OPP-00612,Nimbus Retail - New Business,ACC-0011,REP-023,Mid-Market,East,New Business,Referral,Closed Lost,0,507000.0,2026-08-29,2026-10-07,2026-10-07,Chose competitor
+OPP-00613,Granite Care Services - Upsell,ACC-0024,REP-020,SMB,West,Upsell,Inbound,Closed Won,100,126000.0,2026-08-24,2026-09-18,2026-09-18,
+OPP-00614,Bluepeak Movers - Upsell,ACC-0049,REP-022,SMB,South,Upsell,Partner,Closed Lost,0,380000.0,2026-09-11,2026-10-08,2026-10-08,Chose competitor
+OPP-00615,Zenith Networks West - New Business,ACC-0145,REP-016,Partner Channel,West,New Business,Outbound,Closed Won,100,414000.0,2026-10-17,2026-11-15,2026-11-15,
+OPP-00616,Evergreen Energy - New Business,ACC-0180,REP-024,Mid-Market,West,New Business,Partner,Demo Scheduled,40,773000.0,2026-11-21,2026-12-11,,
+OPP-00617,Meridian Resorts - New Business,ACC-0185,REP-004,Mid-Market,West,New Business,Outbound,Closed Lost,0,407000.0,2026-01-23,2026-02-17,2026-02-17,Chose competitor
+OPP-00618,Trident Infra - New Business,ACC-0025,REP-006,Mid-Market,South,New Business,Outbound,Closed Lost,0,248000.0,2026-05-04,2026-05-24,2026-05-24,Price
+OPP-00619,Quantum Power - New Business,ACC-0007,REP-021,Mid-Market,North,New Business,Partner,Qualification,20,955000.0,2026-11-22,2026-12-30,,
+OPP-00620,Redwood Diagnostics South - Upsell,ACC-0114,REP-018,SMB,South,Upsell,Outbound,Closed Lost,0,107000.0,2026-03-31,2026-05-18,2026-05-18,No decision
+OPP-00621,Quantum Learning - New Business,ACC-0010,REP-010,Enterprise,South,New Business,Outbound,Demo Scheduled,40,3558000.0,2026-10-25,2027-01-02,,
+OPP-00622,Pinnacle Stores - New Business,ACC-0333,REP-024,Mid-Market,West,New Business,Referral,Closed Lost,0,425000.0,2026-07-30,2026-09-27,2026-09-27,Price
+OPP-00623,Northstar Learning - New Business,ACC-0154,REP-008,Mid-Market,West,New Business,Referral,Closed Lost,0,589000.0,2026-03-14,2026-04-29,2026-04-29,Chose competitor
+OPP-00624,Sapphire Facility Services - Upsell,ACC-0339,REP-004,SMB,West,Upsell,Outbound,Closed Lost,0,102000.0,2026-09-14,2026-10-17,2026-10-17,Missing feature
+OPP-00625,Crescent Utilities - New Business,ACC-0077,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,117000.0,2026-05-07,2026-05-30,2026-05-30,Chose competitor
+OPP-00626,Orion Resorts - New Business,ACC-0310,REP-017,SMB,North,New Business,Outbound,Closed Won,100,131000.0,2026-06-11,2026-07-16,2026-07-16,
+OPP-00627,Horizon Mart West - Renewal,ACC-0291,REP-012,Enterprise,West,Renewal,Referral,Closed Lost,0,1003000.0,2026-10-04,2026-11-24,2026-11-24,No decision
+OPP-00628,Pinnacle Logistics - Renewal,ACC-0129,REP-019,SMB,East,Renewal,Referral,Closed Lost,0,133000.0,2026-06-19,2026-07-12,2026-07-12,No decision
+OPP-00629,Falcon Care Services - New Business,ACC-0301,REP-018,SMB,South,New Business,Inbound,Closed Lost,0,130000.0,2026-10-06,2026-10-26,2026-10-26,No decision
+OPP-00630,Orion Telecom - New Business,ACC-0140,REP-023,Mid-Market,East,New Business,Referral,Closed Won,100,243000.0,2026-08-25,2026-09-20,2026-09-20,
+OPP-00631,Redwood Energy - New Business,ACC-0241,REP-001,SMB,North,New Business,Referral,Closed Lost,0,206000.0,2026-06-29,2026-08-30,2026-08-30,Chose competitor
+OPP-00632,Orion Academies - New Business,ACC-0132,REP-005,Mid-Market,North,New Business,Inbound,Closed Lost,0,1364000.0,2026-08-20,2026-09-16,2026-09-16,Price
+OPP-00633,Summit Energy - New Business,ACC-0149,REP-008,Mid-Market,West,New Business,Referral,Qualification,20,512000.0,2026-11-23,2026-12-20,,
+OPP-00634,Monsoon Energy - New Business,ACC-0035,REP-024,Mid-Market,West,New Business,Outbound,Negotiation,80,1459000.0,2026-11-09,2026-11-04,,
+OPP-00635,Orion Academies - New Business,ACC-0132,REP-005,Mid-Market,North,New Business,Partner,Closed Lost,0,480000.0,2026-03-01,2026-05-16,2026-05-16,Timing
+OPP-00636,Horizon Movers - Upsell,ACC-0383,REP-002,SMB,South,Upsell,Outbound,Closed Won,100,146000.0,2026-06-23,2026-07-04,2026-07-04,
+OPP-00637,Indigo Builders - Upsell,ACC-0304,REP-011,Enterprise,East,Upsell,Event,Closed Lost,0,2223000.0,2026-05-18,2026-09-26,2026-09-26,Chose competitor
+OPP-00638,Silverline MedEquip West - Upsell,ACC-0312,REP-004,SMB,West,Upsell,Partner,Closed Lost,0,218000.0,2026-09-09,2026-10-15,2026-10-15,No decision
+OPP-00639,Redwood Engineering - Upsell,ACC-0265,REP-004,SMB,West,Upsell,Partner,Closed Lost,0,339000.0,2026-11-06,2026-11-25,2026-11-25,Chose competitor
+OPP-00640,Granite Academies - New Business,ACC-0019,REP-004,SMB,West,New Business,Outbound,Closed Won,100,122000.0,2026-09-26,2026-10-23,2026-10-23,
+OPP-00641,Summit MedEquip - Renewal,ACC-0262,REP-007,Mid-Market,East,Renewal,Inbound,Closed Lost,0,467000.0,2026-05-05,2026-06-30,2026-06-30,Missing feature
+OPP-00642,Pinnacle Freight - New Business,ACC-0230,REP-021,Mid-Market,North,New Business,Inbound,Closed Won,100,494000.0,2026-08-05,2026-10-27,2026-10-27,
+OPP-00643,Sapphire Power - Upsell,ACC-0105,REP-004,SMB,West,Upsell,Referral,Closed Lost,0,152000.0,2026-08-11,2026-10-21,2026-10-21,Timing
+OPP-00644,Cobalt Industries East - Upsell,ACC-0391,REP-019,Enterprise,East,Upsell,Referral,Prospecting,10,4718000.0,2026-11-20,2027-04-30,,
+OPP-00645,Meridian Industries - New Business,ACC-0107,REP-007,Mid-Market,East,New Business,Outbound,Closed Lost,0,270000.0,2026-08-08,2026-09-10,2026-09-10,Chose competitor
+OPP-00646,Bluepeak Fabricators - New Business,ACC-0267,REP-005,Mid-Market,North,New Business,Partner,Closed Lost,0,1726000.0,2026-09-15,2026-10-20,2026-10-20,Price
+OPP-00647,Evergreen Hotels East - New Business,ACC-0282,REP-007,Enterprise,East,New Business,Partner,Closed Lost,0,3500000.0,2026-08-24,2026-11-07,2026-11-07,Timing
+OPP-00648,Silverline Facility Services - New Business,ACC-0388,REP-015,Mid-Market,East,New Business,Inbound,Qualification,20,617000.0,2026-11-20,2026-11-23,,
+OPP-00649,Silverline Telecom - Upsell,ACC-0229,REP-003,SMB,East,Upsell,Partner,Closed Lost,0,140000.0,2026-09-13,2026-10-04,2026-10-04,Price
+OPP-00650,Silverline Utilities North - New Business,ACC-0211,REP-009,Mid-Market,North,New Business,Outbound,Closed Lost,0,482000.0,2026-08-19,2026-09-02,2026-09-02,Timing
+OPP-00651,Meridian Movers East - New Business,ACC-0182,REP-011,Enterprise,East,New Business,Event,Closed Won,100,3027000.0,2026-04-02,2026-06-21,2026-06-21,
+OPP-00652,Indigo Diagnostics West - New Business,ACC-0159,REP-016,Partner Channel,West,New Business,Outbound,Negotiation,80,334000.0,2026-10-30,2026-12-07,,
+OPP-00653,Falcon Facility Services - Upsell,ACC-0288,REP-018,Partner Channel,South,Upsell,Partner,Negotiation,80,396000.0,2026-09-15,2026-11-21,,
+OPP-00654,Redwood Energy - New Business,ACC-0241,REP-001,SMB,North,New Business,Referral,Closed Lost,0,149000.0,2026-07-14,2026-08-17,2026-08-17,Chose competitor
+OPP-00655,Silverline Connect South - Renewal,ACC-0089,REP-010,Enterprise,South,Renewal,Outbound,Closed Lost,0,1131000.0,2026-09-02,2026-11-26,2026-11-26,Missing feature
+OPP-00656,Monsoon Resorts - New Business,ACC-0167,REP-007,Mid-Market,East,New Business,Inbound,Proposal,60,371000.0,2026-10-20,2026-12-22,,
+OPP-00657,Summit Freight - New Business,ACC-0205,REP-024,Mid-Market,West,New Business,Inbound,Closed Won,100,530000.0,2026-05-03,2026-06-09,2026-06-09,
+OPP-00658,Meridian Movers - New Business,ACC-0057,REP-009,Enterprise,North,New Business,Referral,Qualification,20,2035000.0,2026-11-20,2027-01-08,,
+OPP-00659,Crescent Connect East - New Business,ACC-0313,REP-011,Enterprise,East,New Business,Event,Closed Won,100,1416000.0,2026-07-12,2026-08-27,2026-08-27,
+OPP-00660,Summit Industries - Upsell,ACC-0087,REP-020,SMB,West,Upsell,Partner,Prospecting,10,85000.0,2026-11-26,2027-01-04,,
+OPP-00661,Nimbus EduServices - New Business,ACC-0324,REP-021,Mid-Market,North,New Business,Partner,Closed Lost,0,1945000.0,2026-04-22,2026-06-22,2026-06-22,Missing feature
+OPP-00662,Trident Learning West - New Business,ACC-0271,REP-012,Enterprise,West,New Business,Outbound,Prospecting,10,1143000.0,2026-11-11,2027-04-10,,
+OPP-00663,Trident Stores West - New Business,ACC-0332,REP-004,SMB,West,New Business,Outbound,Closed Won,100,168000.0,2026-07-08,2026-07-27,2026-07-27,
+OPP-00664,Silverline Telecom - Renewal,ACC-0229,REP-015,SMB,East,Renewal,Outbound,Proposal,60,111000.0,2026-11-19,2026-12-09,,
+OPP-00665,Granite Movers East - Renewal,ACC-0234,REP-003,SMB,East,Renewal,Partner,Negotiation,80,162000.0,2026-10-31,2026-12-02,,
+OPP-00666,Zenith Utilities - New Business,ACC-0390,REP-017,SMB,North,New Business,Referral,Demo Scheduled,40,253000.0,2026-10-27,2026-12-30,,
+OPP-00667,Redwood Stores North - New Business,ACC-0400,REP-001,SMB,North,New Business,Referral,Closed Won,100,135000.0,2026-09-16,2026-10-06,2026-10-06,
+OPP-00668,Redwood Energy - Upsell,ACC-0241,REP-001,SMB,North,Upsell,Outbound,Closed Lost,0,76000.0,2026-09-20,2026-11-12,2026-11-12,No decision
+OPP-00669,Monsoon Diagnostics - New Business,ACC-0141,REP-013,Partner Channel,North,New Business,Partner,Closed Lost,0,143000.0,2026-08-29,2026-11-13,2026-11-13,Timing
+OPP-00670,Nimbus Academies - New Business,ACC-0151,REP-021,Mid-Market,North,New Business,Outbound,Closed Lost,0,306000.0,2026-04-20,2026-05-26,2026-05-26,Price
+OPP-00671,Evergreen Constructions - New Business,ACC-0373,REP-003,SMB,East,New Business,Outbound,Closed Lost,0,181000.0,2026-10-31,2026-11-22,2026-11-22,Price
+OPP-00672,Indigo Logistics - Renewal,ACC-0295,REP-019,SMB,East,Renewal,Event,Closed Won,100,194000.0,2026-10-20,2026-11-17,2026-11-17,
+OPP-00673,Summit Mart South - New Business,ACC-0179,REP-018,SMB,South,New Business,Inbound,Closed Won,100,63000.0,2026-10-11,2026-10-24,2026-10-24,
+OPP-00674,Monsoon Estates - New Business,ACC-0104,REP-017,SMB,North,New Business,Outbound,Qualification,20,163000.0,2026-11-22,2026-12-15,,
+OPP-00675,Granite Resorts North - New Business,ACC-0123,REP-017,SMB,North,New Business,Outbound,Proposal,60,108000.0,2026-10-30,2026-11-03,,
+OPP-00676,Granite Movers - New Business,ACC-0216,REP-010,Enterprise,South,New Business,Referral,Closed Lost,0,3303000.0,2026-07-11,2026-09-20,2026-09-20,Missing feature
+OPP-00677,Sapphire MedEquip South - Upsell,ACC-0392,REP-018,SMB,South,Upsell,Referral,Qualification,20,96000.0,2026-11-20,2026-12-25,,
+OPP-00678,Orion Facility Services - New Business,ACC-0315,REP-009,Enterprise,North,New Business,Referral,Negotiation,80,1979000.0,2026-05-19,2026-11-09,,
+OPP-00679,Nimbus Retail - New Business,ACC-0011,REP-023,Mid-Market,East,New Business,Inbound,Closed Lost,0,800000.0,2026-02-24,2026-06-03,2026-06-03,Timing
+OPP-00680,Saffron Facility Services South - Upsell,ACC-0243,REP-018,SMB,South,Upsell,Outbound,Closed Won,100,269000.0,2026-08-25,2026-09-22,2026-09-22,
+OPP-00681,Saffron Retail - New Business,ACC-0186,REP-019,SMB,East,New Business,Partner,Closed Lost,0,143000.0,2026-10-17,2026-10-27,2026-10-27,Timing
+OPP-00682,Saffron Mart - New Business,ACC-0247,REP-021,Mid-Market,North,New Business,Outbound,Closed Lost,0,830000.0,2026-09-19,2026-10-05,2026-10-05,No decision
+OPP-00683,Pinnacle Movers - New Business,ACC-0359,REP-020,SMB,West,New Business,Outbound,Demo Scheduled,40,242000.0,2026-11-12,2026-11-10,,
+OPP-00684,Silverline Facility Services - Renewal,ACC-0388,REP-007,Mid-Market,East,Renewal,Inbound,Proposal,60,948000.0,2026-11-17,2026-12-08,,
+OPP-00685,Pinnacle Logistics - Upsell,ACC-0129,REP-019,SMB,East,Upsell,Referral,Qualification,20,185000.0,2026-11-22,2026-12-17,,
+OPP-00686,Zenith Logistics - Upsell,ACC-0021,REP-001,SMB,North,Upsell,Inbound,Closed Lost,0,181000.0,2026-09-01,2026-10-04,2026-10-04,Price
+OPP-00687,Bluepeak Academies - Upsell,ACC-0347,REP-001,SMB,North,Upsell,Event,Closed Lost,0,141000.0,2026-06-14,2026-06-28,2026-06-28,Price
+OPP-00688,Horizon Mart - Renewal,ACC-0014,REP-001,SMB,North,Renewal,Outbound,Closed Lost,0,182000.0,2026-05-05,2026-05-18,2026-05-18,Missing feature
+OPP-00689,Lotus Connect - New Business,ACC-0181,REP-013,Partner Channel,North,New Business,Inbound,Closed Lost,0,434000.0,2026-08-19,2026-09-28,2026-09-28,Timing
+OPP-00690,Indigo Utilities - New Business,ACC-0248,REP-007,Mid-Market,East,New Business,Outbound,Closed Won,100,756000.0,2026-04-21,2026-11-05,2026-11-05,
+OPP-00691,Horizon Mart West - Renewal,ACC-0291,REP-012,Enterprise,West,Renewal,Outbound,Prospecting,10,3414000.0,2026-11-27,2027-05-11,,
+OPP-00692,Pinnacle Energy - Upsell,ACC-0015,REP-003,SMB,East,Upsell,Outbound,Closed Lost,0,404000.0,2026-08-22,2026-09-20,2026-09-20,Price
+OPP-00693,Granite Hotels - New Business,ACC-0257,REP-020,SMB,West,New Business,Partner,Closed Won,100,119000.0,2026-06-21,2026-07-21,2026-07-21,
+OPP-00694,Crescent Facility Services - New Business,ACC-0144,REP-003,SMB,East,New Business,Inbound,Closed Won,100,139000.0,2026-08-02,2026-10-03,2026-10-03,
+OPP-00695,Summit Builders - New Business,ACC-0126,REP-018,Enterprise,South,New Business,Inbound,Proposal,60,3514000.0,2026-10-15,2026-12-30,,
+OPP-00696,Pinnacle Facility Services - New Business,ACC-0231,REP-013,Partner Channel,North,New Business,Inbound,Qualification,20,557000.0,2026-11-16,2026-12-29,,
+OPP-00697,Redwood Care Services - New Business,ACC-0335,REP-019,Partner Channel,East,New Business,Partner,Closed Lost,0,235000.0,2026-09-11,2026-11-13,2026-11-13,Timing
+OPP-00698,Falcon Industries - New Business,ACC-0059,REP-010,Enterprise,South,New Business,Outbound,Prospecting,10,3754000.0,2026-11-21,2027-03-18,,
+OPP-00699,Redwood Retail - New Business,ACC-0083,REP-002,SMB,South,New Business,Inbound,Closed Won,100,153000.0,2026-07-16,2026-08-05,2026-08-05,
+OPP-00700,Cobalt Engineering - Renewal,ACC-0026,REP-024,Mid-Market,West,Renewal,Outbound,Closed Lost,0,254000.0,2026-07-27,2026-08-19,2026-08-19,Timing
+OPP-00701,Redwood Stores North - New Business,ACC-0400,REP-001,SMB,North,New Business,Outbound,Closed Won,100,206000.0,2026-06-10,2026-07-07,2026-07-07,
+OPP-00702,Vertex Learning - Upsell,ACC-0009,REP-011,Enterprise,East,Upsell,Inbound,Prospecting,10,2075000.0,2026-11-17,2027-03-17,,
+OPP-00703,Crescent MedEquip West - New Business,ACC-0384,REP-004,SMB,West,New Business,Inbound,Closed Won,100,153000.0,2026-07-01,2026-08-29,2026-08-29,
+OPP-00704,Sapphire Networks - Renewal,ACC-0212,REP-009,Enterprise,North,Renewal,Inbound,Closed Lost,0,3232000.0,2026-09-06,2026-10-24,2026-10-24,Price
+OPP-00705,Redwood Stores North - New Business,ACC-0400,REP-001,SMB,North,New Business,Outbound,Closed Won,100,142000.0,2026-10-31,2026-11-18,2026-11-18,
+OPP-00706,Apex Networks South - Upsell,ACC-0372,REP-006,Mid-Market,South,Upsell,Referral,Closed Won,100,625000.0,2026-04-05,2026-05-03,2026-05-03,
+OPP-00707,Meridian Logistics - New Business,ACC-0287,REP-009,Enterprise,North,New Business,Outbound,Demo Scheduled,40,6963000.0,2026-10-16,2027-01-29,,
+OPP-00708,Summit Mart - Upsell,ACC-0020,REP-008,SMB,West,Upsell,Outbound,Qualification,20,493000.0,2026-11-23,2026-12-14,,
+OPP-00709,Granite Movers - New Business,ACC-0216,REP-010,Enterprise,South,New Business,Inbound,Qualification,20,2560000.0,2026-10-18,2027-03-07,,
+OPP-00710,Orion Hotels - New Business,ACC-0111,REP-024,Mid-Market,West,New Business,Outbound,Qualification,20,376000.0,2026-10-28,2027-02-05,,
+OPP-00711,Orion Stores - Renewal,ACC-0240,REP-008,Mid-Market,West,Renewal,Outbound,Closed Lost,0,616000.0,2026-08-06,2026-09-15,2026-09-15,Chose competitor
+OPP-00712,Cobalt Facility Services - New Business,ACC-0118,REP-004,SMB,West,New Business,Event,Closed Lost,0,118000.0,2026-07-02,2026-07-29,2026-07-29,Chose competitor
+OPP-00713,Silverline Telecom West - New Business,ACC-0305,REP-012,Enterprise,West,New Business,Referral,Closed Won,100,6125000.0,2026-08-23,2026-10-16,2026-10-16,
+OPP-00714,Bluepeak Freight - Upsell,ACC-0031,REP-016,Partner Channel,West,Upsell,Event,Closed Lost,0,343000.0,2026-07-09,2026-08-04,2026-08-04,No decision
+OPP-00715,Zenith MedEquip - Upsell,ACC-0300,REP-012,Enterprise,West,Upsell,Referral,Negotiation,80,1949000.0,2026-08-24,2026-12-10,,
+OPP-00716,Cobalt Infra - New Business,ACC-0249,REP-011,SMB,East,New Business,Outbound,Closed Won,100,313000.0,2026-05-15,2026-06-10,2026-06-10,
+OPP-00717,Falcon Hospitality - New Business,ACC-0269,REP-024,Mid-Market,West,New Business,Inbound,Closed Won,100,538000.0,2026-08-04,2026-10-03,2026-10-03,
+OPP-00718,Monsoon Hotels South - New Business,ACC-0307,REP-006,Mid-Market,South,New Business,Partner,Closed Won,100,1275000.0,2026-03-28,2026-05-26,2026-05-26,
+OPP-00719,Monsoon Energy - Renewal,ACC-0035,REP-024,Mid-Market,West,Renewal,Outbound,Prospecting,10,492000.0,2026-11-30,2027-01-17,,
+OPP-00720,Summit Resorts - Upsell,ACC-0189,REP-016,Partner Channel,West,Upsell,Inbound,Closed Won,100,418000.0,2026-04-17,2026-05-26,2026-05-26,
+OPP-00721,Monsoon Logistics - Renewal,ACC-0213,REP-024,Mid-Market,West,Renewal,Partner,Closed Lost,0,281000.0,2026-07-16,2026-09-13,2026-09-13,Price
+OPP-00722,Cobalt Facility Services - New Business,ACC-0118,REP-004,SMB,West,New Business,Referral,Qualification,20,144000.0,2026-11-22,2026-12-16,,
+OPP-00723,Vertex Connect - New Business,ACC-0162,REP-004,SMB,West,New Business,Event,Closed Lost,0,69000.0,2026-10-30,2026-11-29,2026-11-29,Missing feature
+OPP-00724,Bluepeak Energy - Upsell,ACC-0263,REP-023,Mid-Market,East,Upsell,Outbound,Closed Lost,0,822000.0,2026-06-11,2026-07-26,2026-07-26,Price
+OPP-00725,Nimbus Retail - Renewal,ACC-0011,REP-003,Mid-Market,East,Renewal,Partner,Qualification,20,2806000.0,2026-11-21,2026-12-20,,
+OPP-00726,Bluepeak Logistics - New Business,ACC-0088,REP-013,SMB,North,New Business,Event,Closed Lost,0,116000.0,2026-08-12,2026-08-30,2026-08-30,Price
+OPP-00727,Apex Retail South - New Business,ACC-0206,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,169000.0,2026-08-28,2026-09-12,2026-09-12,No decision
+OPP-00728,Vertex Hotels - Upsell,ACC-0308,REP-023,Mid-Market,East,Upsell,Inbound,Closed Lost,0,547000.0,2026-10-10,2026-11-17,2026-11-17,Price
+OPP-00729,Horizon Mart West - New Business,ACC-0291,REP-012,Enterprise,West,New Business,Outbound,Closed Won,100,4525000.0,2026-10-24,2026-11-22,2026-11-22,
+OPP-00730,Redwood Diagnostics - Upsell,ACC-0068,REP-021,SMB,North,Upsell,Partner,Closed Lost,0,141000.0,2026-03-06,2026-03-22,2026-03-22,Chose competitor
+OPP-00731,Cobalt Connect - New Business,ACC-0047,REP-022,Mid-Market,South,New Business,Inbound,Closed Lost,0,913000.0,2026-10-13,2026-11-09,2026-11-09,Price
+OPP-00732,Redwood MedEquip - New Business,ACC-0131,REP-012,Enterprise,West,New Business,Outbound,Negotiation,80,3032000.0,2026-09-21,2026-12-08,,
+OPP-00733,Orion Stores North - Upsell,ACC-0277,REP-013,Partner Channel,North,Upsell,Partner,Negotiation,80,635000.0,2026-11-01,2026-12-04,,
+OPP-00734,Summit Infra South - Upsell,ACC-0328,REP-014,Partner Channel,South,Upsell,Event,Closed Won,100,784000.0,2026-07-16,2026-08-15,2026-08-15,
+OPP-00735,Saffron Facility Services South - Renewal,ACC-0243,REP-018,SMB,South,Renewal,Inbound,Closed Lost,0,160000.0,2026-08-18,2026-09-13,2026-09-13,No decision
+OPP-00736,Quantum Facility Services - Renewal,ACC-0244,REP-014,Partner Channel,South,Renewal,Event,Closed Lost,0,192000.0,2026-08-27,2026-10-03,2026-10-03,No decision
+OPP-00737,Trident Infra West - New Business,ACC-0264,REP-004,SMB,West,New Business,Referral,Closed Lost,0,113000.0,2026-10-01,2026-10-31,2026-10-31,Timing
+OPP-00738,Trident Learning - New Business,ACC-0163,REP-004,SMB,West,New Business,Outbound,Negotiation,80,101000.0,2026-11-06,2026-12-07,,
+OPP-00739,Meridian Industries West - New Business,ACC-0148,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,177000.0,2026-05-17,2026-06-02,2026-06-02,Price
+OPP-00740,Orion Networks - Upsell,ACC-0171,REP-008,Mid-Market,West,Upsell,Outbound,Closed Lost,0,141000.0,2026-07-30,2026-08-21,2026-08-21,Timing
+OPP-00741,Orion Networks - Upsell,ACC-0171,REP-008,Mid-Market,West,Upsell,Partner,Closed Lost,0,832000.0,2026-06-03,2026-07-27,2026-07-27,No decision
+OPP-00742,Trident Resorts - New Business,ACC-0079,REP-007,Mid-Market,East,New Business,Inbound,Demo Scheduled,40,717000.0,2026-09-07,2027-03-08,,
+OPP-00743,Zenith Estates - New Business,ACC-0023,REP-018,SMB,South,New Business,Partner,Closed Lost,0,70000.0,2026-09-22,2026-10-13,2026-10-13,No decision
+OPP-00744,Bluepeak Fabricators North - New Business,ACC-0296,REP-013,Partner Channel,North,New Business,Partner,Closed Lost,0,431000.0,2026-06-02,2026-07-26,2026-07-26,Chose competitor
+OPP-00745,Orion Facility Services - Upsell,ACC-0315,REP-009,Enterprise,North,Upsell,Partner,Closed Lost,0,3139000.0,2026-07-12,2026-10-15,2026-10-15,Price
+OPP-00746,Horizon Energy - New Business,ACC-0362,REP-003,SMB,East,New Business,Outbound,Closed Lost,0,301000.0,2026-09-26,2026-10-27,2026-10-27,Missing feature
+OPP-00747,Monsoon Diagnostics - Upsell,ACC-0141,REP-017,Partner Channel,North,Upsell,Outbound,Closed Lost,0,395000.0,2026-05-10,2026-06-17,2026-06-17,Chose competitor
+OPP-00748,Indigo Learning North - Upsell,ACC-0377,REP-017,SMB,North,Upsell,Outbound,Closed Won,100,117000.0,2026-08-08,2026-09-23,2026-09-23,
+OPP-00749,Orion Stores North - New Business,ACC-0277,REP-013,Partner Channel,North,New Business,Inbound,Closed Lost,0,317000.0,2026-10-16,2026-11-27,2026-11-27,Chose competitor
+OPP-00750,Cobalt Diagnostics - Upsell,ACC-0343,REP-003,SMB,East,Upsell,Outbound,Closed Won,100,66000.0,2026-09-14,2026-10-15,2026-10-15,
+OPP-00751,Nimbus Learning West - Renewal,ACC-0387,REP-016,Partner Channel,West,Renewal,Outbound,Closed Won,100,1105000.0,2026-09-24,2026-10-17,2026-10-17,
+OPP-00752,Nimbus Learning West - Upsell,ACC-0387,REP-016,Partner Channel,West,Upsell,Partner,Closed Lost,0,830000.0,2026-11-01,2026-11-30,2026-11-30,Price
+OPP-00753,Cobalt Facility Services - New Business,ACC-0118,REP-004,SMB,West,New Business,Outbound,Closed Won,100,95000.0,2026-04-17,2026-05-19,2026-05-19,
+OPP-00754,Nimbus Learning - Upsell,ACC-0379,REP-002,SMB,South,Upsell,Outbound,Closed Won,100,54000.0,2026-07-20,2026-09-02,2026-09-02,
+OPP-00755,Vertex Builders - Upsell,ACC-0173,REP-008,Mid-Market,West,Upsell,Inbound,Closed Lost,0,685000.0,2026-02-27,2026-04-05,2026-04-05,No decision
+OPP-00756,Lotus Energy North - New Business,ACC-0275,REP-021,Mid-Market,North,New Business,Referral,Closed Lost,0,1278000.0,2026-09-11,2026-09-27,2026-09-27,Chose competitor
+OPP-00757,Redwood MedEquip - New Business,ACC-0131,REP-012,Enterprise,West,New Business,Outbound,Closed Lost,0,1359000.0,2026-04-18,2026-06-19,2026-06-19,Chose competitor
+OPP-00758,Meridian Movers East - New Business,ACC-0182,REP-011,Enterprise,East,New Business,Inbound,Closed Lost,0,1855000.0,2026-09-08,2026-11-01,2026-11-01,Chose competitor
+OPP-00759,Summit Builders - New Business,ACC-0126,REP-010,Enterprise,South,New Business,Inbound,Prospecting,10,4420000.0,2026-11-14,2027-04-02,,
+OPP-00760,Trident Resorts - New Business,ACC-0079,REP-007,Mid-Market,East,New Business,Referral,Closed Won,100,425000.0,2026-08-27,2026-10-07,2026-10-07,
+OPP-00761,Cobalt Connect South - Upsell,ACC-0397,REP-014,Partner Channel,South,Upsell,Partner,Closed Lost,0,173000.0,2026-04-24,2026-05-22,2026-05-22,Price
+OPP-00762,Indigo Industries - New Business,ACC-0214,REP-005,Mid-Market,North,New Business,Outbound,Closed Lost,0,902000.0,2026-02-07,2026-03-05,2026-03-05,Missing feature
+OPP-00763,Granite Freight - New Business,ACC-0146,REP-018,SMB,South,New Business,Inbound,Closed Lost,0,133000.0,2026-10-16,2026-11-07,2026-11-07,Chose competitor
+OPP-00764,Quantum Mart West - New Business,ACC-0314,REP-020,SMB,West,New Business,Referral,Closed Lost,0,91000.0,2026-07-07,2026-07-28,2026-07-28,Timing
+OPP-00765,Lotus Academies - New Business,ACC-0157,REP-016,SMB,West,New Business,Outbound,Closed Lost,0,278000.0,2026-07-26,2026-09-14,2026-09-14,Price
+OPP-00766,Meridian Movers - Renewal,ACC-0057,REP-009,Enterprise,North,Renewal,Inbound,Prospecting,10,6088000.0,2026-11-30,2027-02-07,,
+OPP-00767,Indigo Estates - Upsell,ACC-0125,REP-024,Mid-Market,West,Upsell,Inbound,Closed Won,100,352000.0,2026-08-02,2026-08-31,2026-08-31,
+OPP-00768,Quantum Telecom - New Business,ACC-0172,REP-010,Enterprise,South,New Business,Inbound,Closed Won,100,1799000.0,2025-12-27,2026-04-09,2026-04-09,
+OPP-00769,Monsoon Estates - Upsell,ACC-0104,REP-017,SMB,North,Upsell,Inbound,Closed Lost,0,73000.0,2026-08-16,2026-09-22,2026-09-22,Timing
+OPP-00770,Lotus Logistics - New Business,ACC-0029,REP-012,Enterprise,West,New Business,Inbound,Demo Scheduled,40,2967000.0,2026-10-26,2027-01-13,,
+OPP-00771,Cobalt Logistics - Upsell,ACC-0276,REP-002,SMB,South,Upsell,Referral,Prospecting,10,89000.0,2026-11-26,2026-12-25,,
+OPP-00772,Orion Networks - Upsell,ACC-0171,REP-008,Mid-Market,West,Upsell,Referral,Closed Won,100,581000.0,2026-09-13,2026-11-02,2026-11-02,
+OPP-00773,Lotus Industries - New Business,ACC-0103,REP-010,Enterprise,South,New Business,Referral,Closed Won,100,10173000.0,2026-06-29,2026-08-16,2026-08-16,
+OPP-00774,Crescent Energy - Renewal,ACC-0197,REP-013,Partner Channel,North,Renewal,Event,Closed Lost,0,217000.0,2026-07-27,2026-08-31,2026-08-31,No decision
+OPP-00775,Lotus Energy North - New Business,ACC-0275,REP-009,Mid-Market,North,New Business,Event,Closed Lost,0,549000.0,2026-08-18,2026-09-09,2026-09-09,Missing feature
+OPP-00776,Bluepeak Fabricators - New Business,ACC-0267,REP-005,Mid-Market,North,New Business,Outbound,Closed Won,100,372000.0,2026-08-31,2026-11-25,2026-11-25,
+OPP-00777,Saffron Infra - Renewal,ACC-0225,REP-019,SMB,East,Renewal,Inbound,Closed Won,100,75000.0,2026-09-28,2026-11-08,2026-11-08,
+OPP-00778,Bluepeak EduServices West - New Business,ACC-0321,REP-020,SMB,West,New Business,Event,Closed Lost,0,106000.0,2026-09-15,2026-10-23,2026-10-23,Timing
+OPP-00779,Monsoon Energy - Upsell,ACC-0035,REP-024,Mid-Market,West,Upsell,Outbound,Closed Lost,0,653000.0,2025-12-12,2026-02-20,2026-02-20,Timing
+OPP-00780,Bluepeak Energy - New Business,ACC-0263,REP-023,Mid-Market,East,New Business,Outbound,Prospecting,10,1873000.0,2026-11-24,2026-12-31,,
+OPP-00781,Trident Resorts - New Business,ACC-0079,REP-023,Mid-Market,East,New Business,Inbound,Prospecting,10,698000.0,2026-11-22,2027-02-09,,
+OPP-00782,Meridian Hotels - New Business,ACC-0237,REP-022,Mid-Market,South,New Business,Outbound,Closed Lost,0,1037000.0,2026-08-20,2026-10-27,2026-10-27,Missing feature
+OPP-00783,Crescent Hospitality - Upsell,ACC-0184,REP-017,Enterprise,North,Upsell,Outbound,Closed Lost,0,2019000.0,2026-07-12,2026-08-18,2026-08-18,Chose competitor
+OPP-00784,Summit Hospitality - New Business,ACC-0381,REP-010,Enterprise,South,New Business,Referral,Closed Lost,0,1423000.0,2026-09-09,2026-10-29,2026-10-29,Missing feature
+OPP-00785,Falcon Telecom - New Business,ACC-0040,REP-013,Partner Channel,North,New Business,Inbound,Closed Lost,0,718000.0,2026-10-02,2026-11-09,2026-11-09,Timing
+OPP-00786,Meridian Retail - New Business,ACC-0342,REP-002,Enterprise,South,New Business,Event,Closed Lost,0,1599000.0,2026-08-10,2026-11-19,2026-11-19,Timing
+OPP-00787,Zenith Industries - Upsell,ACC-0004,REP-015,Partner Channel,East,Upsell,Inbound,Closed Lost,0,285000.0,2026-08-29,2026-09-18,2026-09-18,Timing
+OPP-00788,Indigo Stores - New Business,ACC-0051,REP-004,SMB,West,New Business,Outbound,Closed Won,100,372000.0,2026-10-11,2026-11-01,2026-11-01,
+OPP-00789,Apex Freight - New Business,ACC-0043,REP-006,Enterprise,South,New Business,Outbound,Closed Lost,0,4534000.0,2026-04-08,2026-08-03,2026-08-03,Timing
+OPP-00790,Redwood Logistics - New Business,ACC-0080,REP-005,Mid-Market,North,New Business,Inbound,Closed Lost,0,832000.0,2026-07-31,2026-08-14,2026-08-14,Price
+OPP-00791,Redwood Energy - Upsell,ACC-0241,REP-001,SMB,North,Upsell,Inbound,Closed Lost,0,207000.0,2026-06-02,2026-07-01,2026-07-01,Chose competitor
+OPP-00792,Zenith Logistics East - New Business,ACC-0233,REP-019,SMB,East,New Business,Referral,Closed Won,100,151000.0,2026-09-23,2026-10-06,2026-10-06,
+OPP-00793,Vertex Logistics - New Business,ACC-0376,REP-014,Partner Channel,South,New Business,Referral,Closed Lost,0,729000.0,2026-09-12,2026-10-10,2026-10-10,Missing feature
+OPP-00794,Quantum Power - New Business,ACC-0007,REP-021,Mid-Market,North,New Business,Partner,Closed Lost,0,904000.0,2026-08-12,2026-10-08,2026-10-08,Missing feature
+OPP-00795,Cobalt Energy - New Business,ACC-0066,REP-020,SMB,West,New Business,Inbound,Closed Won,100,68000.0,2026-07-14,2026-09-01,2026-09-01,
+OPP-00796,Redwood Diagnostics South - New Business,ACC-0114,REP-018,SMB,South,New Business,Partner,Closed Lost,0,180000.0,2026-05-31,2026-06-26,2026-06-26,Chose competitor
+OPP-00797,Zenith Utilities - New Business,ACC-0390,REP-013,SMB,North,New Business,Inbound,Closed Won,100,136000.0,2026-06-09,2026-06-27,2026-06-27,
+OPP-00798,Summit Academies - New Business,ACC-0086,REP-005,Mid-Market,North,New Business,Outbound,Closed Lost,0,862000.0,2026-10-08,2026-11-16,2026-11-16,Timing
+OPP-00799,Orion Stores North - Upsell,ACC-0277,REP-013,Partner Channel,North,Upsell,Outbound,Closed Lost,0,450000.0,2026-08-13,2026-09-06,2026-09-06,Chose competitor
+OPP-00800,Lotus Academies - New Business,ACC-0157,REP-020,SMB,West,New Business,Event,Closed Lost,0,123000.0,2026-10-03,2026-10-29,2026-10-29,Timing
+OPP-00801,Granite Academies North - New Business,ACC-0166,REP-017,SMB,North,New Business,Event,Closed Lost,0,461000.0,2026-11-05,2026-11-27,2026-11-27,Price
+OPP-00802,Vertex Industries North - New Business,ACC-0208,REP-005,Mid-Market,North,New Business,Event,Closed Won,100,468000.0,2026-06-11,2026-08-27,2026-08-27,
+OPP-00803,Horizon EduServices South - Upsell,ACC-0281,REP-006,Mid-Market,South,Upsell,Event,Closed Lost,0,236000.0,2026-06-17,2026-08-09,2026-08-09,No decision
+OPP-00804,Silverline Utilities - Renewal,ACC-0055,REP-006,Mid-Market,South,Renewal,Outbound,Proposal,60,392000.0,2026-10-02,2026-12-31,,
+OPP-00805,Zenith Utilities - Renewal,ACC-0390,REP-017,SMB,North,Renewal,Inbound,Closed Won,100,252000.0,2026-09-03,2026-10-09,2026-10-09,
+OPP-00806,Quantum Networks - Upsell,ACC-0323,REP-012,Enterprise,West,Upsell,Partner,Closed Won,100,2326000.0,2026-05-30,2026-07-07,2026-07-07,
+OPP-00807,Silverline Property Care West - Renewal,ACC-0280,REP-008,SMB,West,Renewal,Event,Closed Lost,0,113000.0,2026-09-07,2026-09-18,2026-09-18,No decision
+OPP-00808,Northstar Connect - New Business,ACC-0012,REP-015,Partner Channel,East,New Business,Outbound,Closed Won,100,450000.0,2026-07-24,2026-09-21,2026-09-21,
+OPP-00809,Nimbus Logistics - Upsell,ACC-0378,REP-006,Mid-Market,South,Upsell,Inbound,Closed Lost,0,1282000.0,2026-07-08,2026-10-05,2026-10-05,Price
+OPP-00810,Quantum Mart - Upsell,ACC-0227,REP-009,Enterprise,North,Upsell,Event,Closed Lost,0,1764000.0,2026-04-26,2026-07-27,2026-07-27,Missing feature
+OPP-00811,Quantum Resorts - Renewal,ACC-0078,REP-011,Enterprise,East,Renewal,Referral,Closed Lost,0,2787000.0,2026-03-10,2026-04-21,2026-04-21,Timing
+OPP-00812,Summit Energy - New Business,ACC-0149,REP-008,Mid-Market,West,New Business,Outbound,Closed Lost,0,348000.0,2026-07-14,2026-08-15,2026-08-15,Price
+OPP-00813,Indigo EduServices - New Business,ACC-0202,REP-020,SMB,West,New Business,Inbound,Closed Lost,0,120000.0,2026-03-22,2026-04-25,2026-04-25,Missing feature
+OPP-00814,Redwood Diagnostics West - Upsell,ACC-0380,REP-020,SMB,West,Upsell,Inbound,Closed Won,100,106000.0,2026-01-26,2026-02-10,2026-02-10,
+OPP-00815,Meridian Constructions - Upsell,ACC-0044,REP-001,SMB,North,Upsell,Inbound,Closed Lost,0,313000.0,2026-09-14,2026-09-30,2026-09-30,Chose competitor
+OPP-00816,Trident Diagnostics - New Business,ACC-0168,REP-013,Partner Channel,North,New Business,Outbound,Prospecting,10,599000.0,2026-11-28,2027-01-05,,
+OPP-00817,Bluepeak Fabricators - New Business,ACC-0267,REP-005,Mid-Market,North,New Business,Inbound,Closed Lost,0,285000.0,2026-10-31,2026-11-27,2026-11-27,Missing feature
+OPP-00818,Cobalt Engineering - Upsell,ACC-0026,REP-012,Mid-Market,West,Upsell,Outbound,Closed Won,100,1240000.0,2026-08-05,2026-10-23,2026-10-23,
+OPP-00819,Bluepeak Academies - Upsell,ACC-0347,REP-001,SMB,North,Upsell,Partner,Closed Won,100,214000.0,2026-07-13,2026-07-31,2026-07-31,
+OPP-00820,Silverline Connect - New Business,ACC-0039,REP-008,Mid-Market,West,New Business,Partner,Closed Lost,0,780000.0,2026-03-22,2026-06-02,2026-06-02,No decision
+OPP-00821,Granite Resorts North - Renewal,ACC-0123,REP-017,SMB,North,Renewal,Partner,Closed Won,100,186000.0,2026-03-25,2026-05-01,2026-05-01,
+OPP-00822,Meridian Fabricators East - Renewal,ACC-0251,REP-015,Partner Channel,East,Renewal,Inbound,Prospecting,10,153000.0,2026-12-01,2027-01-06,,
+OPP-00823,Horizon EduServices South - New Business,ACC-0281,REP-006,Mid-Market,South,New Business,Partner,Proposal,60,1997000.0,2026-10-23,2026-12-23,,
+OPP-00824,Trident Builders - New Business,ACC-0361,REP-009,Enterprise,North,New Business,Referral,Demo Scheduled,40,1683000.0,2026-10-30,2026-12-27,,
+OPP-00825,Silverline Connect South - New Business,ACC-0089,REP-010,Enterprise,South,New Business,Inbound,Demo Scheduled,40,6864000.0,2026-10-23,2027-01-04,,
+OPP-00826,Meridian Infra - New Business,ACC-0290,REP-021,Mid-Market,North,New Business,Outbound,Closed Lost,0,1578000.0,2026-09-16,2026-10-12,2026-10-12,Price
+OPP-00827,Pinnacle Resorts - New Business,ACC-0174,REP-001,SMB,North,New Business,Partner,Closed Lost,0,276000.0,2026-04-22,2026-05-13,2026-05-13,Missing feature
+OPP-00828,Evergreen Academies - Renewal,ACC-0319,REP-002,SMB,South,Renewal,Partner,Closed Won,100,197000.0,2026-05-09,2026-05-22,2026-05-22,
+OPP-00829,Monsoon Hospitality - Upsell,ACC-0120,REP-020,Enterprise,West,Upsell,Inbound,Prospecting,10,2501000.0,2026-11-27,2026-11-22,,
+OPP-00830,Trident Stores West - Upsell,ACC-0332,REP-024,SMB,West,Upsell,Referral,Negotiation,80,200000.0,2026-10-24,2026-12-03,,
+OPP-00831,Cobalt Diagnostics - Renewal,ACC-0343,REP-003,SMB,East,Renewal,Outbound,Closed Won,100,206000.0,2026-06-14,2026-07-07,2026-07-07,
+OPP-00832,Summit Diagnostics - New Business,ACC-0084,REP-001,Partner Channel,North,New Business,Partner,Closed Lost,0,366000.0,2026-10-08,2026-11-18,2026-11-18,Price
+OPP-00833,Pinnacle Telecom - Renewal,ACC-0069,REP-006,Mid-Market,South,Renewal,Inbound,Closed Lost,0,747000.0,2026-09-07,2026-10-05,2026-10-05,Timing
+OPP-00834,Falcon Hotels East - New Business,ACC-0273,REP-019,SMB,East,New Business,Event,Closed Won,100,308000.0,2026-11-10,2026-11-26,2026-11-26,
+OPP-00835,Saffron Builders - Renewal,ACC-0201,REP-001,Enterprise,North,Renewal,Referral,Closed Lost,0,3428000.0,2026-08-23,2026-11-16,2026-11-16,Chose competitor
+OPP-00836,Nimbus Diagnostics - New Business,ACC-0338,REP-020,SMB,West,New Business,Outbound,Demo Scheduled,40,153000.0,2026-11-14,2026-12-13,,
+OPP-00837,Zenith Networks - Upsell,ACC-0092,REP-023,Mid-Market,East,Upsell,Outbound,Closed Lost,0,2728000.0,2026-03-06,2026-04-30,2026-04-30,Missing feature
+OPP-00838,Quantum Networks - Upsell,ACC-0323,REP-012,Enterprise,West,Upsell,Partner,Closed Lost,0,3121000.0,2026-05-19,2026-08-23,2026-08-23,Missing feature
+OPP-00839,Vertex Hotels - New Business,ACC-0308,REP-023,Mid-Market,East,New Business,Partner,Demo Scheduled,40,419000.0,2026-10-30,2027-01-01,,
+OPP-00840,Cobalt Engineering - New Business,ACC-0026,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,371000.0,2026-05-02,2026-06-30,2026-06-30,Timing
+OPP-00841,Trident Engineering - New Business,ACC-0065,REP-017,SMB,North,New Business,Event,Qualification,20,178000.0,2026-11-22,2026-12-28,,
+OPP-00842,Vertex Retail - New Business,ACC-0133,REP-011,Enterprise,East,New Business,Event,Closed Won,100,2674000.0,2026-05-21,2026-07-04,2026-07-04,
+OPP-00843,Silverline Property Care - Renewal,ACC-0116,REP-020,SMB,West,Renewal,Outbound,Closed Won,100,454000.0,2026-06-14,2026-06-23,2026-06-23,
+OPP-00844,Summit Engineering - New Business,ACC-0022,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,133000.0,2026-07-22,2026-08-26,2026-08-26,Missing feature
+OPP-00845,Redwood Networks - New Business,ACC-0008,REP-008,Mid-Market,West,New Business,Inbound,Closed Won,100,1210000.0,2026-03-12,2026-06-13,2026-06-13,
+OPP-00846,Bluepeak Fabricators North - Upsell,ACC-0296,REP-013,Partner Channel,North,Upsell,Outbound,Prospecting,10,393000.0,2026-11-24,2027-01-29,,
+OPP-00847,Bluepeak Fabricators North - Upsell,ACC-0296,REP-013,Partner Channel,North,Upsell,Inbound,Closed Lost,0,183000.0,2026-05-29,2026-06-25,2026-06-25,Timing
+OPP-00848,Granite Infra - Renewal,ACC-0350,REP-023,Mid-Market,East,Renewal,Inbound,Prospecting,10,180000.0,2026-12-01,2027-03-08,,
+OPP-00849,Indigo Logistics - Upsell,ACC-0295,REP-019,SMB,East,Upsell,Referral,Prospecting,10,113000.0,2026-11-29,2027-01-09,,
+OPP-00850,Redwood Diagnostics West - New Business,ACC-0380,REP-020,SMB,West,New Business,Referral,Closed Won,100,116000.0,2026-10-19,2026-11-22,2026-11-22,
+OPP-00851,Apex Care Services - Upsell,ACC-0322,REP-002,SMB,South,Upsell,Outbound,Closed Won,100,152000.0,2026-08-08,2026-08-30,2026-08-30,
+OPP-00852,Lotus Freight - Renewal,ACC-0095,REP-004,SMB,West,Renewal,Outbound,Closed Won,100,166000.0,2026-08-07,2026-09-08,2026-09-08,
+OPP-00853,Crescent Resorts - New Business,ACC-0176,REP-004,SMB,West,New Business,Outbound,Closed Won,100,79000.0,2026-09-30,2026-10-25,2026-10-25,
+OPP-00854,Saffron Academies - Upsell,ACC-0081,REP-008,Mid-Market,West,Upsell,Inbound,Closed Won,100,1135000.0,2026-10-17,2026-11-22,2026-11-22,
+OPP-00855,Summit Infra - Upsell,ACC-0101,REP-003,SMB,East,Upsell,Outbound,Closed Lost,0,261000.0,2026-10-01,2026-10-14,2026-10-14,Price
+OPP-00856,Redwood Care Services - Upsell,ACC-0335,REP-015,Partner Channel,East,Upsell,Outbound,Qualification,20,669000.0,2026-11-21,2026-11-25,,
+OPP-00857,Meridian Retail - New Business,ACC-0342,REP-006,Enterprise,South,New Business,Inbound,Closed Lost,0,2427000.0,2026-03-09,2026-07-23,2026-07-23,No decision
+OPP-00858,Meridian Constructions - New Business,ACC-0044,REP-001,SMB,North,New Business,Inbound,Closed Lost,0,102000.0,2026-08-29,2026-09-28,2026-09-28,Chose competitor
+OPP-00859,Zenith Estates - New Business,ACC-0023,REP-018,SMB,South,New Business,Outbound,Closed Lost,0,87000.0,2026-04-24,2026-05-20,2026-05-20,Chose competitor
+OPP-00860,Pinnacle Logistics - New Business,ACC-0129,REP-023,SMB,East,New Business,Outbound,Closed Lost,0,453000.0,2026-01-27,2026-02-11,2026-02-11,Missing feature
+OPP-00861,Sapphire Industries - New Business,ACC-0337,REP-022,Mid-Market,South,New Business,Referral,Closed Lost,0,439000.0,2026-04-05,2026-06-06,2026-06-06,No decision
+OPP-00862,Cobalt Industries - Renewal,ACC-0198,REP-016,Partner Channel,West,Renewal,Inbound,Qualification,20,558000.0,2026-11-14,2027-01-08,,
+OPP-00863,Cobalt Logistics - Upsell,ACC-0276,REP-002,SMB,South,Upsell,Inbound,Demo Scheduled,40,177000.0,2026-11-18,2026-12-10,,
+OPP-00864,Indigo Utilities - New Business,ACC-0248,REP-019,Mid-Market,East,New Business,Inbound,Closed Lost,0,530000.0,2026-06-30,2026-08-14,2026-08-14,Timing
+OPP-00865,Lotus MedEquip - New Business,ACC-0203,REP-006,Mid-Market,South,New Business,Inbound,Closed Lost,0,415000.0,2026-03-02,2026-04-09,2026-04-09,No decision
+OPP-00866,Nimbus Freight - New Business,ACC-0067,REP-013,Partner Channel,North,New Business,Outbound,Closed Lost,0,687000.0,2026-08-25,2026-09-29,2026-09-29,No decision
+OPP-00867,Vertex Industries - New Business,ACC-0052,REP-009,Enterprise,North,New Business,Partner,Closed Lost,0,1345000.0,2026-02-16,2026-03-29,2026-03-29,Chose competitor
+OPP-00868,Orion Industries - New Business,ACC-0002,REP-018,SMB,South,New Business,Partner,Closed Lost,0,126000.0,2026-05-07,2026-05-30,2026-05-30,Missing feature
+OPP-00869,Silverline Property Care South - New Business,ACC-0292,REP-010,Enterprise,South,New Business,Inbound,Closed Lost,0,1859000.0,2026-05-27,2026-08-30,2026-08-30,Price
+OPP-00870,Pinnacle Mart - New Business,ACC-0090,REP-007,Mid-Market,East,New Business,Outbound,Negotiation,80,539000.0,2026-08-11,2026-12-26,,
+OPP-00871,Trident Energy - Upsell,ACC-0016,REP-016,Partner Channel,West,Upsell,Outbound,Closed Lost,0,478000.0,2026-01-14,2026-02-13,2026-02-13,Timing
+OPP-00872,Evergreen Resorts East - New Business,ACC-0279,REP-019,Partner Channel,East,New Business,Partner,Prospecting,10,906000.0,2026-11-24,2027-01-24,,
+OPP-00873,Redwood MedEquip - New Business,ACC-0131,REP-012,Enterprise,West,New Business,Outbound,Closed Won,100,2113000.0,2026-03-27,2026-06-24,2026-06-24,
+OPP-00874,Silverline Utilities - Upsell,ACC-0055,REP-006,Mid-Market,South,Upsell,Event,Closed Lost,0,457000.0,2026-09-11,2026-10-23,2026-10-23,Timing
+OPP-00875,Monsoon Hotels - Upsell,ACC-0032,REP-002,SMB,South,Upsell,Inbound,Closed Lost,0,153000.0,2026-10-16,2026-11-14,2026-11-14,Price
+OPP-00876,Cobalt Builders - New Business,ACC-0320,REP-001,Mid-Market,North,New Business,Referral,Prospecting,10,223000.0,2026-11-27,2027-01-20,,
+OPP-00877,Lotus Freight - Renewal,ACC-0095,REP-004,SMB,West,Renewal,Partner,Closed Won,100,78000.0,2026-08-23,2026-09-09,2026-09-09,
+OPP-00878,Quantum Property Care - New Business,ACC-0223,REP-004,SMB,West,New Business,Outbound,Closed Won,100,95000.0,2026-08-06,2026-08-25,2026-08-25,
+OPP-00879,Sapphire MedEquip - New Business,ACC-0298,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,163000.0,2026-05-26,2026-06-30,2026-06-30,Chose competitor
+OPP-00880,Summit Diagnostics South - New Business,ACC-0364,REP-022,Mid-Market,South,New Business,Partner,Closed Lost,0,496000.0,2026-10-18,2026-11-11,2026-11-11,Missing feature
+OPP-00881,Summit Academies - Upsell,ACC-0086,REP-017,Mid-Market,North,Upsell,Partner,Closed Lost,0,558000.0,2026-04-15,2026-05-23,2026-05-23,Price
+OPP-00882,Bluepeak Stores - New Business,ACC-0289,REP-016,SMB,West,New Business,Outbound,Closed Lost,0,229000.0,2026-09-26,2026-10-13,2026-10-13,Price
+OPP-00883,Orion Telecom - New Business,ACC-0140,REP-007,Mid-Market,East,New Business,Inbound,Closed Won,100,1068000.0,2026-06-23,2026-07-25,2026-07-25,
+OPP-00884,Summit Logistics - New Business,ACC-0033,REP-023,Mid-Market,East,New Business,Partner,Closed Lost,0,974000.0,2026-09-06,2026-10-08,2026-10-08,Chose competitor
+OPP-00885,Lotus Academies - New Business,ACC-0157,REP-020,SMB,West,New Business,Partner,Closed Lost,0,117000.0,2026-08-14,2026-09-18,2026-09-18,Missing feature
+OPP-00886,Zenith Resorts - New Business,ACC-0102,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,322000.0,2026-07-31,2026-09-16,2026-09-16,Chose competitor
+OPP-00887,Saffron Constructions - Renewal,ACC-0037,REP-010,Enterprise,South,Renewal,Inbound,Closed Lost,0,3487000.0,2026-03-16,2026-06-28,2026-06-28,Chose competitor
+OPP-00888,Quantum Learning - Upsell,ACC-0010,REP-010,Enterprise,South,Upsell,Event,Prospecting,10,2614000.0,2026-11-17,2027-03-09,,
+OPP-00889,Cobalt Mart - Upsell,ACC-0048,REP-018,SMB,South,Upsell,Inbound,Closed Lost,0,71000.0,2026-06-22,2026-07-16,2026-07-16,Price
+OPP-00890,Summit Logistics - New Business,ACC-0033,REP-023,Mid-Market,East,New Business,Outbound,Closed Lost,0,292000.0,2026-09-10,2026-10-29,2026-10-29,Timing
+OPP-00891,Horizon Constructions - Renewal,ACC-0349,REP-019,SMB,East,Renewal,Inbound,Closed Lost,0,234000.0,2026-08-08,2026-08-30,2026-08-30,Price
+OPP-00892,Monsoon Hotels - Upsell,ACC-0032,REP-002,SMB,South,Upsell,Outbound,Closed Lost,0,151000.0,2026-08-07,2026-08-23,2026-08-23,Missing feature
+OPP-00893,Meridian Infra West - New Business,ACC-0389,REP-004,SMB,West,New Business,Referral,Closed Won,100,72000.0,2026-06-14,2026-07-06,2026-07-06,
+OPP-00894,Orion Fabricators - Renewal,ACC-0106,REP-017,SMB,North,Renewal,Outbound,Closed Lost,0,328000.0,2026-08-05,2026-08-26,2026-08-26,Missing feature
+OPP-00895,Cobalt Property Care - Renewal,ACC-0245,REP-009,Enterprise,North,Renewal,Inbound,Closed Won,100,3679000.0,2026-04-20,2026-08-21,2026-08-21,
+OPP-00896,Bluepeak Power - Upsell,ACC-0238,REP-012,Enterprise,West,Upsell,Partner,Closed Lost,0,2918000.0,2026-07-28,2026-11-27,2026-11-27,Missing feature
+OPP-00897,Summit Engineering - New Business,ACC-0022,REP-002,SMB,South,New Business,Outbound,Negotiation,80,190000.0,2026-10-31,2026-12-05,,
+OPP-00898,Falcon Energy - Upsell,ACC-0272,REP-008,Mid-Market,West,Upsell,Inbound,Closed Lost,0,590000.0,2026-07-08,2026-08-30,2026-08-30,No decision
+OPP-00899,Orion Energy South - New Business,ACC-0109,REP-010,Enterprise,South,New Business,Event,Closed Lost,0,2577000.0,2026-07-04,2026-09-06,2026-09-06,Timing
+OPP-00900,Lotus Movers - New Business,ACC-0191,REP-006,Mid-Market,South,New Business,Inbound,Closed Lost,0,1301000.0,2026-10-27,2026-11-29,2026-11-29,Missing feature
+OPP-00901,Bluepeak Stores - Upsell,ACC-0289,REP-020,SMB,West,Upsell,Outbound,Closed Lost,0,134000.0,2026-09-06,2026-10-19,2026-10-19,Timing
+OPP-00902,Indigo EduServices - New Business,ACC-0202,REP-008,SMB,West,New Business,Inbound,Closed Lost,0,145000.0,2026-04-02,2026-05-01,2026-05-01,Price
+OPP-00903,Quantum Telecom - Renewal,ACC-0172,REP-002,Enterprise,South,Renewal,Inbound,Negotiation,80,2063000.0,2026-10-26,2026-12-08,,
+OPP-00904,Redwood Care Services - New Business,ACC-0335,REP-015,Partner Channel,East,New Business,Referral,Closed Won,100,779000.0,2026-01-03,2026-03-18,2026-03-18,
+OPP-00905,Orion Stores North - Upsell,ACC-0277,REP-013,Partner Channel,North,Upsell,Referral,Prospecting,10,746000.0,2026-11-29,2027-01-02,,
+OPP-00906,Evergreen Energy - Renewal,ACC-0180,REP-024,Mid-Market,West,Renewal,Outbound,Closed Lost,0,1691000.0,2026-05-02,2026-06-06,2026-06-06,Chose competitor
+OPP-00907,Monsoon Energy South - New Business,ACC-0210,REP-010,Enterprise,South,New Business,Event,Qualification,20,1102000.0,2026-11-10,2027-01-23,,
+OPP-00908,Silverline MedEquip - New Business,ACC-0038,REP-009,Enterprise,North,New Business,Inbound,Closed Won,100,3673000.0,2026-06-09,2026-09-04,2026-09-04,
+OPP-00909,Bluepeak Estates - New Business,ACC-0356,REP-006,Mid-Market,South,New Business,Inbound,Closed Lost,0,318000.0,2026-07-31,2026-10-24,2026-10-24,No decision
+OPP-00910,Cobalt Connect South - Upsell,ACC-0397,REP-014,Partner Channel,South,Upsell,Partner,Closed Lost,0,292000.0,2026-04-28,2026-05-23,2026-05-23,No decision
+OPP-00911,Trident Retail - New Business,ACC-0255,REP-006,SMB,South,New Business,Partner,Closed Won,100,193000.0,2026-07-15,2026-09-01,2026-09-01,
+OPP-00912,Horizon Mart - New Business,ACC-0014,REP-001,SMB,North,New Business,Inbound,Closed Won,100,118000.0,2026-06-07,2026-07-19,2026-07-19,
+OPP-00913,Falcon Energy - Upsell,ACC-0272,REP-008,Mid-Market,West,Upsell,Inbound,Closed Lost,0,1294000.0,2026-07-07,2026-08-20,2026-08-20,Timing
+OPP-00914,Evergreen Resorts West - New Business,ACC-0318,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,561000.0,2026-04-06,2026-06-02,2026-06-02,No decision
+OPP-00915,Nimbus Retail - New Business,ACC-0011,REP-023,Mid-Market,East,New Business,Outbound,Negotiation,80,343000.0,2026-10-27,2026-12-09,,
+OPP-00916,Silverline Utilities North - New Business,ACC-0211,REP-005,Mid-Market,North,New Business,Outbound,Demo Scheduled,40,437000.0,2026-10-11,2027-01-18,,
+OPP-00917,Pinnacle Freight - New Business,ACC-0230,REP-021,Mid-Market,North,New Business,Event,Closed Lost,0,1226000.0,2026-06-01,2026-08-07,2026-08-07,Timing
+OPP-00918,Bluepeak Fabricators North - New Business,ACC-0296,REP-013,Partner Channel,North,New Business,Referral,Closed Lost,0,444000.0,2026-07-20,2026-10-11,2026-10-11,No decision
+OPP-00919,Redwood Energy - Renewal,ACC-0241,REP-013,SMB,North,Renewal,Inbound,Closed Lost,0,199000.0,2026-10-13,2026-10-28,2026-10-28,Chose competitor
+OPP-00920,Silverline Energy - New Business,ACC-0113,REP-005,Mid-Market,North,New Business,Inbound,Closed Lost,0,841000.0,2026-05-25,2026-07-22,2026-07-22,Price
+OPP-00921,Lotus Fabricators - Renewal,ACC-0199,REP-003,SMB,East,Renewal,Inbound,Closed Lost,0,103000.0,2026-10-08,2026-11-01,2026-11-01,No decision
+OPP-00922,Summit Mart - New Business,ACC-0020,REP-020,SMB,West,New Business,Outbound,Closed Lost,0,315000.0,2026-06-03,2026-06-16,2026-06-16,Timing
+OPP-00923,Quantum Utilities - New Business,ACC-0209,REP-018,Partner Channel,South,New Business,Outbound,Demo Scheduled,40,117000.0,2026-10-23,2027-01-18,,
+OPP-00924,Summit Resorts - Upsell,ACC-0189,REP-004,Partner Channel,West,Upsell,Inbound,Closed Won,100,529000.0,2026-09-17,2026-11-14,2026-11-14,
+OPP-00925,Falcon Energy - New Business,ACC-0272,REP-008,Mid-Market,West,New Business,Event,Closed Lost,0,535000.0,2026-08-16,2026-09-10,2026-09-10,Price
+OPP-00926,Indigo Care Services - New Business,ACC-0196,REP-003,SMB,East,New Business,Outbound,Prospecting,10,183000.0,2026-11-28,2026-12-22,,
+OPP-00927,Zenith Networks - Upsell,ACC-0092,REP-019,Mid-Market,East,Upsell,Outbound,Prospecting,10,620000.0,2026-11-23,2027-02-25,,
+OPP-00928,Vertex Logistics - New Business,ACC-0376,REP-014,Partner Channel,South,New Business,Inbound,Closed Lost,0,489000.0,2026-09-05,2026-10-18,2026-10-18,No decision
+OPP-00929,Redwood Networks East - Upsell,ACC-0188,REP-003,Mid-Market,East,Upsell,Referral,Closed Lost,0,469000.0,2026-09-07,2026-09-20,2026-09-20,Chose competitor
+OPP-00930,Cobalt Networks - New Business,ACC-0099,REP-014,Partner Channel,South,New Business,Inbound,Prospecting,10,423000.0,2026-11-25,2027-01-05,,
+OPP-00931,Monsoon Diagnostics South - New Business,ACC-0358,REP-022,Mid-Market,South,New Business,Outbound,Closed Lost,0,149000.0,2026-09-17,2026-10-20,2026-10-20,Chose competitor
+OPP-00932,Summit Mart - Upsell,ACC-0020,REP-020,SMB,West,Upsell,Outbound,Prospecting,10,106000.0,2026-11-27,2026-12-25,,
+OPP-00933,Monsoon Hotels South - Renewal,ACC-0307,REP-006,Mid-Market,South,Renewal,Inbound,Closed Lost,0,801000.0,2026-07-07,2026-08-03,2026-08-03,Price
+OPP-00934,Saffron Infra - New Business,ACC-0225,REP-019,SMB,East,New Business,Referral,Closed Lost,0,287000.0,2026-07-23,2026-09-14,2026-09-14,Price
+OPP-00935,Zenith Networks - New Business,ACC-0092,REP-023,Mid-Market,East,New Business,Outbound,Closed Lost,0,1182000.0,2026-07-20,2026-09-15,2026-09-15,Chose competitor
+OPP-00936,Orion Energy South - Renewal,ACC-0109,REP-010,Enterprise,South,Renewal,Inbound,Proposal,60,1669000.0,2026-09-19,2026-12-24,,
+OPP-00937,Lotus Academies - New Business,ACC-0157,REP-020,SMB,West,New Business,Partner,Closed Lost,0,447000.0,2026-09-08,2026-09-30,2026-09-30,Price
+OPP-00938,Cobalt Infra - New Business,ACC-0249,REP-003,SMB,East,New Business,Event,Closed Lost,0,104000.0,2026-04-21,2026-06-04,2026-06-04,Chose competitor
+OPP-00939,Cobalt Connect South - Renewal,ACC-0397,REP-014,Partner Channel,South,Renewal,Outbound,Closed Lost,0,524000.0,2026-08-10,2026-08-22,2026-08-22,Price
+OPP-00940,Monsoon Hotels - New Business,ACC-0032,REP-002,SMB,South,New Business,Outbound,Closed Won,100,100000.0,2026-11-04,2026-11-24,2026-11-24,
+OPP-00941,Silverline Property Care South - New Business,ACC-0292,REP-010,Enterprise,South,New Business,Outbound,Closed Won,100,979000.0,2026-06-30,2026-08-30,2026-08-30,
+OPP-00942,Quantum Logistics - Upsell,ACC-0374,REP-012,Enterprise,West,Upsell,Inbound,Closed Lost,0,1179000.0,2026-09-01,2026-11-02,2026-11-02,Price
+OPP-00943,Zenith Resorts - New Business,ACC-0102,REP-008,Mid-Market,West,New Business,Partner,Closed Won,100,655000.0,2026-03-04,2026-04-04,2026-04-04,
+OPP-00944,Indigo Stores - New Business,ACC-0051,REP-004,SMB,West,New Business,Outbound,Closed Won,100,237000.0,2026-05-17,2026-06-21,2026-06-21,
+OPP-00945,Bluepeak Networks - Upsell,ACC-0297,REP-003,SMB,East,Upsell,Referral,Closed Lost,0,144000.0,2026-10-20,2026-10-27,2026-10-27,No decision
+OPP-00946,Monsoon Estates South - New Business,ACC-0169,REP-018,SMB,South,New Business,Partner,Closed Won,100,110000.0,2026-10-18,2026-11-20,2026-11-20,
+OPP-00947,Cobalt Hotels - New Business,ACC-0286,REP-023,Mid-Market,East,New Business,Partner,Closed Lost,0,342000.0,2026-08-19,2026-10-17,2026-10-17,Timing
+OPP-00948,Orion Stores North - Upsell,ACC-0277,REP-013,Partner Channel,North,Upsell,Referral,Closed Won,100,149000.0,2026-08-26,2026-10-26,2026-10-26,
+OPP-00949,Horizon Builders - Upsell,ACC-0139,REP-018,SMB,South,Upsell,Inbound,Closed Lost,0,172000.0,2026-09-29,2026-10-28,2026-10-28,No decision
+OPP-00950,Northstar Constructions - Upsell,ACC-0327,REP-020,SMB,West,Upsell,Event,Closed Lost,0,378000.0,2026-09-06,2026-10-05,2026-10-05,Missing feature
+OPP-00951,Summit Industries - New Business,ACC-0087,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,93000.0,2026-07-14,2026-08-17,2026-08-17,Price
+OPP-00952,Pinnacle Energy - New Business,ACC-0015,REP-003,SMB,East,New Business,Referral,Closed Lost,0,549000.0,2026-11-02,2026-11-24,2026-11-24,No decision
+OPP-00953,Summit Infra - Renewal,ACC-0101,REP-003,SMB,East,Renewal,Partner,Closed Lost,0,267000.0,2026-11-03,2026-11-25,2026-11-25,No decision
+OPP-00954,Apex Infra - Upsell,ACC-0075,REP-015,Partner Channel,East,Upsell,Outbound,Closed Won,100,297000.0,2026-07-07,2026-09-04,2026-09-04,
+OPP-00955,Vertex Networks - New Business,ACC-0266,REP-006,Mid-Market,South,New Business,Event,Closed Lost,0,1479000.0,2026-09-23,2026-10-17,2026-10-17,Timing
+OPP-00956,Saffron Infra - New Business,ACC-0225,REP-019,SMB,East,New Business,Inbound,Closed Lost,0,404000.0,2026-09-25,2026-10-19,2026-10-19,No decision
+OPP-00957,Meridian EduServices - Upsell,ACC-0082,REP-001,SMB,North,Upsell,Partner,Prospecting,10,104000.0,2026-11-28,2026-12-25,,
+OPP-00958,Cobalt Hotels - New Business,ACC-0286,REP-023,Mid-Market,East,New Business,Partner,Closed Lost,0,455000.0,2026-05-27,2026-07-14,2026-07-14,Chose competitor
+OPP-00959,Evergreen Movers - Upsell,ACC-0222,REP-014,Partner Channel,South,Upsell,Inbound,Negotiation,80,255000.0,2026-11-12,2026-12-05,,
+OPP-00960,Monsoon Academies West - New Business,ACC-0072,REP-024,Mid-Market,West,New Business,Partner,Closed Lost,0,777000.0,2026-07-27,2026-08-12,2026-08-12,Price
+OPP-00961,Indigo Industries - Renewal,ACC-0214,REP-005,Mid-Market,North,Renewal,Partner,Closed Won,100,213000.0,2026-09-08,2026-11-06,2026-11-06,
+OPP-00962,Redwood Power - Upsell,ACC-0045,REP-004,SMB,West,Upsell,Outbound,Prospecting,10,293000.0,2026-11-23,2027-03-22,,
+OPP-00963,Redwood Telecom - New Business,ACC-0110,REP-002,SMB,South,New Business,Event,Closed Lost,0,234000.0,2026-04-27,2026-05-24,2026-05-24,Missing feature
+OPP-00964,Northstar Diagnostics - Renewal,ACC-0302,REP-021,Mid-Market,North,Renewal,Referral,Negotiation,80,258000.0,2026-08-12,2026-12-19,,
+OPP-00965,Cobalt Industries East - New Business,ACC-0391,REP-011,Enterprise,East,New Business,Event,Negotiation,80,3172000.0,2026-10-14,2026-12-07,,
+OPP-00966,Summit Infra - New Business,ACC-0101,REP-003,SMB,East,New Business,Event,Closed Won,100,75000.0,2026-08-03,2026-08-28,2026-08-28,
+OPP-00967,Lotus Utilities - Upsell,ACC-0178,REP-014,Partner Channel,South,Upsell,Outbound,Proposal,60,609000.0,2026-11-16,2026-12-11,,
+OPP-00968,Orion Stores North - New Business,ACC-0277,REP-013,Partner Channel,North,New Business,Partner,Closed Won,100,485000.0,2026-04-16,2026-05-10,2026-05-10,
+OPP-00969,Silverline Utilities North - Renewal,ACC-0211,REP-021,Mid-Market,North,Renewal,Referral,Negotiation,80,579000.0,2026-10-19,2026-11-07,,
+OPP-00970,Summit Freight - Upsell,ACC-0205,REP-008,Mid-Market,West,Upsell,Inbound,Closed Lost,0,386000.0,2026-09-17,2026-11-02,2026-11-02,Price
+OPP-00971,Silverline Retail - New Business,ACC-0256,REP-008,Enterprise,West,New Business,Referral,Qualification,20,3876000.0,2026-11-23,2026-11-16,,
+OPP-00972,Nimbus Freight - New Business,ACC-0067,REP-021,Partner Channel,North,New Business,Referral,Closed Lost,0,144000.0,2026-09-06,2026-10-22,2026-10-22,No decision
+OPP-00973,Silverline Utilities North - New Business,ACC-0211,REP-005,Mid-Market,North,New Business,Inbound,Closed Won,100,625000.0,2026-11-05,2026-11-23,2026-11-23,
+OPP-00974,Monsoon Industries - New Business,ACC-0283,REP-003,SMB,East,New Business,Inbound,Closed Lost,0,116000.0,2026-08-30,2026-09-19,2026-09-19,Chose competitor
+OPP-00975,Northstar Fabricators - Upsell,ACC-0329,REP-018,SMB,South,Upsell,Inbound,Closed Lost,0,122000.0,2026-04-07,2026-05-10,2026-05-10,Timing
+OPP-00976,Northstar Stores - Upsell,ACC-0160,REP-011,Enterprise,East,Upsell,Inbound,Closed Won,100,2056000.0,2026-01-15,2026-03-19,2026-03-19,
+OPP-00977,Trident Diagnostics - Upsell,ACC-0168,REP-013,Partner Channel,North,Upsell,Partner,Closed Lost,0,834000.0,2026-04-09,2026-06-04,2026-06-04,Price
+OPP-00978,Sapphire Networks - Renewal,ACC-0212,REP-009,Enterprise,North,Renewal,Referral,Closed Lost,0,3111000.0,2026-05-05,2026-08-31,2026-08-31,Chose competitor
+OPP-00979,Zenith Constructions - New Business,ACC-0194,REP-024,Mid-Market,West,New Business,Inbound,Closed Lost,0,697000.0,2026-03-30,2026-05-26,2026-05-26,Missing feature
+OPP-00980,Lotus Academies - Renewal,ACC-0157,REP-020,SMB,West,Renewal,Outbound,Demo Scheduled,40,127000.0,2026-11-19,2026-12-16,,
+OPP-00981,Redwood Stores - New Business,ACC-0096,REP-014,Partner Channel,South,New Business,Inbound,Closed Lost,0,269000.0,2026-07-26,2026-08-20,2026-08-20,Timing
+OPP-00982,Pinnacle Fabricators - Upsell,ACC-0369,REP-021,Mid-Market,North,Upsell,Referral,Closed Won,100,222000.0,2026-08-28,2026-09-21,2026-09-21,
+OPP-00983,Meridian Infra - Renewal,ACC-0290,REP-021,Mid-Market,North,Renewal,Inbound,Qualification,20,435000.0,2026-11-15,2027-01-08,,
+OPP-00984,Vertex Retail - New Business,ACC-0133,REP-011,Enterprise,East,New Business,Referral,Demo Scheduled,40,3695000.0,2026-09-20,2027-01-26,,
+OPP-00985,Evergreen Power - New Business,ACC-0258,REP-022,Mid-Market,South,New Business,Inbound,Negotiation,80,395000.0,2026-08-16,2026-12-05,,
+OPP-00986,Redwood Property Care - New Business,ACC-0041,REP-010,Enterprise,South,New Business,Inbound,Prospecting,10,1459000.0,2026-11-30,2027-02-04,,
+OPP-00987,Northstar Logistics East - New Business,ACC-0217,REP-011,Enterprise,East,New Business,Referral,Prospecting,10,1137000.0,2026-11-20,2027-02-04,,
+OPP-00988,Indigo Diagnostics West - Renewal,ACC-0159,REP-012,Partner Channel,West,Renewal,Outbound,Negotiation,80,254000.0,2026-11-05,2026-12-06,,
+OPP-00989,Monsoon Stores - New Business,ACC-0370,REP-021,Mid-Market,North,New Business,Outbound,Closed Won,100,868000.0,2026-08-23,2026-11-12,2026-11-12,
+OPP-00990,Quantum Logistics - Renewal,ACC-0374,REP-012,Enterprise,West,Renewal,Inbound,Closed Won,100,6511000.0,2026-03-19,2026-06-11,2026-06-11,
+OPP-00991,Crescent MedEquip West - New Business,ACC-0384,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,215000.0,2026-09-09,2026-09-22,2026-09-22,Chose competitor
+OPP-00992,Lotus Freight South - Renewal,ACC-0170,REP-014,Partner Channel,South,Renewal,Inbound,Closed Lost,0,1648000.0,2026-09-27,2026-10-30,2026-10-30,Chose competitor
+OPP-00993,Indigo Stores - Upsell,ACC-0051,REP-004,SMB,West,Upsell,Outbound,Closed Lost,0,89000.0,2026-10-12,2026-11-16,2026-11-16,No decision
+OPP-00994,Cobalt Builders - Upsell,ACC-0320,REP-021,Mid-Market,North,Upsell,Inbound,Closed Lost,0,237000.0,2026-10-10,2026-11-26,2026-11-26,Missing feature
+OPP-00995,Bluepeak Builders - New Business,ACC-0396,REP-013,Partner Channel,North,New Business,Inbound,Closed Lost,0,204000.0,2026-06-22,2026-07-20,2026-07-20,Timing
+OPP-00996,Vertex Logistics - New Business,ACC-0376,REP-014,Partner Channel,South,New Business,Outbound,Closed Won,100,475000.0,2026-09-22,2026-11-26,2026-11-26,
+OPP-00997,Monsoon Hotels East - New Business,ACC-0175,REP-023,Mid-Market,East,New Business,Referral,Closed Lost,0,634000.0,2026-06-30,2026-08-16,2026-08-16,Price
+OPP-00998,Trident Energy - Renewal,ACC-0016,REP-016,Partner Channel,West,Renewal,Partner,Proposal,60,383000.0,2026-10-14,2026-12-14,,
+OPP-00999,Evergreen Resorts West - New Business,ACC-0318,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,198000.0,2026-07-29,2026-08-26,2026-08-26,No decision
+OPP-01000,Trident Energy - New Business,ACC-0016,REP-016,Partner Channel,West,New Business,Referral,Closed Lost,0,283000.0,2026-09-10,2026-10-08,2026-10-08,No decision
+OPP-01001,Monsoon Energy - Upsell,ACC-0035,REP-024,Mid-Market,West,Upsell,Inbound,Closed Won,100,465000.0,2026-10-03,2026-11-03,2026-11-03,
+OPP-01002,Granite Learning - Upsell,ACC-0098,REP-019,SMB,East,Upsell,Inbound,Closed Lost,0,139000.0,2026-05-21,2026-06-10,2026-06-10,Timing
+OPP-01003,Zenith Logistics - New Business,ACC-0021,REP-001,SMB,North,New Business,Inbound,Closed Won,100,130000.0,2026-04-11,2026-04-26,2026-04-26,
+OPP-01004,Silverline Retail - New Business,ACC-0256,REP-012,Enterprise,West,New Business,Inbound,Closed Lost,0,2188000.0,2026-03-27,2026-04-29,2026-04-29,Chose competitor
+OPP-01005,Summit Mart - Renewal,ACC-0020,REP-020,SMB,West,Renewal,Referral,Qualification,20,84000.0,2026-11-18,2026-11-29,,
+OPP-01006,Falcon Constructions - New Business,ACC-0177,REP-007,Mid-Market,East,New Business,Event,Closed Won,100,619000.0,2026-09-28,2026-11-10,2026-11-10,
+OPP-01007,Redwood Logistics - Renewal,ACC-0080,REP-005,Mid-Market,North,Renewal,Outbound,Closed Lost,0,1442000.0,2026-06-28,2026-08-10,2026-08-10,Price
+OPP-01008,Evergreen Hotels - New Business,ACC-0073,REP-009,Enterprise,North,New Business,Referral,Qualification,20,4229000.0,2026-11-06,2027-01-28,,
+OPP-01009,Trident Power - Renewal,ACC-0155,REP-013,Partner Channel,North,Renewal,Event,Closed Lost,0,576000.0,2026-02-04,2026-02-26,2026-02-26,Missing feature
+OPP-01010,Saffron Facility Services - Upsell,ACC-0085,REP-016,Partner Channel,West,Upsell,Outbound,Closed Lost,0,474000.0,2026-06-19,2026-07-10,2026-07-10,Price
+OPP-01011,Pinnacle Energy - New Business,ACC-0015,REP-003,SMB,East,New Business,Inbound,Closed Lost,0,167000.0,2026-10-15,2026-10-23,2026-10-23,Chose competitor
+OPP-01012,Orion Property Care - New Business,ACC-0246,REP-003,SMB,East,New Business,Event,Closed Won,100,150000.0,2026-10-20,2026-11-24,2026-11-24,
+OPP-01013,Vertex Logistics - Upsell,ACC-0376,REP-014,Partner Channel,South,Upsell,Inbound,Closed Won,100,528000.0,2026-10-02,2026-11-01,2026-11-01,
+OPP-01014,Lotus Freight South - New Business,ACC-0170,REP-014,Partner Channel,South,New Business,Inbound,Proposal,60,541000.0,2026-11-18,2026-12-09,,
+OPP-01015,Horizon Movers - Upsell,ACC-0383,REP-002,SMB,South,Upsell,Inbound,Closed Lost,0,42000.0,2026-05-26,2026-08-11,2026-08-11,Timing
+OPP-01016,Falcon Hotels - Upsell,ACC-0063,REP-019,SMB,East,Upsell,Referral,Closed Lost,0,113000.0,2026-02-01,2026-02-25,2026-02-25,No decision
+OPP-01017,Monsoon Resorts - New Business,ACC-0167,REP-019,Mid-Market,East,New Business,Outbound,Closed Lost,0,236000.0,2026-07-12,2026-08-08,2026-08-08,Price
+OPP-01018,Evergreen Resorts - Upsell,ACC-0219,REP-010,Enterprise,South,Upsell,Partner,Closed Lost,0,5310000.0,2026-06-28,2026-08-10,2026-08-10,Missing feature
+OPP-01019,Redwood MedEquip - Renewal,ACC-0131,REP-012,Enterprise,West,Renewal,Inbound,Prospecting,10,812000.0,2026-11-29,2027-03-01,,
+OPP-01020,Crescent Connect - New Business,ACC-0221,REP-007,Mid-Market,East,New Business,Partner,Closed Lost,0,747000.0,2026-06-27,2026-07-31,2026-07-31,No decision
+OPP-01021,Falcon Care Services - New Business,ACC-0301,REP-018,SMB,South,New Business,Inbound,Closed Won,100,147000.0,2026-10-23,2026-11-28,2026-11-28,
+OPP-01022,Bluepeak Freight - Upsell,ACC-0031,REP-016,Partner Channel,West,Upsell,Outbound,Closed Lost,0,158000.0,2026-07-25,2026-08-28,2026-08-28,Price
+OPP-01023,Pinnacle Energy - New Business,ACC-0015,REP-003,SMB,East,New Business,Event,Closed Lost,0,193000.0,2026-07-04,2026-07-30,2026-07-30,Missing feature
+OPP-01024,Quantum Stores - New Business,ACC-0195,REP-006,Mid-Market,South,New Business,Outbound,Closed Lost,0,550000.0,2026-09-25,2026-10-15,2026-10-15,Timing
+OPP-01025,Lotus Connect - New Business,ACC-0181,REP-013,Partner Channel,North,New Business,Referral,Demo Scheduled,40,372000.0,2026-11-14,2026-12-24,,
+OPP-01026,Crescent Utilities - Upsell,ACC-0077,REP-002,SMB,South,Upsell,Inbound,Closed Lost,0,77000.0,2026-05-16,2026-07-01,2026-07-01,No decision
+OPP-01027,Orion Telecom - Renewal,ACC-0140,REP-007,Mid-Market,East,Renewal,Outbound,Closed Lost,0,520000.0,2026-06-08,2026-08-01,2026-08-01,Missing feature
+OPP-01028,Northstar Diagnostics - New Business,ACC-0302,REP-021,Mid-Market,North,New Business,Outbound,Qualification,20,1825000.0,2026-11-07,2027-02-13,,
+OPP-01029,Crescent MedEquip West - New Business,ACC-0384,REP-004,SMB,West,New Business,Outbound,Closed Lost,0,77000.0,2026-08-19,2026-09-30,2026-09-30,Price
+OPP-01030,Bluepeak Stores - New Business,ACC-0289,REP-020,SMB,West,New Business,Outbound,Closed Lost,0,200000.0,2026-05-31,2026-06-22,2026-06-22,Chose competitor
+OPP-01031,Evergreen Hotels - New Business,ACC-0073,REP-009,Enterprise,North,New Business,Event,Qualification,20,2226000.0,2026-11-05,2026-11-02,,
+OPP-01032,Trident Retail - New Business,ACC-0255,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,206000.0,2026-06-17,2026-07-30,2026-07-30,No decision
+OPP-01033,Summit Academies - Upsell,ACC-0086,REP-005,Mid-Market,North,Upsell,Outbound,Negotiation,80,607000.0,2026-10-08,2026-12-05,,
+OPP-01034,Nimbus EduServices West - New Business,ACC-0353,REP-004,SMB,West,New Business,Inbound,Demo Scheduled,40,121000.0,2026-11-23,2026-12-07,,
+OPP-01035,Horizon Mart West - Upsell,ACC-0291,REP-012,Enterprise,West,Upsell,Outbound,Prospecting,10,984000.0,2026-11-29,2027-01-08,,
+OPP-01036,Pinnacle Energy - Upsell,ACC-0015,REP-003,SMB,East,Upsell,Inbound,Closed Won,100,118000.0,2026-03-08,2026-03-25,2026-03-25,
+OPP-01037,Monsoon Industries - New Business,ACC-0283,REP-003,SMB,East,New Business,Partner,Closed Won,100,140000.0,2026-09-19,2026-10-04,2026-10-04,
+OPP-01038,Silverline Energy - New Business,ACC-0113,REP-013,Mid-Market,North,New Business,Outbound,Closed Lost,0,278000.0,2026-06-10,2026-07-17,2026-07-17,No decision
+OPP-01039,Indigo Estates - New Business,ACC-0125,REP-024,Mid-Market,West,New Business,Referral,Closed Lost,0,807000.0,2026-08-16,2026-09-05,2026-09-05,Chose competitor
+OPP-01040,Pinnacle Engineering East - Upsell,ACC-0207,REP-003,SMB,East,Upsell,Referral,Closed Lost,0,126000.0,2026-07-25,2026-08-26,2026-08-26,Timing
+OPP-01041,Trident Engineering - Upsell,ACC-0065,REP-017,SMB,North,Upsell,Partner,Closed Lost,0,169000.0,2026-05-24,2026-06-12,2026-06-12,Timing
+OPP-01042,Pinnacle Energy - Renewal,ACC-0015,REP-023,SMB,East,Renewal,Partner,Closed Lost,0,188000.0,2026-08-13,2026-10-01,2026-10-01,Price
+OPP-01043,Silverline Connect - New Business,ACC-0039,REP-008,Mid-Market,West,New Business,Inbound,Closed Lost,0,338000.0,2026-06-26,2026-07-16,2026-07-16,Chose competitor
+OPP-01044,Falcon Constructions - New Business,ACC-0177,REP-007,Mid-Market,East,New Business,Outbound,Closed Won,100,778000.0,2026-08-15,2026-09-24,2026-09-24,
+OPP-01045,Sapphire MedEquip North - New Business,ACC-0345,REP-005,Mid-Market,North,New Business,Inbound,Closed Lost,0,701000.0,2026-03-13,2026-04-27,2026-04-27,Timing
+OPP-01046,Trident Academies - Upsell,ACC-0050,REP-014,Partner Channel,South,Upsell,Outbound,Proposal,60,296000.0,2026-10-09,2026-12-27,,
+OPP-01047,Summit Builders - Upsell,ACC-0126,REP-010,Enterprise,South,Upsell,Outbound,Closed Won,100,2421000.0,2026-09-01,2026-10-12,2026-10-12,
+OPP-01048,Indigo Logistics - New Business,ACC-0295,REP-019,SMB,East,New Business,Referral,Closed Lost,0,191000.0,2026-09-03,2026-10-04,2026-10-04,Timing
+OPP-01049,Falcon Hotels South - New Business,ACC-0360,REP-018,SMB,South,New Business,Partner,Closed Won,100,448000.0,2026-07-16,2026-09-19,2026-09-19,
+OPP-01050,Northstar Care Services - New Business,ACC-0363,REP-013,Partner Channel,North,New Business,Event,Proposal,60,429000.0,2026-11-07,2026-12-17,,
+OPP-01051,Sapphire MedEquip - New Business,ACC-0298,REP-002,SMB,South,New Business,Partner,Qualification,20,146000.0,2026-11-21,2026-12-21,,
+OPP-01052,Silverline Hospitality - Upsell,ACC-0097,REP-007,Mid-Market,East,Upsell,Partner,Closed Lost,0,701000.0,2026-07-18,2026-08-15,2026-08-15,Chose competitor
+OPP-01053,Cobalt Diagnostics - New Business,ACC-0343,REP-003,SMB,East,New Business,Inbound,Closed Won,100,232000.0,2026-05-04,2026-06-17,2026-06-17,
+OPP-01054,Summit Academies - Renewal,ACC-0086,REP-017,Mid-Market,North,Renewal,Inbound,Closed Lost,0,602000.0,2026-06-03,2026-06-23,2026-06-23,Price
+OPP-01055,Evergreen Connect - New Business,ACC-0399,REP-016,Partner Channel,West,New Business,Referral,Closed Lost,0,332000.0,2026-07-01,2026-08-05,2026-08-05,Timing
+OPP-01056,Trident Energy - New Business,ACC-0016,REP-016,Partner Channel,West,New Business,Inbound,Closed Lost,0,372000.0,2026-05-29,2026-06-26,2026-06-26,No decision
+OPP-01057,Monsoon Academies West - Upsell,ACC-0072,REP-024,Mid-Market,West,Upsell,Partner,Prospecting,10,1014000.0,2026-11-26,2027-01-10,,
+OPP-01058,Evergreen Hotels East - Upsell,ACC-0282,REP-011,Enterprise,East,Upsell,Inbound,Closed Won,100,910000.0,2026-06-29,2026-10-03,2026-10-03,
+OPP-01059,Evergreen Fabricators - Upsell,ACC-0042,REP-003,SMB,East,Upsell,Inbound,Closed Lost,0,136000.0,2026-09-01,2026-10-17,2026-10-17,Chose competitor
+OPP-01060,Lotus Logistics - New Business,ACC-0029,REP-012,Enterprise,West,New Business,Outbound,Closed Lost,0,2592000.0,2026-06-16,2026-10-10,2026-10-10,Price
+OPP-01061,Quantum Resorts West - Upsell,ACC-0226,REP-012,Enterprise,West,Upsell,Event,Proposal,60,3767000.0,2026-09-19,2026-12-23,,
+OPP-01062,Orion Facility Services - New Business,ACC-0315,REP-009,Enterprise,North,New Business,Outbound,Qualification,20,2186000.0,2026-11-02,2027-01-14,,
+OPP-01063,Pinnacle Freight - New Business,ACC-0230,REP-021,Mid-Market,North,New Business,Outbound,Closed Lost,0,405000.0,2026-04-26,2026-05-17,2026-05-17,No decision
+OPP-01064,Evergreen Retail - New Business,ACC-0317,REP-005,Mid-Market,North,New Business,Inbound,Closed Won,100,337000.0,2026-10-27,2026-11-17,2026-11-17,
+OPP-01065,Sapphire Mart - Upsell,ACC-0062,REP-017,SMB,North,Upsell,Outbound,Closed Lost,0,123000.0,2026-03-04,2026-05-16,2026-05-16,Timing
+OPP-01066,Northstar Hospitality - New Business,ACC-0242,REP-011,Enterprise,East,New Business,Outbound,Proposal,60,1306000.0,2026-10-07,2026-12-19,,
+OPP-01067,Redwood Logistics - Upsell,ACC-0080,REP-005,Mid-Market,North,Upsell,Outbound,Closed Lost,0,745000.0,2026-09-09,2026-10-10,2026-10-10,Missing feature
+OPP-01068,Cobalt Constructions - Renewal,ACC-0395,REP-016,Partner Channel,West,Renewal,Referral,Closed Lost,0,584000.0,2026-10-22,2026-11-17,2026-11-17,No decision
+OPP-01069,Trident Academies - New Business,ACC-0050,REP-014,Partner Channel,South,New Business,Event,Closed Lost,0,153000.0,2026-05-06,2026-06-22,2026-06-22,Price
+OPP-01070,Quantum Connect - Upsell,ACC-0340,REP-010,Enterprise,South,Upsell,Outbound,Closed Lost,0,2216000.0,2026-05-31,2026-07-09,2026-07-09,Missing feature
+OPP-01071,Zenith Logistics East - New Business,ACC-0233,REP-019,SMB,East,New Business,Partner,Closed Lost,0,90000.0,2025-12-27,2026-01-08,2026-01-08,Price
+OPP-01072,Sapphire Facility Services - Upsell,ACC-0339,REP-004,SMB,West,Upsell,Event,Closed Won,100,123000.0,2026-01-22,2026-03-08,2026-03-08,
+OPP-01073,Vertex Property Care - New Business,ACC-0108,REP-015,Partner Channel,East,New Business,Partner,Qualification,20,140000.0,2026-11-17,2027-01-01,,
+OPP-01074,Meridian Logistics - New Business,ACC-0287,REP-009,Enterprise,North,New Business,Outbound,Closed Lost,0,2302000.0,2026-10-11,2026-11-29,2026-11-29,Chose competitor
+OPP-01075,Summit Resorts - Upsell,ACC-0189,REP-016,Partner Channel,West,Upsell,Partner,Closed Lost,0,230000.0,2026-09-24,2026-11-11,2026-11-11,Missing feature
+OPP-01076,Quantum Resorts - New Business,ACC-0078,REP-011,Enterprise,East,New Business,Outbound,Closed Lost,0,1806000.0,2026-03-19,2026-05-01,2026-05-01,Timing
+OPP-01077,Lotus Freight - Upsell,ACC-0095,REP-004,SMB,West,Upsell,Outbound,Closed Won,100,54000.0,2026-01-30,2026-02-15,2026-02-15,
+OPP-01078,Nimbus Learning - Upsell,ACC-0379,REP-002,SMB,South,Upsell,Partner,Closed Won,100,167000.0,2026-09-08,2026-10-18,2026-10-18,
+OPP-01079,Quantum Utilities - Upsell,ACC-0209,REP-014,Partner Channel,South,Upsell,Event,Closed Lost,0,512000.0,2026-10-11,2026-11-23,2026-11-23,No decision
+OPP-01080,Sapphire Fabricators - Renewal,ACC-0228,REP-017,SMB,North,Renewal,Partner,Closed Lost,0,175000.0,2026-09-13,2026-11-01,2026-11-01,Missing feature
+OPP-01081,Sapphire Mart - Upsell,ACC-0062,REP-017,SMB,North,Upsell,Inbound,Closed Lost,0,88000.0,2026-08-03,2026-09-12,2026-09-12,Timing
+OPP-01082,Quantum Learning - New Business,ACC-0010,REP-010,Enterprise,South,New Business,Inbound,Negotiation,80,1634000.0,2026-10-01,2026-11-21,,
+OPP-01083,Horizon Mart West - Upsell,ACC-0291,REP-012,Enterprise,West,Upsell,Outbound,Closed Won,100,2363000.0,2026-07-28,2026-09-29,2026-09-29,
+OPP-01084,Saffron Facility Services South - New Business,ACC-0243,REP-018,SMB,South,New Business,Outbound,Closed Won,100,149000.0,2026-07-19,2026-08-15,2026-08-15,
+OPP-01085,Quantum Mart West - New Business,ACC-0314,REP-008,SMB,West,New Business,Outbound,Closed Lost,0,242000.0,2026-10-23,2026-11-27,2026-11-27,Chose competitor
+OPP-01086,Redwood Academies - New Business,ACC-0122,REP-019,SMB,East,New Business,Inbound,Closed Lost,0,396000.0,2026-03-08,2026-03-17,2026-03-17,Timing
+OPP-01087,Cobalt Logistics - New Business,ACC-0276,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,137000.0,2026-09-30,2026-10-13,2026-10-13,Missing feature
+OPP-01088,Orion Property Care West - New Business,ACC-0306,REP-016,SMB,West,New Business,Partner,Proposal,60,444000.0,2026-11-09,2026-12-09,,
+OPP-01089,Nimbus Logistics - Upsell,ACC-0378,REP-006,Mid-Market,South,Upsell,Partner,Closed Lost,0,244000.0,2026-02-09,2026-03-06,2026-03-06,Price
+OPP-01090,Falcon Hotels South - Renewal,ACC-0360,REP-018,SMB,South,Renewal,Inbound,Closed Lost,0,167000.0,2026-10-06,2026-10-25,2026-10-25,Price
+OPP-01091,Nimbus Diagnostics - Renewal,ACC-0338,REP-020,SMB,West,Renewal,Referral,Closed Won,100,285000.0,2026-07-25,2026-08-21,2026-08-21,
+OPP-01092,Crescent Networks - New Business,ACC-0259,REP-013,Partner Channel,North,New Business,Referral,Closed Lost,0,1106000.0,2026-06-01,2026-07-05,2026-07-05,No decision
+OPP-01093,Orion Utilities - Upsell,ACC-0309,REP-008,Mid-Market,West,Upsell,Partner,Closed Lost,0,278000.0,2026-05-08,2026-06-09,2026-06-09,Missing feature
+OPP-01094,Sapphire Infra - New Business,ACC-0034,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,107000.0,2026-07-07,2026-08-10,2026-08-10,No decision
+OPP-01095,Pinnacle Telecom - Renewal,ACC-0069,REP-006,Mid-Market,South,Renewal,Referral,Negotiation,80,1600000.0,2026-09-17,2026-11-09,,
+OPP-01096,Horizon Networks - New Business,ACC-0193,REP-005,SMB,North,New Business,Referral,Closed Won,100,306000.0,2026-10-13,2026-11-05,2026-11-05,
+OPP-01097,Pinnacle Resorts - Upsell,ACC-0174,REP-001,SMB,North,Upsell,Partner,Closed Lost,0,236000.0,2026-07-17,2026-08-22,2026-08-22,No decision
+OPP-01098,Horizon Movers - Upsell,ACC-0383,REP-006,SMB,South,Upsell,Outbound,Closed Lost,0,216000.0,2026-07-15,2026-08-09,2026-08-09,No decision
+OPP-01099,Monsoon Engineering - New Business,ACC-0061,REP-013,Partner Channel,North,New Business,Partner,Closed Lost,0,184000.0,2026-08-23,2026-09-24,2026-09-24,No decision
+OPP-01100,Meridian EduServices - New Business,ACC-0082,REP-001,SMB,North,New Business,Partner,Closed Won,100,299000.0,2026-11-10,2026-11-29,2026-11-29,
+OPP-01101,Saffron Engineering - New Business,ACC-0158,REP-009,Enterprise,North,New Business,Event,Qualification,20,4738000.0,2026-10-27,2027-02-20,,
+OPP-01102,Apex Retail South - Upsell,ACC-0206,REP-002,SMB,South,Upsell,Outbound,Closed Won,100,202000.0,2026-08-03,2026-09-12,2026-09-12,
+OPP-01103,Apex Retail South - New Business,ACC-0206,REP-002,SMB,South,New Business,Outbound,Closed Lost,0,143000.0,2026-08-29,2026-10-01,2026-10-01,Price
+OPP-01104,Quantum Facility Services - Upsell,ACC-0244,REP-014,Partner Channel,South,Upsell,Outbound,Closed Lost,0,306000.0,2026-09-06,2026-10-01,2026-10-01,Price
+OPP-01105,Vertex Constructions - Upsell,ACC-0027,REP-019,SMB,East,Upsell,Partner,Closed Lost,0,133000.0,2026-08-16,2026-09-06,2026-09-06,No decision
+OPP-01106,Summit Energy - Renewal,ACC-0149,REP-008,Mid-Market,West,Renewal,Partner,Closed Won,100,386000.0,2026-05-28,2026-06-16,2026-06-16,
+OPP-01107,Evergreen Retail - New Business,ACC-0317,REP-005,Mid-Market,North,New Business,Outbound,Closed Lost,0,1441000.0,2026-05-26,2026-07-07,2026-07-07,No decision
+OPP-01108,Crescent MedEquip West - New Business,ACC-0384,REP-004,SMB,West,New Business,Outbound,Negotiation,80,174000.0,2026-10-30,2026-12-06,,
+OPP-01109,Lotus Freight North - New Business,ACC-0278,REP-021,Mid-Market,North,New Business,Event,Closed Lost,0,468000.0,2026-07-21,2026-11-03,2026-11-03,Chose competitor
+OPP-01110,Orion Energy - New Business,ACC-0017,REP-009,Enterprise,North,New Business,Referral,Negotiation,80,3394000.0,2026-09-26,2026-12-08,,
+OPP-01111,Trident Retail - New Business,ACC-0255,REP-002,SMB,South,New Business,Partner,Closed Won,100,232000.0,2026-09-18,2026-10-16,2026-10-16,
+OPP-01112,Zenith Industries - New Business,ACC-0004,REP-015,Partner Channel,East,New Business,Inbound,Closed Lost,0,433000.0,2026-08-11,2026-10-22,2026-10-22,Chose competitor
+OPP-01113,Silverline Utilities - Renewal,ACC-0055,REP-006,Mid-Market,South,Renewal,Partner,Closed Won,100,242000.0,2026-09-14,2026-10-26,2026-10-26,
+OPP-01114,Indigo Builders - New Business,ACC-0304,REP-011,Enterprise,East,New Business,Inbound,Closed Lost,0,1358000.0,2026-04-17,2026-06-16,2026-06-16,Missing feature
+OPP-01115,Cobalt Facility Services - Upsell,ACC-0118,REP-004,SMB,West,Upsell,Inbound,Closed Lost,0,266000.0,2026-09-22,2026-11-08,2026-11-08,Timing
+OPP-01116,Quantum Retail - New Business,ACC-0200,REP-008,Mid-Market,West,New Business,Partner,Prospecting,10,354000.0,2026-11-27,2026-12-30,,
+OPP-01117,Horizon EduServices South - New Business,ACC-0281,REP-010,Mid-Market,South,New Business,Partner,Proposal,60,388000.0,2026-10-31,2026-11-16,,
+OPP-01118,Redwood Networks East - New Business,ACC-0188,REP-007,Mid-Market,East,New Business,Inbound,Negotiation,80,696000.0,2026-11-05,2026-12-06,,
+OPP-01119,Meridian Infra - Upsell,ACC-0290,REP-021,Mid-Market,North,Upsell,Partner,Prospecting,10,772000.0,2026-11-22,2027-02-12,,
+OPP-01120,Evergreen Hotels - New Business,ACC-0073,REP-009,Enterprise,North,New Business,Partner,Closed Won,100,2933000.0,2026-05-09,2026-08-26,2026-08-26,
+OPP-01121,Trident Power - Renewal,ACC-0155,REP-013,Partner Channel,North,Renewal,Event,Closed Lost,0,334000.0,2026-09-08,2026-10-10,2026-10-10,No decision
+OPP-01122,Bluepeak Freight - Upsell,ACC-0031,REP-016,Partner Channel,West,Upsell,Event,Qualification,20,259000.0,2026-11-22,2026-12-29,,
+OPP-01123,Cobalt Property Care - New Business,ACC-0245,REP-009,Enterprise,North,New Business,Event,Closed Lost,0,3156000.0,2026-07-11,2026-09-15,2026-09-15,No decision
+OPP-01124,Northstar Connect - Upsell,ACC-0012,REP-015,Partner Channel,East,Upsell,Outbound,Closed Won,100,1278000.0,2026-10-06,2026-11-11,2026-11-11,
+OPP-01125,Bluepeak EduServices - New Business,ACC-0018,REP-009,Enterprise,North,New Business,Partner,Negotiation,80,2769000.0,2026-09-01,2026-12-20,,
+OPP-01126,Summit Builders - Upsell,ACC-0126,REP-006,Enterprise,South,Upsell,Referral,Closed Lost,0,1055000.0,2026-08-02,2026-09-26,2026-09-26,Missing feature
+OPP-01127,Sapphire Fabricators - New Business,ACC-0228,REP-017,SMB,North,New Business,Outbound,Qualification,20,184000.0,2026-11-12,2027-01-02,,
+OPP-01128,Indigo Diagnostics - Upsell,ACC-0100,REP-009,Enterprise,North,Upsell,Outbound,Closed Lost,0,1442000.0,2026-08-02,2026-10-24,2026-10-24,Timing
+OPP-01129,Cobalt Infra - Upsell,ACC-0249,REP-003,SMB,East,Upsell,Inbound,Closed Won,100,329000.0,2026-04-29,2026-06-15,2026-06-15,
+OPP-01130,Redwood Care Services - New Business,ACC-0335,REP-007,Partner Channel,East,New Business,Outbound,Closed Won,100,531000.0,2026-10-15,2026-11-22,2026-11-22,
+OPP-01131,Quantum Resorts - New Business,ACC-0078,REP-007,Enterprise,East,New Business,Outbound,Demo Scheduled,40,3374000.0,2026-11-08,2026-12-30,,
+OPP-01132,Silverline Mart - New Business,ACC-0138,REP-008,Mid-Market,West,New Business,Referral,Prospecting,10,256000.0,2026-11-27,2026-11-22,,
+OPP-01133,Meridian Fabricators East - Renewal,ACC-0251,REP-015,Partner Channel,East,Renewal,Inbound,Qualification,20,1043000.0,2026-11-20,2026-12-27,,
+OPP-01134,Lotus Logistics - New Business,ACC-0029,REP-012,Enterprise,West,New Business,Referral,Closed Lost,0,1107000.0,2026-05-23,2026-08-16,2026-08-16,Price
+OPP-01135,Silverline Telecom West - New Business,ACC-0305,REP-012,Enterprise,West,New Business,Outbound,Closed Lost,0,1841000.0,2026-08-07,2026-11-28,2026-11-28,Missing feature
+OPP-01136,Bluepeak Movers - Upsell,ACC-0049,REP-002,SMB,South,Upsell,Inbound,Prospecting,10,57000.0,2026-11-27,2026-12-25,,
+OPP-01137,Apex Facility Services East - New Business,ACC-0270,REP-011,Enterprise,East,New Business,Referral,Proposal,60,3190000.0,2026-10-17,2026-12-30,,
+OPP-01138,Monsoon Industries - New Business,ACC-0283,REP-007,SMB,East,New Business,Outbound,Negotiation,80,256000.0,2026-10-27,2026-12-07,,
+OPP-01139,Redwood Telecom - New Business,ACC-0110,REP-002,SMB,South,New Business,Inbound,Negotiation,80,126000.0,2026-10-16,2026-12-06,,
+OPP-01140,Orion Resorts - Renewal,ACC-0310,REP-017,SMB,North,Renewal,Outbound,Closed Won,100,140000.0,2026-06-12,2026-07-03,2026-07-03,
+OPP-01141,Zenith Utilities - Renewal,ACC-0390,REP-017,SMB,North,Renewal,Partner,Closed Lost,0,78000.0,2026-09-24,2026-10-20,2026-10-20,Chose competitor
+OPP-01142,Monsoon Diagnostics South - New Business,ACC-0358,REP-006,Mid-Market,South,New Business,Inbound,Prospecting,10,605000.0,2026-11-13,2027-05-15,,
+OPP-01143,Bluepeak Networks - Upsell,ACC-0297,REP-003,SMB,East,Upsell,Inbound,Closed Won,100,94000.0,2026-08-20,2026-10-08,2026-10-08,
+OPP-01144,Horizon Constructions - New Business,ACC-0349,REP-019,SMB,East,New Business,Inbound,Closed Lost,0,60000.0,2026-07-18,2026-08-15,2026-08-15,Timing
+OPP-01145,Quantum Learning - Upsell,ACC-0010,REP-010,Enterprise,South,Upsell,Referral,Closed Lost,0,7219000.0,2026-08-04,2026-11-13,2026-11-13,Price
+OPP-01146,Summit Stores - New Business,ACC-0386,REP-019,SMB,East,New Business,Referral,Closed Lost,0,152000.0,2026-10-28,2026-11-18,2026-11-18,No decision
+OPP-01147,Meridian Industries West - Renewal,ACC-0148,REP-004,SMB,West,Renewal,Outbound,Closed Won,100,221000.0,2026-08-26,2026-09-10,2026-09-10,
+OPP-01148,Trident Infra West - New Business,ACC-0264,REP-004,SMB,West,New Business,Event,Closed Lost,0,447000.0,2026-07-12,2026-08-04,2026-08-04,Timing
+OPP-01149,Meridian Industries - Renewal,ACC-0107,REP-007,Mid-Market,East,Renewal,Partner,Closed Lost,0,430000.0,2026-06-12,2026-07-08,2026-07-08,Missing feature
+OPP-01150,Lotus Industries - Renewal,ACC-0103,REP-010,Enterprise,South,Renewal,Event,Prospecting,10,2665000.0,2026-11-24,2027-03-05,,
+OPP-01151,Saffron Facility Services - New Business,ACC-0085,REP-016,Partner Channel,West,New Business,Event,Closed Lost,0,744000.0,2026-06-25,2026-08-26,2026-08-26,Timing
+OPP-01152,Cobalt Freight - New Business,ACC-0215,REP-021,Mid-Market,North,New Business,Outbound,Closed Lost,0,1048000.0,2026-09-23,2026-10-28,2026-10-28,Timing
+OPP-01153,Sapphire Connect - New Business,ACC-0366,REP-001,SMB,North,New Business,Outbound,Closed Lost,0,232000.0,2026-09-09,2026-10-12,2026-10-12,Price
+OPP-01154,Falcon Diagnostics - New Business,ACC-0136,REP-022,Mid-Market,South,New Business,Inbound,Closed Lost,0,323000.0,2026-06-07,2026-07-19,2026-07-19,Chose competitor
+OPP-01155,Monsoon Estates - Upsell,ACC-0104,REP-013,SMB,North,Upsell,Partner,Closed Lost,0,163000.0,2026-09-15,2026-10-03,2026-10-03,Timing
+OPP-01156,Northstar Utilities - Renewal,ACC-0046,REP-017,SMB,North,Renewal,Event,Qualification,20,125000.0,2026-11-18,2026-12-25,,
+OPP-01157,Orion Property Care West - Renewal,ACC-0306,REP-004,SMB,West,Renewal,Outbound,Proposal,60,54000.0,2026-11-16,2026-12-10,,
+OPP-01158,Vertex Hotels - New Business,ACC-0308,REP-023,Mid-Market,East,New Business,Inbound,Closed Lost,0,626000.0,2026-11-02,2026-12-01,2026-12-01,Timing
+OPP-01159,Falcon Hotels North - Upsell,ACC-0232,REP-009,Mid-Market,North,Upsell,Inbound,Negotiation,80,995000.0,2026-10-12,2026-12-03,,
+OPP-01160,Monsoon Diagnostics - New Business,ACC-0141,REP-009,Partner Channel,North,New Business,Partner,Proposal,60,668000.0,2026-10-30,2026-12-12,,
+OPP-01161,Indigo Diagnostics West - New Business,ACC-0159,REP-016,Partner Channel,West,New Business,Referral,Negotiation,80,163000.0,2026-09-23,2026-12-08,,
+OPP-01162,Vertex Industries North - New Business,ACC-0208,REP-005,Mid-Market,North,New Business,Inbound,Proposal,60,913000.0,2026-11-01,2026-12-17,,
+OPP-01163,Trident Infra - New Business,ACC-0025,REP-010,Mid-Market,South,New Business,Inbound,Closed Lost,0,340000.0,2026-09-18,2026-10-17,2026-10-17,No decision
+OPP-01164,Summit Logistics - New Business,ACC-0033,REP-023,Mid-Market,East,New Business,Outbound,Closed Lost,0,520000.0,2026-07-02,2026-07-27,2026-07-27,Missing feature
+OPP-01165,Vertex Builders - Renewal,ACC-0173,REP-008,Mid-Market,West,Renewal,Outbound,Closed Lost,0,1926000.0,2026-06-17,2026-10-13,2026-10-13,No decision
+OPP-01166,Apex Networks - Upsell,ACC-0127,REP-010,Enterprise,South,Upsell,Referral,Prospecting,10,2486000.0,2026-10-26,2027-05-10,,
+OPP-01167,Trident Retail - New Business,ACC-0255,REP-002,SMB,South,New Business,Inbound,Closed Lost,0,90000.0,2026-10-11,2026-10-28,2026-10-28,Timing
+OPP-01168,Trident Constructions - New Business,ACC-0385,REP-023,Mid-Market,East,New Business,Outbound,Qualification,20,407000.0,2026-11-17,2027-01-10,,
+OPP-01169,Horizon Hospitality - New Business,ACC-0150,REP-013,Partner Channel,North,New Business,Partner,Closed Lost,0,177000.0,2026-08-10,2026-09-03,2026-09-03,Timing
+OPP-01170,Quantum Telecom - New Business,ACC-0172,REP-010,Enterprise,South,New Business,Referral,Closed Lost,0,1223000.0,2026-06-03,2026-08-13,2026-08-13,No decision
+OPP-01171,Nimbus Freight - New Business,ACC-0067,REP-013,Partner Channel,North,New Business,Referral,Closed Won,100,432000.0,2026-03-01,2026-04-13,2026-04-13,
+OPP-01172,Crescent Freight - Upsell,ACC-0064,REP-010,Enterprise,South,Upsell,Inbound,Prospecting,10,894000.0,2026-11-20,2027-03-08,,
+OPP-01173,Quantum Connect South - Renewal,ACC-0382,REP-018,SMB,South,Renewal,Event,Closed Lost,0,113000.0,2026-10-26,2026-11-18,2026-11-18,Price
+OPP-01174,Pinnacle Telecom - New Business,ACC-0069,REP-006,Mid-Market,South,New Business,Referral,Closed Won,100,518000.0,2026-07-01,2026-07-30,2026-07-30,
+OPP-01175,Bluepeak Stores - New Business,ACC-0289,REP-020,SMB,West,New Business,Partner,Closed Won,100,162000.0,2026-09-16,2026-10-12,2026-10-12,
+OPP-01176,Summit Mart - New Business,ACC-0020,REP-020,SMB,West,New Business,Inbound,Closed Lost,0,98000.0,2026-08-15,2026-09-12,2026-09-12,Chose competitor
+OPP-01177,Summit Infra - Upsell,ACC-0101,REP-015,SMB,East,Upsell,Partner,Closed Won,100,137000.0,2026-11-03,2026-12-01,2026-12-01,
+OPP-01178,Trident Stores West - New Business,ACC-0332,REP-004,SMB,West,New Business,Outbound,Qualification,20,77000.0,2026-11-16,2027-01-01,,
+OPP-01179,Summit Diagnostics - Renewal,ACC-0084,REP-013,Partner Channel,North,Renewal,Inbound,Proposal,60,233000.0,2026-11-08,2026-12-12,,
+OPP-01180,Pinnacle Fabricators - New Business,ACC-0369,REP-009,Mid-Market,North,New Business,Referral,Closed Lost,0,748000.0,2026-05-22,2026-08-13,2026-08-13,No decision
+OPP-01181,Redwood Academies - New Business,ACC-0122,REP-019,SMB,East,New Business,Referral,Closed Won,100,197000.0,2026-02-26,2026-03-20,2026-03-20,
+OPP-01182,Horizon EduServices - New Business,ACC-0260,REP-015,Partner Channel,East,New Business,Referral,Closed Lost,0,692000.0,2026-07-27,2026-08-17,2026-08-17,Missing feature
+OPP-01183,Vertex Industries - New Business,ACC-0052,REP-009,Enterprise,North,New Business,Inbound,Negotiation,80,4662000.0,2026-08-05,2026-12-18,,
+OPP-01184,Horizon Movers - New Business,ACC-0383,REP-002,SMB,South,New Business,Outbound,Closed Won,100,135000.0,2026-10-12,2026-10-20,2026-10-20,
+OPP-01185,Nimbus Academies - Upsell,ACC-0151,REP-005,Mid-Market,North,Upsell,Inbound,Closed Lost,0,418000.0,2026-09-30,2026-10-28,2026-10-28,No decision
+OPP-01186,Summit Engineering - Upsell,ACC-0022,REP-002,SMB,South,Upsell,Referral,Closed Won,100,290000.0,2026-09-12,2026-10-26,2026-10-26,
+OPP-01187,Northstar Utilities - New Business,ACC-0046,REP-017,SMB,North,New Business,Inbound,Closed Lost,0,88000.0,2026-10-15,2026-11-09,2026-11-09,Timing
+OPP-01188,Quantum Utilities - New Business,ACC-0209,REP-014,Partner Channel,South,New Business,Outbound,Demo Scheduled,40,1053000.0,2026-11-08,2026-11-23,,
+OPP-01189,Orion Resorts - Renewal,ACC-0310,REP-017,SMB,North,Renewal,Outbound,Closed Won,100,217000.0,2026-10-29,2026-11-23,2026-11-23,
+OPP-01190,Zenith Networks - New Business,ACC-0092,REP-023,Mid-Market,East,New Business,Inbound,Closed Lost,0,465000.0,2026-07-23,2026-08-22,2026-08-22,Timing
+OPP-01191,Orion Engineering - New Business,ACC-0128,REP-004,Enterprise,West,New Business,Outbound,Closed Lost,0,2284000.0,2026-06-04,2026-11-12,2026-11-12,Chose competitor
+OPP-01192,Northstar Diagnostics - New Business,ACC-0302,REP-021,Mid-Market,North,New Business,Event,Closed Lost,0,1730000.0,2026-06-01,2026-07-01,2026-07-01,Price
+OPP-01193,Sapphire Connect - New Business,ACC-0366,REP-001,SMB,North,New Business,Outbound,Closed Lost,0,207000.0,2026-10-30,2026-11-17,2026-11-17,No decision
+OPP-01194,Cobalt Connect South - Renewal,ACC-0397,REP-018,Partner Channel,South,Renewal,Event,Prospecting,10,401000.0,2026-11-24,2026-12-31,,
+OPP-01195,Redwood Diagnostics - New Business,ACC-0068,REP-017,SMB,North,New Business,Outbound,Closed Lost,0,169000.0,2026-08-19,2026-09-15,2026-09-15,Timing
+OPP-01196,Summit Hospitality - New Business,ACC-0381,REP-010,Enterprise,South,New Business,Referral,Closed Lost,0,6635000.0,2026-06-20,2026-11-10,2026-11-10,No decision
+OPP-01197,Evergreen Power - New Business,ACC-0258,REP-022,Mid-Market,South,New Business,Referral,Prospecting,10,709000.0,2026-11-05,2026-11-20,,
+OPP-01198,Granite Retail - New Business,ACC-0161,REP-019,Mid-Market,East,New Business,Inbound,Demo Scheduled,40,484000.0,2026-11-02,2026-11-27,,
+OPP-01199,Granite Learning - New Business,ACC-0098,REP-019,SMB,East,New Business,Outbound,Closed Won,100,273000.0,2026-08-20,2026-09-21,2026-09-21,
+OPP-01200,Orion Energy South - Renewal,ACC-0109,REP-010,Enterprise,South,Renewal,Inbound,Qualification,20,1675000.0,2026-11-14,2027-01-12,,
