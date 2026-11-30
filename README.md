@@ -7,8 +7,6 @@ salesperson, region and business unit.
 Built with **Python · Streamlit · Pandas · Plotly · SQLite**, on fully **synthetic data** for a
 fictional company, *Helixa Cloud*.
 
-[![tests](https://github.com/Kishore310121/enterprise-crm-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/Kishore310121/enterprise-crm-analytics/actions/workflows/tests.yml)
-
 ![Morning Brief](docs/screenshots/01_morning_brief.png)
 
 > **About this project.** In my role as a Product Associate I work on CRM implementations on a
@@ -135,7 +133,7 @@ erDiagram
 | UI | Streamlit 1.67 (multipage with `st.navigation`) |
 | Data | Pandas, NumPy, SQLite |
 | Charts | Plotly |
-| Testing | pytest, Streamlit `AppTest` (headless page rendering), GitHub Actions |
+| Testing | pytest, Streamlit `AppTest` (headless page rendering) |
 | Tooling | python-dotenv, Playwright (screenshots only) |
 
 ## Project structure
@@ -231,8 +229,6 @@ There are 28 tests:
 - **Filter tests**: semantics and validation.
 - **Headless smoke tests** that render all five pages with Streamlit `AppTest` and check the
   empty state when no data matches the filters.
-
-CI runs the suite on every push (`.github/workflows/tests.yml`).
 
 ## Future improvements
 
